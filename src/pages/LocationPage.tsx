@@ -11,12 +11,15 @@ const LocationPage: React.FC = () => {
   const { id } = useParams<{ id: string }>();
   const location = ALL_LOCATIONS.find(loc => loc.id === id);
 
+  // Regra da Suprema: bairro sempre com "no" (no Pinheirinho, no Água Verde); cidade sem artigo (em Curitiba).
+  const prep = location?.type === 'bairro' ? 'no' : 'em';
+
   if (!location) {
     return <Navigate to="/" />;
   }
 
   const seoTexts = [
-    { title: `Orientação espiritual para quem está em ${location.name}`, content: `O Espaço Pai Laércio oferece atendimento online para pessoas em ${location.name}. O atendimento presencial é realizado em Curitiba, na Rua Frei Orlando, 437, Jardim Social. Entre em contato para saber como funciona a consulta e esclarecer suas dúvidas.` },
+    { title: `Orientação espiritual para quem está ${prep} ${location.name}`, content: `O Espaço Pai Laércio oferece atendimento online para pessoas ${prep} ${location.name}. O atendimento presencial é realizado em Curitiba, na Rua Frei Orlando, 437, Jardim Social. Entre em contato para saber como funciona a consulta e esclarecer suas dúvidas.` },
     { title: 'Quanto custa e o que está incluído?', content: 'Antes de agendar, peça o valor da consulta, a duração e as condições de remarcação. Pergunte se um trabalho espiritual é opcional, se tem cobrança separada e se há retorno incluído. Solicite essas condições por escrito e escolha sem comprometer despesas essenciais.' },
     { title: 'Quero reconciliação, mas recebi uma recusa', content: 'Uma possível reaproximação depende da vontade de ambas as pessoas. Se houve recusa ou bloqueio, não insista usando outros números, perfis ou terceiros. Na consulta, você pode conversar sobre suas próprias escolhas e crenças, sem tentar controlar sentimentos alheios.' },
     { title: 'Como organizar uma consulta online?', content: 'Confirme o canal oficial, o horário combinado e como será feita a conversa. Escolha um ambiente onde tenha privacidade e verifique sua conexão. Pergunte o que acontece se houver queda de internet e como funciona o reagendamento antes de efetuar qualquer pagamento.' },
@@ -28,8 +31,8 @@ const LocationPage: React.FC = () => {
   return (
     <div className="pb-20">
       <EnhancedSEO 
-        title={`Amarração Amorosa em ${location.name} - Espaço Pai Laércio`}
-        description={`Orientação espiritual para pessoas em ${location.name}: consulta online, custos, privacidade e dúvidas sobre reconciliação. Sede presencial em Curitiba, sem filial local anunciada.`}
+        title={`Amarração Amorosa ${prep} ${location.name} - Espaço Pai Laércio`}
+        description={`Orientação espiritual para pessoas ${prep} ${location.name}: consulta online, custos, privacidade e dúvidas sobre reconciliação. Sede presencial em Curitiba, sem filial local anunciada.`}
         canonical={`https://www.amarracaoamorosacuritiba.shop/local/${location.id}`}
         locationName={location.name}
         state={location.state}
@@ -48,9 +51,9 @@ const LocationPage: React.FC = () => {
           <Link to="/" className="text-red-500 text-sm font-bold uppercase tracking-widest mb-4 inline-block hover:text-red-400 transition-colors">
             ← Voltar para Início
           </Link>
-          <h1 className="text-4xl md:text-6xl font-bold mb-6">Amarração Amorosa em <span className="text-red-500">{location.name}</span></h1>
+          <h1 className="text-4xl md:text-6xl font-bold mb-6">Amarração Amorosa {prep} <span className="text-red-500">{location.name}</span></h1>
           <p className="text-xl text-stone-400 max-w-3xl leading-relaxed">
-            Informações para quem está em {location.name} e procura orientação espiritual sobre a vida afetiva.
+            Informações para quem está {prep} {location.name} e procura orientação espiritual sobre a vida afetiva.
             Conheça as condições da consulta online ou presencial em Curitiba, os cuidados com a privacidade e os limites de qualquer promessa de reconciliação.
           </p>
         </div>

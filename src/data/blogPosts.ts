@@ -185,6 +185,174 @@ export const BLOG_POSTS: BlogPost[] = [
       ],
     ],
   },
+  {
+    slug: 'trazer-amor-de-volta-o-que-a-orientacao-espiritual-pode-fazer',
+    title: 'Trazer o amor de volta: o que a orientação espiritual pode (e não pode) fazer',
+    description:
+      'O que significa "trazer o amor de volta" no contexto espiritual, o que a orientação com Pai Laércio pode oferecer, o que nenhuma prática pode prometer e como reconhecer ofertas que prometem demais.',
+    datePublished: '2026-12-07',
+    cover: '/assets/blog/capa-trazer-amor-de-volta.svg',
+    coverAlt: 'Vela acesa em ambiente sereno — Espaço Pai Laércio, trazer o amor de volta em Curitiba',
+    sections: [
+      {
+        id: 'o-que-significa',
+        heading: 'Trazer o amor de volta: o que a expressão significa',
+        paragraphs: [
+          '“Trazer o amor de volta” é uma expressão muito buscada por quem passou por um término e quer entender se existe algum caminho espiritual para reaproximação. No contexto do Espaço Pai Laércio, ela é tratada como um assunto de orientação: uma conversa sobre o momento que você está vivendo, e não como uma encomenda com resultado marcado.',
+          'A saudade depois de um término pode fazer qualquer promessa parecer uma solução. Por isso, o primeiro passo é separar o que é desejo — compreensível e legítimo — do que uma prática espiritual pode realmente oferecer: escuta, orientação e um espaço para refletir sobre as suas escolhas.',
+          'Quem procura esse tipo de orientação geralmente quer saber se ainda há chance, o que fazer com a saudade e como lidar com a incerteza. A conversa começa por essas perguntas, sem a obrigação de decidir nada no mesmo dia.',
+        ],
+      },
+      {
+        id: 'o-que-pode-fazer',
+        heading: 'O que a orientação espiritual pode fazer',
+        paragraphs: [
+          'A orientação espiritual pode ajudar você a organizar o que está sentindo e a olhar para a situação com mais calma. Na consulta com Pai Laércio, a conversa pode incluir búzios e cartas, conforme a condução do atendimento, e um espaço para falar sobre o relacionamento, o término e as suas dúvidas.',
+          'A orientação também pode ajudar a decidir os próximos passos práticos: se vale a pena esperar, como se comportar se houver contato, o que dizer — e o que não dizer — e como cuidar de você enquanto a situação não se resolve.',
+          'O atendimento é com hora marcada, presencial no Jardim Social, em Curitiba, ou online para todo o Brasil. No primeiro contato, diga qual assunto deseja conversar e confirme disponibilidade, valor e condições antes de decidir.',
+        ],
+      },
+      {
+        id: 'o-que-nao-pode',
+        heading: 'O que a orientação não pode prometer',
+        paragraphs: [
+          'Nenhuma prática espiritual pode garantir que alguém volte, mude de ideia ou passe a sentir algo. Reaproximação depende de escolhas, mudanças e vontade das duas pessoas — e nenhuma delas pode ser controlada por terceiros.',
+          'Também não existe prazo garantido para reconciliação. Quem promete volta em dias, em horas ou com uma taxa de sucesso está vendendo uma certeza que a prática espiritual não permite oferecer.',
+          'Se a outra pessoa pediu distância ou bloqueou o contato, respeite o limite. Não use outros perfis, números ou amigos para contornar o pedido. Na consulta, você pode conversar sobre as suas próprias escolhas e crenças, sem tentar controlar sentimentos alheios.',
+        ],
+      },
+      {
+        id: 'sinais-de-cuidado',
+        heading: 'Como reconhecer uma oferta que promete demais',
+        paragraphs: [
+          'Desconfie de anúncios que usam palavras como “forte”, “imediato”, “garantido” ou “em 24 horas” para prometer a volta de alguém. Essas palavras expressam a expectativa de um resultado rápido ou certo — não são uma medida de eficácia.',
+          'Antes de pagar qualquer valor, peça o valor da consulta e confirme o que ele inclui. Se sugerirem outro atendimento, pergunte se ele é opcional, quanto custa e como funciona o cancelamento. Solicite essas condições por escrito.',
+          'Também desconfie de quem pede fotos íntimas, senhas, documentos ou conversas de outras pessoas, ou de quem pressiona para decidir na hora. Use somente os canais oficiais do Espaço Pai Laércio: WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276.',
+        ],
+        list: [
+          'Promessa de volta garantida ou com prazo certo é um sinal de alerta.',
+          'Peça o valor, o que ele inclui e as condições antes de pagar qualquer coisa.',
+          'Não envie fotos íntimas, senhas ou documentos no primeiro contato.',
+          'Decida com calma: nenhuma decisão espiritual precisa ser tomada sob pressão.',
+        ],
+      },
+      {
+        id: 'como-comecar',
+        heading: 'Como começar uma conversa com Pai Laércio',
+        paragraphs: [
+          'O agendamento é feito pelos canais oficiais: WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276. Você também pode escrever para laercioadriano@yahoo.com.br.',
+          'No primeiro contato, diga que o assunto é a possibilidade de reaproximação e se procura atendimento presencial em Curitiba ou online. Você pode explicar a situação sem enviar documentos, fotos íntimas ou informações de outra pessoa.',
+          'Anote as perguntas que você quer fazer e o que for combinado no agendamento. Se estiver em sofrimento intenso, considere também buscar apoio profissional de saúde — a orientação espiritual não substitui ajuda psicológica ou médica quando necessária.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Dá para trazer o amor de volta com amarração amorosa?',
+        'Nenhuma prática espiritual garante que alguém volte. A orientação pode ajudar você a refletir sobre o momento e a decidir os próximos passos, mas reaproximação depende das escolhas e da vontade das duas pessoas.',
+      ],
+      [
+        'Quanto tempo leva para a pessoa voltar?',
+        'Não existe prazo garantido para reconciliação. Quem promete volta em dias ou em horas está vendendo uma certeza que a prática espiritual não permite oferecer.',
+      ],
+      [
+        'Preciso pagar antes de saber como funciona?',
+        'Não. Antes de agendar, confirme o valor da consulta, o que ele inclui e as condições. Pergunte como a consulta acontece e o que fica combinado antes de decidir.',
+      ],
+      [
+        'A outra pessoa precisa saber ou concordar?',
+        'A orientação é uma conversa com você, sobre o seu momento. Ninguém pode controlar os sentimentos de outra pessoa, e a vontade dela deve ser respeitada — inclusive quando ela pede distância.',
+      ],
+      [
+        'O que faço se a pessoa pediu distância?',
+        'Respeite o limite e não tente contorná-lo com outros perfis, números ou terceiros. Na consulta, você pode conversar sobre as suas próprias escolhas e sobre como lidar com a saudade.',
+      ],
+    ],
+  },
+  {
+    slug: 'reconciliacao-de-casais-como-funciona-a-consulta',
+    title: 'Reconciliação de casais: como funciona a consulta e o que perguntar antes de decidir',
+    description:
+      'Como funciona uma consulta sobre reconciliação de casais com Pai Laércio, o que ela pode e não pode oferecer, quando a reconciliação não depende só de você e as perguntas para fazer antes de decidir.',
+    datePublished: '2026-12-07',
+    cover: '/assets/blog/capa-reconciliacao-de-casais.svg',
+    coverAlt: 'Vela acesa em ambiente sereno — Espaço Pai Laércio, reconciliação de casais em Curitiba',
+    sections: [
+      {
+        id: 'o-que-e-reconciliacao',
+        heading: 'Reconciliação: o que significa na prática',
+        paragraphs: [
+          'Reconciliação de casais é a tentativa de reconstruir a relação depois de uma crise, de um afastamento ou de um término. No contexto espiritual, ela é tratada como um processo que envolve conversa, reflexão e decisões — e não como um resultado que possa ser encomendado.',
+          'Uma reconciliação real pede mudança dos dois lados: rever o que levou à crise, conversar sobre o que cada um espera e decidir juntos se há caminho. Quando só uma pessoa quer, o trabalho é outro: entender o momento, lidar com a saudade e decidir os próprios passos.',
+          'A consulta sobre reconciliação começa por essa escuta: entender o que aconteceu, o que você sente e o que você espera. A partir daí, a orientação ajuda a organizar as perguntas e as decisões, sem prometer um desfecho.',
+        ],
+      },
+      {
+        id: 'como-funciona-a-consulta',
+        heading: 'Como funciona a consulta sobre reconciliação',
+        paragraphs: [
+          'Os atendimentos são com hora marcada. No primeiro contato, diga que o assunto é reconciliação e se procura atendimento presencial em Curitiba ou online. Você pode explicar a situação sem enviar documentos, fotos íntimas ou informações de outra pessoa.',
+          'A consulta pode incluir búzios e cartas, conforme a condução do atendimento. Use somente os canais oficiais do Espaço Pai Laércio: WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276.',
+          'Antes de agendar, confirme a disponibilidade, o local, a modalidade disponível, o valor e as condições. Pergunte como a consulta acontece, o que ela inclui e o que fica combinado antes de decidir.',
+        ],
+      },
+      {
+        id: 'quando-nao-depende-de-voce',
+        heading: 'Quando a reconciliação não depende só de você',
+        paragraphs: [
+          'A reconciliação depende da vontade das duas pessoas. Se a outra pessoa decidiu se afastar, nenhuma prática espiritual pode mudar a decisão dela ou controlar o que ela sente — e tentar forçar esse resultado desrespeita a autonomia dela.',
+          'Quando houve violência, ameaças ou medo, a prioridade é a sua segurança, não reatar. Nesse caso, procure ajuda especializada e os canais de proteção disponíveis na sua cidade.',
+          'Se a outra pessoa pediu distância ou bloqueou o contato, respeite o limite. Não use outros perfis, números ou amigos para contornar o pedido. Se houver uma pendência prática, use apenas um canal apropriado, sem insistência.',
+        ],
+      },
+      {
+        id: 'perguntas-antes-de-decidir',
+        heading: 'Perguntas para fazer antes de decidir',
+        paragraphs: [
+          'Antes de pagar qualquer valor, peça o valor da consulta e confirme o que ele inclui. Se sugerirem outro atendimento, pergunte se ele é opcional, quanto custa e como funciona o cancelamento.',
+          'Pergunte também como a consulta é feita, quanto tempo dura e o que acontece se você precisar remarcar. Anote o que for combinado e solicite as condições por escrito.',
+          'Desconfie de quem usa palavras como “forte”, “imediato” ou “garantido” para prometer reconciliação. A orientação espiritual não substitui ajuda psicológica, médica ou especializada quando necessária — se você está em sofrimento intenso, considere também buscar apoio profissional de saúde.',
+        ],
+        list: [
+          'Qual é o valor da consulta e o que ele inclui?',
+          'O atendimento sugerido é opcional? Quanto custa e como funciona o cancelamento?',
+          'Como é feita a consulta — presencial ou online — e quanto tempo dura?',
+          'O que preciso confirmar antes de agendar (local, horário, canal)?',
+        ],
+      },
+      {
+        id: 'presencial-e-online',
+        heading: 'Atendimento presencial em Curitiba e online',
+        paragraphs: [
+          'O atendimento presencial acontece na Rua Frei Orlando, 437, no Jardim Social, em Curitiba — PR. Confirme o horário e o endereço pelo canal oficial antes de sair de casa.',
+          'O atendimento online é para o Paraná, Santa Catarina, Rio Grande do Sul, Goiás, Distrito Federal e todo o Brasil. Confirme o canal utilizado, o horário combinado e escolha um lugar reservado, onde consiga conversar com tranquilidade. Pergunte também como remarcar se a conexão cair.',
+          'Moradores de Curitiba e da região metropolitana — São José dos Pinhais, Colombo, Pinhais, Araucária, Campo Largo, Fazenda Rio Grande, Piraquara e Quatro Barras, entre outras cidades — podem escolher entre o atendimento presencial e o online, conforme a rotina e o que for combinado no agendamento.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Reconciliação de casais funciona para qualquer situação?',
+        'Não. A reconciliação depende da vontade das duas pessoas e das circunstâncias do relacionamento. A consulta ajuda você a refletir sobre o momento e a decidir os próximos passos, sem prometer um desfecho.',
+      ],
+      [
+        'A consulta de reconciliação é igual à amarração amorosa?',
+        'São assuntos próximos, mas a conversa é conduzida conforme o que você traz: a reconciliação parte da situação do casal e das decisões possíveis, e a orientação segue a condução do atendimento, que pode incluir búzios e cartas.',
+      ],
+      [
+        'Preciso da outra pessoa na consulta?',
+        'Não. A consulta é uma conversa com você, sobre o seu momento e as suas dúvidas. Ninguém pode controlar os sentimentos de outra pessoa, e a vontade dela deve ser respeitada.',
+      ],
+      [
+        'Como é o atendimento online para reconciliação?',
+        'O atendimento online é para todo o Brasil. Confirme o canal utilizado e o horário combinado, escolha um lugar reservado e pergunte como remarcar se a conexão cair.',
+      ],
+      [
+        'O que perguntar antes de contratar?',
+        'Pergunte o valor da consulta e o que ele inclui, se outro atendimento sugerido é opcional, quanto custa e como funciona o cancelamento. Confirme local, horário e canal antes de agendar ou pagar.',
+      ],
+    ],
+  },
 ];
 
 export const BLOG_BASE_URL = 'https://www.amarracaoamorosacuritiba.shop/blog';

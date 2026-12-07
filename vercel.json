@@ -53,6 +53,774 @@
       "source": "/blog/amarracao-amorosa-em-curitiba-atendimento-presencial-e-online/"
     },
     {
+      "destination": "/local/jardim-social/index.html",
+      "source": "/local/jardim-social"
+    },
+    {
+      "destination": "/local/jardim-social/index.html",
+      "source": "/local/jardim-social/"
+    },
+    {
+      "destination": "/local/batel/index.html",
+      "source": "/local/batel"
+    },
+    {
+      "destination": "/local/batel/index.html",
+      "source": "/local/batel/"
+    },
+    {
+      "destination": "/local/centro/index.html",
+      "source": "/local/centro"
+    },
+    {
+      "destination": "/local/centro/index.html",
+      "source": "/local/centro/"
+    },
+    {
+      "destination": "/local/pinheirinho/index.html",
+      "source": "/local/pinheirinho"
+    },
+    {
+      "destination": "/local/pinheirinho/index.html",
+      "source": "/local/pinheirinho/"
+    },
+    {
+      "destination": "/local/agua-verde/index.html",
+      "source": "/local/agua-verde"
+    },
+    {
+      "destination": "/local/agua-verde/index.html",
+      "source": "/local/agua-verde/"
+    },
+    {
+      "destination": "/local/boqueirao/index.html",
+      "source": "/local/boqueirao"
+    },
+    {
+      "destination": "/local/boqueirao/index.html",
+      "source": "/local/boqueirao/"
+    },
+    {
+      "destination": "/local/santa-felicidade/index.html",
+      "source": "/local/santa-felicidade"
+    },
+    {
+      "destination": "/local/santa-felicidade/index.html",
+      "source": "/local/santa-felicidade/"
+    },
+    {
+      "destination": "/local/cajuru/index.html",
+      "source": "/local/cajuru"
+    },
+    {
+      "destination": "/local/cajuru/index.html",
+      "source": "/local/cajuru/"
+    },
+    {
+      "destination": "/local/portao/index.html",
+      "source": "/local/portao"
+    },
+    {
+      "destination": "/local/portao/index.html",
+      "source": "/local/portao/"
+    },
+    {
+      "destination": "/local/novo-mundo/index.html",
+      "source": "/local/novo-mundo"
+    },
+    {
+      "destination": "/local/novo-mundo/index.html",
+      "source": "/local/novo-mundo/"
+    },
+    {
+      "destination": "/local/santa-candida/index.html",
+      "source": "/local/santa-candida"
+    },
+    {
+      "destination": "/local/santa-candida/index.html",
+      "source": "/local/santa-candida/"
+    },
+    {
+      "destination": "/local/xaxim/index.html",
+      "source": "/local/xaxim"
+    },
+    {
+      "destination": "/local/xaxim/index.html",
+      "source": "/local/xaxim/"
+    },
+    {
+      "destination": "/local/capao-raso/index.html",
+      "source": "/local/capao-raso"
+    },
+    {
+      "destination": "/local/capao-raso/index.html",
+      "source": "/local/capao-raso/"
+    },
+    {
+      "destination": "/local/sitio-cercado/index.html",
+      "source": "/local/sitio-cercado"
+    },
+    {
+      "destination": "/local/sitio-cercado/index.html",
+      "source": "/local/sitio-cercado/"
+    },
+    {
+      "destination": "/local/reboucas/index.html",
+      "source": "/local/reboucas"
+    },
+    {
+      "destination": "/local/reboucas/index.html",
+      "source": "/local/reboucas/"
+    },
+    {
+      "destination": "/local/merces/index.html",
+      "source": "/local/merces"
+    },
+    {
+      "destination": "/local/merces/index.html",
+      "source": "/local/merces/"
+    },
+    {
+      "destination": "/local/bacacheri/index.html",
+      "source": "/local/bacacheri"
+    },
+    {
+      "destination": "/local/bacacheri/index.html",
+      "source": "/local/bacacheri/"
+    },
+    {
+      "destination": "/local/hauer/index.html",
+      "source": "/local/hauer"
+    },
+    {
+      "destination": "/local/hauer/index.html",
+      "source": "/local/hauer/"
+    },
+    {
+      "destination": "/local/uberaba/index.html",
+      "source": "/local/uberaba"
+    },
+    {
+      "destination": "/local/uberaba/index.html",
+      "source": "/local/uberaba/"
+    },
+    {
+      "destination": "/local/tatuquara/index.html",
+      "source": "/local/tatuquara"
+    },
+    {
+      "destination": "/local/tatuquara/index.html",
+      "source": "/local/tatuquara/"
+    },
+    {
+      "destination": "/local/campo-comprido/index.html",
+      "source": "/local/campo-comprido"
+    },
+    {
+      "destination": "/local/campo-comprido/index.html",
+      "source": "/local/campo-comprido/"
+    },
+    {
+      "destination": "/local/sao-braz/index.html",
+      "source": "/local/sao-braz"
+    },
+    {
+      "destination": "/local/sao-braz/index.html",
+      "source": "/local/sao-braz/"
+    },
+    {
+      "destination": "/local/pilarzinho/index.html",
+      "source": "/local/pilarzinho"
+    },
+    {
+      "destination": "/local/pilarzinho/index.html",
+      "source": "/local/pilarzinho/"
+    },
+    {
+      "destination": "/local/santa-quiteria/index.html",
+      "source": "/local/santa-quiteria"
+    },
+    {
+      "destination": "/local/santa-quiteria/index.html",
+      "source": "/local/santa-quiteria/"
+    },
+    {
+      "destination": "/local/taruma/index.html",
+      "source": "/local/taruma"
+    },
+    {
+      "destination": "/local/taruma/index.html",
+      "source": "/local/taruma/"
+    },
+    {
+      "destination": "/local/juveve/index.html",
+      "source": "/local/juveve"
+    },
+    {
+      "destination": "/local/juveve/index.html",
+      "source": "/local/juveve/"
+    },
+    {
+      "destination": "/local/cabral/index.html",
+      "source": "/local/cabral"
+    },
+    {
+      "destination": "/local/cabral/index.html",
+      "source": "/local/cabral/"
+    },
+    {
+      "destination": "/local/alto-da-gloria/index.html",
+      "source": "/local/alto-da-gloria"
+    },
+    {
+      "destination": "/local/alto-da-gloria/index.html",
+      "source": "/local/alto-da-gloria/"
+    },
+    {
+      "destination": "/local/vila-izabel/index.html",
+      "source": "/local/vila-izabel"
+    },
+    {
+      "destination": "/local/vila-izabel/index.html",
+      "source": "/local/vila-izabel/"
+    },
+    {
+      "destination": "/local/fanny/index.html",
+      "source": "/local/fanny"
+    },
+    {
+      "destination": "/local/fanny/index.html",
+      "source": "/local/fanny/"
+    },
+    {
+      "destination": "/local/fazendinha/index.html",
+      "source": "/local/fazendinha"
+    },
+    {
+      "destination": "/local/fazendinha/index.html",
+      "source": "/local/fazendinha/"
+    },
+    {
+      "destination": "/local/atuba/index.html",
+      "source": "/local/atuba"
+    },
+    {
+      "destination": "/local/atuba/index.html",
+      "source": "/local/atuba/"
+    },
+    {
+      "destination": "/local/boa-vista/index.html",
+      "source": "/local/boa-vista"
+    },
+    {
+      "destination": "/local/boa-vista/index.html",
+      "source": "/local/boa-vista/"
+    },
+    {
+      "destination": "/local/sao-francisco/index.html",
+      "source": "/local/sao-francisco"
+    },
+    {
+      "destination": "/local/sao-francisco/index.html",
+      "source": "/local/sao-francisco/"
+    },
+    {
+      "destination": "/local/sao-lourenco/index.html",
+      "source": "/local/sao-lourenco"
+    },
+    {
+      "destination": "/local/sao-lourenco/index.html",
+      "source": "/local/sao-lourenco/"
+    },
+    {
+      "destination": "/local/vista-alegre/index.html",
+      "source": "/local/vista-alegre"
+    },
+    {
+      "destination": "/local/vista-alegre/index.html",
+      "source": "/local/vista-alegre/"
+    },
+    {
+      "destination": "/local/cristo-rei/index.html",
+      "source": "/local/cristo-rei"
+    },
+    {
+      "destination": "/local/cristo-rei/index.html",
+      "source": "/local/cristo-rei/"
+    },
+    {
+      "destination": "/local/jardim-botanico/index.html",
+      "source": "/local/jardim-botanico"
+    },
+    {
+      "destination": "/local/jardim-botanico/index.html",
+      "source": "/local/jardim-botanico/"
+    },
+    {
+      "destination": "/local/capao-da-imbuia/index.html",
+      "source": "/local/capao-da-imbuia"
+    },
+    {
+      "destination": "/local/capao-da-imbuia/index.html",
+      "source": "/local/capao-da-imbuia/"
+    },
+    {
+      "destination": "/local/sao-jose-dos-pinhais/index.html",
+      "source": "/local/sao-jose-dos-pinhais"
+    },
+    {
+      "destination": "/local/sao-jose-dos-pinhais/index.html",
+      "source": "/local/sao-jose-dos-pinhais/"
+    },
+    {
+      "destination": "/local/colombo/index.html",
+      "source": "/local/colombo"
+    },
+    {
+      "destination": "/local/colombo/index.html",
+      "source": "/local/colombo/"
+    },
+    {
+      "destination": "/local/pinhais/index.html",
+      "source": "/local/pinhais"
+    },
+    {
+      "destination": "/local/pinhais/index.html",
+      "source": "/local/pinhais/"
+    },
+    {
+      "destination": "/local/araucaria/index.html",
+      "source": "/local/araucaria"
+    },
+    {
+      "destination": "/local/araucaria/index.html",
+      "source": "/local/araucaria/"
+    },
+    {
+      "destination": "/local/campo-largo/index.html",
+      "source": "/local/campo-largo"
+    },
+    {
+      "destination": "/local/campo-largo/index.html",
+      "source": "/local/campo-largo/"
+    },
+    {
+      "destination": "/local/fazenda-rio-grande/index.html",
+      "source": "/local/fazenda-rio-grande"
+    },
+    {
+      "destination": "/local/fazenda-rio-grande/index.html",
+      "source": "/local/fazenda-rio-grande/"
+    },
+    {
+      "destination": "/local/piraquara/index.html",
+      "source": "/local/piraquara"
+    },
+    {
+      "destination": "/local/piraquara/index.html",
+      "source": "/local/piraquara/"
+    },
+    {
+      "destination": "/local/quatro-barras/index.html",
+      "source": "/local/quatro-barras"
+    },
+    {
+      "destination": "/local/quatro-barras/index.html",
+      "source": "/local/quatro-barras/"
+    },
+    {
+      "destination": "/local/campina-grande-do-sul/index.html",
+      "source": "/local/campina-grande-do-sul"
+    },
+    {
+      "destination": "/local/campina-grande-do-sul/index.html",
+      "source": "/local/campina-grande-do-sul/"
+    },
+    {
+      "destination": "/local/almirante-tamandare/index.html",
+      "source": "/local/almirante-tamandare"
+    },
+    {
+      "destination": "/local/almirante-tamandare/index.html",
+      "source": "/local/almirante-tamandare/"
+    },
+    {
+      "destination": "/local/mandirituba/index.html",
+      "source": "/local/mandirituba"
+    },
+    {
+      "destination": "/local/mandirituba/index.html",
+      "source": "/local/mandirituba/"
+    },
+    {
+      "destination": "/local/contenda/index.html",
+      "source": "/local/contenda"
+    },
+    {
+      "destination": "/local/contenda/index.html",
+      "source": "/local/contenda/"
+    },
+    {
+      "destination": "/local/campo-magro/index.html",
+      "source": "/local/campo-magro"
+    },
+    {
+      "destination": "/local/campo-magro/index.html",
+      "source": "/local/campo-magro/"
+    },
+    {
+      "destination": "/local/itaperucu/index.html",
+      "source": "/local/itaperucu"
+    },
+    {
+      "destination": "/local/itaperucu/index.html",
+      "source": "/local/itaperucu/"
+    },
+    {
+      "destination": "/local/rio-branco-do-sul/index.html",
+      "source": "/local/rio-branco-do-sul"
+    },
+    {
+      "destination": "/local/rio-branco-do-sul/index.html",
+      "source": "/local/rio-branco-do-sul/"
+    },
+    {
+      "destination": "/local/bocaiuva-do-sul/index.html",
+      "source": "/local/bocaiuva-do-sul"
+    },
+    {
+      "destination": "/local/bocaiuva-do-sul/index.html",
+      "source": "/local/bocaiuva-do-sul/"
+    },
+    {
+      "destination": "/local/tijucas-do-sul/index.html",
+      "source": "/local/tijucas-do-sul"
+    },
+    {
+      "destination": "/local/tijucas-do-sul/index.html",
+      "source": "/local/tijucas-do-sul/"
+    },
+    {
+      "destination": "/local/quitandinha/index.html",
+      "source": "/local/quitandinha"
+    },
+    {
+      "destination": "/local/quitandinha/index.html",
+      "source": "/local/quitandinha/"
+    },
+    {
+      "destination": "/local/lapa/index.html",
+      "source": "/local/lapa"
+    },
+    {
+      "destination": "/local/lapa/index.html",
+      "source": "/local/lapa/"
+    },
+    {
+      "destination": "/local/florianopolis/index.html",
+      "source": "/local/florianopolis"
+    },
+    {
+      "destination": "/local/florianopolis/index.html",
+      "source": "/local/florianopolis/"
+    },
+    {
+      "destination": "/local/joinville/index.html",
+      "source": "/local/joinville"
+    },
+    {
+      "destination": "/local/joinville/index.html",
+      "source": "/local/joinville/"
+    },
+    {
+      "destination": "/local/blumenau/index.html",
+      "source": "/local/blumenau"
+    },
+    {
+      "destination": "/local/blumenau/index.html",
+      "source": "/local/blumenau/"
+    },
+    {
+      "destination": "/local/porto-alegre/index.html",
+      "source": "/local/porto-alegre"
+    },
+    {
+      "destination": "/local/porto-alegre/index.html",
+      "source": "/local/porto-alegre/"
+    },
+    {
+      "destination": "/local/caxias-do-sul/index.html",
+      "source": "/local/caxias-do-sul"
+    },
+    {
+      "destination": "/local/caxias-do-sul/index.html",
+      "source": "/local/caxias-do-sul/"
+    },
+    {
+      "destination": "/local/canoas/index.html",
+      "source": "/local/canoas"
+    },
+    {
+      "destination": "/local/canoas/index.html",
+      "source": "/local/canoas/"
+    },
+    {
+      "destination": "/local/pelotas/index.html",
+      "source": "/local/pelotas"
+    },
+    {
+      "destination": "/local/pelotas/index.html",
+      "source": "/local/pelotas/"
+    },
+    {
+      "destination": "/local/santa-maria/index.html",
+      "source": "/local/santa-maria"
+    },
+    {
+      "destination": "/local/santa-maria/index.html",
+      "source": "/local/santa-maria/"
+    },
+    {
+      "destination": "/local/goiania/index.html",
+      "source": "/local/goiania"
+    },
+    {
+      "destination": "/local/goiania/index.html",
+      "source": "/local/goiania/"
+    },
+    {
+      "destination": "/local/aparecida-de-goiania/index.html",
+      "source": "/local/aparecida-de-goiania"
+    },
+    {
+      "destination": "/local/aparecida-de-goiania/index.html",
+      "source": "/local/aparecida-de-goiania/"
+    },
+    {
+      "destination": "/local/anapolis/index.html",
+      "source": "/local/anapolis"
+    },
+    {
+      "destination": "/local/anapolis/index.html",
+      "source": "/local/anapolis/"
+    },
+    {
+      "destination": "/local/rio-verde/index.html",
+      "source": "/local/rio-verde"
+    },
+    {
+      "destination": "/local/rio-verde/index.html",
+      "source": "/local/rio-verde/"
+    },
+    {
+      "destination": "/local/caldas-novas/index.html",
+      "source": "/local/caldas-novas"
+    },
+    {
+      "destination": "/local/caldas-novas/index.html",
+      "source": "/local/caldas-novas/"
+    },
+    {
+      "destination": "/local/luziania/index.html",
+      "source": "/local/luziania"
+    },
+    {
+      "destination": "/local/luziania/index.html",
+      "source": "/local/luziania/"
+    },
+    {
+      "destination": "/local/trindade/index.html",
+      "source": "/local/trindade"
+    },
+    {
+      "destination": "/local/trindade/index.html",
+      "source": "/local/trindade/"
+    },
+    {
+      "destination": "/local/formosa/index.html",
+      "source": "/local/formosa"
+    },
+    {
+      "destination": "/local/formosa/index.html",
+      "source": "/local/formosa/"
+    },
+    {
+      "destination": "/local/valparaiso-de-goias/index.html",
+      "source": "/local/valparaiso-de-goias"
+    },
+    {
+      "destination": "/local/valparaiso-de-goias/index.html",
+      "source": "/local/valparaiso-de-goias/"
+    },
+    {
+      "destination": "/local/aguas-lindas-de-goias/index.html",
+      "source": "/local/aguas-lindas-de-goias"
+    },
+    {
+      "destination": "/local/aguas-lindas-de-goias/index.html",
+      "source": "/local/aguas-lindas-de-goias/"
+    },
+    {
+      "destination": "/local/novo-gama/index.html",
+      "source": "/local/novo-gama"
+    },
+    {
+      "destination": "/local/novo-gama/index.html",
+      "source": "/local/novo-gama/"
+    },
+    {
+      "destination": "/local/planaltina/index.html",
+      "source": "/local/planaltina"
+    },
+    {
+      "destination": "/local/planaltina/index.html",
+      "source": "/local/planaltina/"
+    },
+    {
+      "destination": "/local/brasilia/index.html",
+      "source": "/local/brasilia"
+    },
+    {
+      "destination": "/local/brasilia/index.html",
+      "source": "/local/brasilia/"
+    },
+    {
+      "destination": "/local/londrina/index.html",
+      "source": "/local/londrina"
+    },
+    {
+      "destination": "/local/londrina/index.html",
+      "source": "/local/londrina/"
+    },
+    {
+      "destination": "/local/maringa/index.html",
+      "source": "/local/maringa"
+    },
+    {
+      "destination": "/local/maringa/index.html",
+      "source": "/local/maringa/"
+    },
+    {
+      "destination": "/local/cascavel/index.html",
+      "source": "/local/cascavel"
+    },
+    {
+      "destination": "/local/cascavel/index.html",
+      "source": "/local/cascavel/"
+    },
+    {
+      "destination": "/local/ponta-grossa/index.html",
+      "source": "/local/ponta-grossa"
+    },
+    {
+      "destination": "/local/ponta-grossa/index.html",
+      "source": "/local/ponta-grossa/"
+    },
+    {
+      "destination": "/local/foz-do-iguacu/index.html",
+      "source": "/local/foz-do-iguacu"
+    },
+    {
+      "destination": "/local/foz-do-iguacu/index.html",
+      "source": "/local/foz-do-iguacu/"
+    },
+    {
+      "destination": "/local/paranagua/index.html",
+      "source": "/local/paranagua"
+    },
+    {
+      "destination": "/local/paranagua/index.html",
+      "source": "/local/paranagua/"
+    },
+    {
+      "destination": "/local/guarapuava/index.html",
+      "source": "/local/guarapuava"
+    },
+    {
+      "destination": "/local/guarapuava/index.html",
+      "source": "/local/guarapuava/"
+    },
+    {
+      "destination": "/local/toledo/index.html",
+      "source": "/local/toledo"
+    },
+    {
+      "destination": "/local/toledo/index.html",
+      "source": "/local/toledo/"
+    },
+    {
+      "destination": "/local/umuarama/index.html",
+      "source": "/local/umuarama"
+    },
+    {
+      "destination": "/local/umuarama/index.html",
+      "source": "/local/umuarama/"
+    },
+    {
+      "destination": "/local/apucarana/index.html",
+      "source": "/local/apucarana"
+    },
+    {
+      "destination": "/local/apucarana/index.html",
+      "source": "/local/apucarana/"
+    },
+    {
+      "destination": "/local/sao-jose/index.html",
+      "source": "/local/sao-jose"
+    },
+    {
+      "destination": "/local/sao-jose/index.html",
+      "source": "/local/sao-jose/"
+    },
+    {
+      "destination": "/local/palhoca/index.html",
+      "source": "/local/palhoca"
+    },
+    {
+      "destination": "/local/palhoca/index.html",
+      "source": "/local/palhoca/"
+    },
+    {
+      "destination": "/local/itajai/index.html",
+      "source": "/local/itajai"
+    },
+    {
+      "destination": "/local/itajai/index.html",
+      "source": "/local/itajai/"
+    },
+    {
+      "destination": "/local/chapeco/index.html",
+      "source": "/local/chapeco"
+    },
+    {
+      "destination": "/local/chapeco/index.html",
+      "source": "/local/chapeco/"
+    },
+    {
+      "destination": "/local/criciuma/index.html",
+      "source": "/local/criciuma"
+    },
+    {
+      "destination": "/local/criciuma/index.html",
+      "source": "/local/criciuma/"
+    },
+    {
+      "destination": "/blog/trazer-amor-de-volta-o-que-a-orientacao-espiritual-pode-fazer/index.html",
+      "source": "/blog/trazer-amor-de-volta-o-que-a-orientacao-espiritual-pode-fazer"
+    },
+    {
+      "destination": "/blog/trazer-amor-de-volta-o-que-a-orientacao-espiritual-pode-fazer/index.html",
+      "source": "/blog/trazer-amor-de-volta-o-que-a-orientacao-espiritual-pode-fazer/"
+    },
+    {
+      "destination": "/blog/reconciliacao-de-casais-como-funciona-a-consulta/index.html",
+      "source": "/blog/reconciliacao-de-casais-como-funciona-a-consulta"
+    },
+    {
+      "destination": "/blog/reconciliacao-de-casais-como-funciona-a-consulta/index.html",
+      "source": "/blog/reconciliacao-de-casais-como-funciona-a-consulta/"
+    },
+    {
       "destination": "/spa.html",
       "source": "/(.*)"
     }

@@ -6,12 +6,14 @@ import { MotionConfig } from 'motion/react';
 import { Layout } from '../src/components/Layout';
 import Home from '../src/pages/Home';
 import AmarracaoHub from '../src/pages/AmarracaoHub';
+import BlogHub from '../src/pages/BlogHub';
+import BlogPost from '../src/pages/BlogPost';
 import Links from '../src/pages/Links';
 import Sitemap from '../src/pages/Sitemap';
 
 export function renderPage(path: string) {
   const context: any = {};
-  const body = renderToString(<HelmetProvider context={context}><MotionConfig reducedMotion="user"><MemoryRouter initialEntries={[path]}><Layout><Routes><Route path="/" element={<Home />} /><Route path="/amarracao-amorosa" element={<AmarracaoHub />} /><Route path="/links" element={<Links />} /><Route path="/sitemap" element={<Sitemap />} /></Routes></Layout></MemoryRouter></MotionConfig></HelmetProvider>);
+  const body = renderToString(<HelmetProvider context={context}><MotionConfig reducedMotion="user"><MemoryRouter initialEntries={[path]}><Layout><Routes><Route path="/" element={<Home />} /><Route path="/amarracao-amorosa" element={<AmarracaoHub />} /><Route path="/blog" element={<BlogHub />} /><Route path="/blog/:slug" element={<BlogPost />} /><Route path="/links" element={<Links />} /><Route path="/sitemap" element={<Sitemap />} /></Routes></Layout></MemoryRouter></MotionConfig></HelmetProvider>);
   const helmet = context.helmet;
   return { body, head: [helmet.title, helmet.meta, helmet.link, helmet.script, helmet.style].map(part => part.toString()).join('\n') };
 }

@@ -9,6 +9,7 @@ interface EnhancedSEOProps {
   locationName?: string;
   state?: StateCode;
   type?: 'website' | 'article' | 'business';
+  image?: string;
   noIndex?: boolean;
 }
 
@@ -19,10 +20,12 @@ export const EnhancedSEO: React.FC<EnhancedSEOProps> = ({
   locationName,
   state = 'PR',
   noIndex = false,
+  image,
   type = 'website'
 }) => {
   const fullTitle = title.includes("Espaço Pai Laércio") ? title : `${title} | Espaço Pai Laércio`;
   const siteUrl = "https://www.amarracaoamorosacuritiba.shop";
+  const ogImage = image ?? `${siteUrl}/og-amarracao.svg`;
   const schema = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
@@ -71,12 +74,14 @@ export const EnhancedSEO: React.FC<EnhancedSEOProps> = ({
       <meta property="og:url" content={canonical} />
       <meta property="og:title" content={fullTitle} />
       <meta property="og:description" content={description} />
+      <meta property="og:image" content={ogImage} />
 
       {/* Twitter */}
       <meta name="twitter:card" content="summary" />
       <meta name="twitter:url" content={canonical} />
       <meta name="twitter:title" content={fullTitle} />
       <meta name="twitter:description" content={description} />
+      <meta name="twitter:image" content={ogImage} />
 
       {/* Resource Hints */}
       <link rel="preconnect" href="https://fonts.googleapis.com" />

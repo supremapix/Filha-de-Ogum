@@ -1,36 +1,60 @@
 {
   "rewrites": [
     {
-      "source": "/",
-      "destination": "/index.html"
+      "destination": "/index.html",
+      "source": "/"
     },
     {
-      "source": "/links",
-      "destination": "/links/index.html"
+      "destination": "/links/index.html",
+      "source": "/links"
     },
     {
-      "source": "/links/",
-      "destination": "/links/index.html"
+      "destination": "/links/index.html",
+      "source": "/links/"
     },
     {
-      "source": "/sitemap",
-      "destination": "/sitemap/index.html"
+      "destination": "/sitemap/index.html",
+      "source": "/sitemap"
     },
     {
-      "source": "/sitemap/",
-      "destination": "/sitemap/index.html"
+      "destination": "/sitemap/index.html",
+      "source": "/sitemap/"
     },
     {
-      "source": "/amarracao-amorosa",
-      "destination": "/amarracao-amorosa/index.html"
+      "destination": "/amarracao-amorosa/index.html",
+      "source": "/amarracao-amorosa"
     },
     {
-      "source": "/amarracao-amorosa/",
-      "destination": "/amarracao-amorosa/index.html"
+      "destination": "/amarracao-amorosa/index.html",
+      "source": "/amarracao-amorosa/"
     },
     {
-      "source": "/(.*)",
-      "destination": "/spa.html"
+      "destination": "/blog/index.html",
+      "source": "/blog"
+    },
+    {
+      "destination": "/blog/index.html",
+      "source": "/blog/"
+    },
+    {
+      "destination": "/blog/amarracao-amorosa-o-que-e-como-funciona-o-atendimento/index.html",
+      "source": "/blog/amarracao-amorosa-o-que-e-como-funciona-o-atendimento"
+    },
+    {
+      "destination": "/blog/amarracao-amorosa-o-que-e-como-funciona-o-atendimento/index.html",
+      "source": "/blog/amarracao-amorosa-o-que-e-como-funciona-o-atendimento/"
+    },
+    {
+      "destination": "/blog/amarracao-amorosa-em-curitiba-atendimento-presencial-e-online/index.html",
+      "source": "/blog/amarracao-amorosa-em-curitiba-atendimento-presencial-e-online"
+    },
+    {
+      "destination": "/blog/amarracao-amorosa-em-curitiba-atendimento-presencial-e-online/index.html",
+      "source": "/blog/amarracao-amorosa-em-curitiba-atendimento-presencial-e-online/"
+    },
+    {
+      "destination": "/spa.html",
+      "source": "/(.*)"
     }
   ]
 }

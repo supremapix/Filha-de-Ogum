@@ -8,7 +8,7 @@ import { OfficialVideo } from './OfficialVideo';
 import { ShareActions } from './ShareActions';
 import { ContactCard } from './ContactCard';
 
-const navigation = [ ['/', 'Início'], ['/#servicos', 'Serviços'], ['/amarracao-amorosa', 'Guia amoroso'], ['/#locais', 'Onde atendemos'], ['/#perguntas', 'Dúvidas'], ['/#contato', 'Contato'], ['/links', 'Canais oficiais'] ];
+const navigation = [ ['/', 'Início'], ['/#servicos', 'Serviços'], ['/amarracao-amorosa', 'Guia amoroso'], ['/blog', 'Blog'], ['/#locais', 'Onde atendemos'], ['/#perguntas', 'Dúvidas'], ['/#contato', 'Contato'], ['/links', 'Canais oficiais'] ];
 export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [menuOpen, setMenuOpen] = useState(false);
   const menuButton = useRef<HTMLButtonElement>(null);
@@ -73,6 +73,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
             <nav aria-label="Navegação do rodapé">
               <Link to="/#servicos">Ver serviços</Link>
               <Link to="/amarracao-amorosa">Guia de amarração amorosa</Link>
+              <Link to="/blog">Blog</Link>
               <Link to="/#perguntas">Perguntas frequentes</Link>
               <Link to="/links">Links e canais oficiais</Link>
               <Link to="/sitemap">Mapa do site</Link>
@@ -81,7 +82,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
           </section>
         </div>
         <div className="footer-bottom"><p>© 2026 Centro Sagrado Coração de Jesus · Pai Laércio.</p></div>
-        <div className="suprema-credit"><div className="suprema-credit-pill"><span>Desenvolvido com <Heart aria-hidden="true" size={18} /> por</span><a href="https://supremasite.com.br" aria-label="Suprema Sites Express — desenvolvimento de sites"><strong>Suprema Sites Express</strong><img src="/images/suprema-midia-logo.png" width="649" height="185" alt="Suprema Mídia" loading="lazy" /></a></div></div>
+        <div className="suprema-credit"><div className="suprema-credit-pill"><span>Desenvolvido com <Heart aria-hidden="true" size={18} /> por</span><a href="https://supremasite.com.br" aria-label="Suprema Sites Express — desenvolvimento de sites"><strong>Suprema Sites Express</strong><img src="https://img.supremamidia.com/suprema-img.png" width="649" height="185" alt="Suprema Mídia" loading="lazy" /></a></div></div>
       </footer>
       <ShareActions />
     </div>

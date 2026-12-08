@@ -353,6 +353,174 @@ export const BLOG_POSTS: BlogPost[] = [
       ],
     ],
   },
+  {
+    slug: 'consulta-com-buzios-em-curitiba-como-funciona',
+    title: 'Consulta com búzios em Curitiba: como funciona o atendimento presencial e online',
+    description:
+      'Entenda como funciona a consulta com búzios e cartas com Pai Laércio, presencial no Jardim Social, em Curitiba, e online para todo o Brasil — o que perguntar, como agendar e o que nenhuma consulta pode prometer.',
+    datePublished: '2026-12-08',
+    cover: '/assets/blog/capa-consulta-com-buzios.svg',
+    coverAlt: 'Vela acesa em ambiente sereno — consulta com búzios no Espaço Pai Laércio, em Curitiba',
+    sections: [
+      {
+        id: 'o-que-e-a-consulta',
+        heading: 'O que é a consulta com búzios',
+        paragraphs: [
+          'O jogo de búzios é um oráculo tradicional de matriz africana, usado em contextos espirituais para orientar quem busca clareza sobre um momento da vida. As interpretações variam entre tradições e cada casa conduz a consulta de acordo com os seus fundamentos.',
+          'No Espaço Pai Laércio, a consulta pode incluir búzios e cartas, conforme a condução do atendimento. A conversa começa pela escuta: o que você está vivendo, quais são as suas dúvidas e o que espera da orientação.',
+          'É importante saber, antes de agendar, que a consulta pertence ao campo da fé. Ela não garante acontecimentos, não determina o futuro de ninguém e não substitui ajuda psicológica, médica, jurídica ou financeira quando necessária.',
+        ],
+      },
+      {
+        id: 'como-funciona',
+        heading: 'Como funciona o atendimento',
+        paragraphs: [
+          'Os atendimentos são com hora marcada. No primeiro contato, diga qual assunto deseja conversar — vida amorosa, caminhos, decisões — e se procura atendimento presencial em Curitiba ou online. Você pode explicar a situação sem enviar documentos, fotos íntimas ou informações de outra pessoa.',
+          'Use somente os canais oficiais do Espaço Pai Laércio: WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276. Antes de agendar, confirme a disponibilidade, o local, a modalidade, o valor e as condições, e pergunte o que a consulta inclui.',
+          'Durante a conversa, você pode fazer as perguntas que preparou. Anotar as dúvidas antes ajuda a aproveitar o tempo e a sair da consulta com mais clareza sobre os próximos passos que dependem de você.',
+        ],
+        list: [
+          'Confirme valor, modalidade (presencial ou online) e o que a consulta inclui.',
+          'Prepare as perguntas que você quer fazer, por ordem de importância.',
+          'Escolha um lugar reservado para o atendimento online.',
+          'Pergunte como remarcar se surgir um imprevisto ou a conexão cair.',
+        ],
+      },
+      {
+        id: 'presencial-e-online',
+        heading: 'Presencial no Jardim Social e online para todo o Brasil',
+        paragraphs: [
+          'O atendimento presencial acontece no Jardim Social, em Curitiba, na Rua Frei Orlando, 437, com hora marcada. Confirme o horário e o endereço pelo canal oficial antes de sair de casa. Se você depende de transporte público ou precisa de acesso sem degraus, pergunte sobre a chegada antes de marcar.',
+          'O atendimento online atende o Paraná, Santa Catarina, Rio Grande do Sul, Goiás, Distrito Federal e todo o Brasil. Confirme como a conversa será feita e escolha um lugar onde consiga falar com tranquilidade e privacidade.',
+          'Moradores dos bairros de Curitiba e das cidades da região metropolitana podem usar os mesmos canais para confirmar as opções disponíveis e escolher a modalidade que combina com a sua rotina.',
+        ],
+      },
+      {
+        id: 'o-que-perguntar',
+        heading: 'O que perguntar antes de decidir',
+        paragraphs: [
+          'Antes de pagar qualquer valor, peça o valor da consulta e confirme o que ele inclui. Se sugerirem outro atendimento, pergunte se ele é opcional, quanto custa e como funciona o cancelamento.',
+          'Desconfie de quem promete resultado garantido, prazo certo para a volta de alguém ou mudança imediata de uma situação. Nenhuma consulta pode prometer isso — e quem promete está vendendo uma certeza que não existe.',
+          'Se você está em sofrimento intenso, considere também buscar apoio profissional de saúde. A orientação espiritual pode caminhar junto com esse cuidado, mas não o substitui.',
+        ],
+      },
+      {
+        id: 'depois-da-consulta',
+        heading: 'Depois da consulta: o que fica com você',
+        paragraphs: [
+          'A consulta é um momento de reflexão e orientação. As decisões que vêm depois — conversar, esperar, mudar de atitude ou encerrar um ciclo — continuam sendo suas, no seu tempo.',
+          'Se a outra pessoa pediu distância ou bloqueou o contato, respeite o limite. Não use outros perfis, números ou amigos para contornar o pedido. Quando houve violência, ameaças ou medo, a prioridade é a sua segurança, não reatar.',
+          'Guarde as anotações da conversa e releia com calma nos dias seguintes. Se surgirem novas dúvidas, volte ao canal oficial e pergunte como funciona um novo agendamento, sem compromisso.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Como funciona a consulta com búzios?',
+        'É uma conversa de orientação espiritual, com hora marcada, que pode incluir búzios e cartas conforme a condução do atendimento. Você traz as suas dúvidas e o momento que está vivendo; a consulta pertence ao campo da fé e não garante acontecimentos.',
+      ],
+      [
+        'A consulta com búzios pode ser online?',
+        'Sim. O atendimento online é para o Paraná, Santa Catarina, Rio Grande do Sul, Goiás, Distrito Federal e todo o Brasil. Confirme o canal utilizado e o horário combinado, e escolha um lugar reservado para conversar.',
+      ],
+      [
+        'Onde é o atendimento presencial em Curitiba?',
+        'No Jardim Social, em Curitiba, na Rua Frei Orlando, 437, com hora marcada. Confirme horário e endereço pelos canais oficiais — WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276 — antes de sair de casa.',
+      ],
+      [
+        'A consulta garante que a pessoa amada volte?',
+        'Não. Nenhuma prática espiritual garante que alguém volte, mude de ideia ou passe a sentir algo, nem determina prazo para reconciliação. Desconfie de quem promete volta garantida.',
+      ],
+      [
+        'O que perguntar antes de agendar a consulta?',
+        'Pergunte o valor e o que ele inclui, se outro atendimento sugerido é opcional, quanto custa e como funciona o cancelamento. Confirme local, horário e canal antes de agendar ou pagar.',
+      ],
+    ],
+  },
+  {
+    slug: 'uniao-de-casais-orientacao-espiritual-para-o-relacionamento',
+    title: 'União de casais: o que é a orientação espiritual para o relacionamento e como funciona a consulta',
+    description:
+      'União de casais é um dos atendimentos do Espaço Pai Laércio, presencial em Curitiba e online para todo o Brasil. Entenda como funciona a consulta, o que perguntar antes de decidir e o que nenhuma orientação pode prometer.',
+    datePublished: '2026-12-08',
+    cover: '/assets/blog/capa-uniao-de-casais.svg',
+    coverAlt: 'Vela acesa em ambiente sereno — união de casais no Espaço Pai Laércio, em Curitiba',
+    sections: [
+      {
+        id: 'o-que-e',
+        heading: 'O que é a união de casais no contexto espiritual',
+        paragraphs: [
+          'União de casais é uma expressão usada em contextos espirituais para práticas simbólicas ligadas ao fortalecimento da vida a dois. As práticas variam entre tradições e cada casa conduz o trabalho de acordo com os seus fundamentos.',
+          'Quem procura esse atendimento geralmente está vivendo uma crise, um distanciamento ou uma fase de muitas brigas, e busca um espaço de orientação para refletir sobre o relacionamento. A conversa começa pela escuta do seu momento, sem a obrigação de decidir tudo no mesmo dia.',
+          'É importante saber, antes de qualquer decisão, que nenhuma prática espiritual garante que o relacionamento melhore, que alguém mude de atitude ou que um casal permaneça junto. Reaproximação depende de escolhas, mudanças e vontade das duas pessoas.',
+        ],
+      },
+      {
+        id: 'como-funciona-a-consulta',
+        heading: 'Como funciona a consulta',
+        paragraphs: [
+          'Os atendimentos são com hora marcada. No primeiro contato, conte em linhas gerais o que está acontecendo e se procura atendimento presencial em Curitiba ou online. Você pode explicar a situação sem enviar documentos, fotos íntimas ou informações da outra pessoa.',
+          'A consulta pode incluir búzios e cartas, conforme a condução do atendimento. Use somente os canais oficiais do Espaço Pai Laércio: WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276.',
+          'Antes de agendar, confirme a disponibilidade, o local, a modalidade, o valor e as condições. Pergunte como a consulta acontece, o que ela inclui e o que fica combinado antes de decidir.',
+        ],
+        list: [
+          'Qual é o valor da consulta e o que ele inclui?',
+          'O atendimento sugerido é opcional? Quanto custa e como funciona o cancelamento?',
+          'A consulta é presencial ou online? Quanto tempo dura?',
+          'O que preciso confirmar antes de agendar (local, horário, canal)?',
+        ],
+      },
+      {
+        id: 'presencial-ou-online',
+        heading: 'Presencial no Jardim Social e online para todo o Brasil',
+        paragraphs: [
+          'O atendimento presencial acontece no Jardim Social, em Curitiba, na Rua Frei Orlando, 437, com hora marcada. Confirme o horário e o endereço pelo canal oficial antes de sair de casa.',
+          'O atendimento online atende o Paraná, Santa Catarina, Rio Grande do Sul, Goiás, Distrito Federal e todo o Brasil. Confirme como a conversa será feita, escolha um lugar reservado e pergunte como remarcar se a conexão cair.',
+          'Moradores dos bairros de Curitiba e das cidades da região metropolitana podem usar os mesmos canais para confirmar as opções disponíveis. A escolha da modalidade depende da sua rotina e do que for combinado no agendamento.',
+        ],
+      },
+      {
+        id: 'limites-e-respeito',
+        heading: 'Limites, respeito e segurança',
+        paragraphs: [
+          'Ninguém pode controlar os sentimentos de outra pessoa. Se o seu parceiro ou a sua parceira pediu distância ou bloqueou o contato, respeite o limite: não use outros perfis, números ou amigos para contornar o pedido.',
+          'Quando houve violência, ameaças ou medo, a prioridade é a sua segurança, não manter a união. Nesse caso, procure ajuda especializada e os canais de proteção disponíveis na sua cidade.',
+          'A orientação espiritual não substitui terapia de casal, ajuda psicológica ou orientação jurídica quando necessárias. Ela pode ser um espaço complementar de reflexão, dentro do campo da fé.',
+        ],
+      },
+      {
+        id: 'o-que-nao-promete',
+        heading: 'O que a orientação espiritual não promete',
+        paragraphs: [
+          'Práticas espirituais pertencem ao campo da fé. Elas não permitem garantir a permanência do casal, o fim das brigas ou um prazo para as coisas melhorarem. Desconfie de quem usa palavras como “forte”, “imediato” ou “garantido” para prometer um desfecho.',
+          'O que a consulta pode oferecer é um momento de escuta e orientação para você refletir sobre o relacionamento, as suas escolhas e os próximos passos que dependem de você.',
+          'Se depois da conversa você quiser pensar com calma antes de qualquer outra decisão, esse tempo é seu. Nenhum atendimento sério exige decisão imediata sob pressão.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'O que é união de casais?',
+        'É uma expressão usada em contextos espirituais para práticas simbólicas ligadas ao fortalecimento da vida a dois. As práticas variam entre tradições, e nenhuma delas garante que o relacionamento melhore ou que o casal permaneça junto.',
+      ],
+      [
+        'A união de casais garante que o relacionamento melhore?',
+        'Não. Práticas espirituais pertencem ao campo da fé e não permitem garantir mudanças de atitude, o fim das crises ou um prazo para reconciliação. Desconfie de quem promete resultado garantido.',
+      ],
+      [
+        'Preciso levar meu parceiro ou minha parceira à consulta?',
+        'Não. A consulta é uma conversa com você, sobre o seu momento e as suas dúvidas. Ninguém pode controlar os sentimentos de outra pessoa, e a vontade dela deve ser respeitada.',
+      ],
+      [
+        'O atendimento é presencial ou online?',
+        'Os dois. O presencial é no Jardim Social, em Curitiba, na Rua Frei Orlando, 437, com hora marcada. O online é para o Paraná, Santa Catarina, Rio Grande do Sul, Goiás, Distrito Federal e todo o Brasil.',
+      ],
+      [
+        'O que perguntar antes de contratar?',
+        'Pergunte o valor da consulta e o que ele inclui, se outro atendimento sugerido é opcional, quanto custa e como funciona o cancelamento. Confirme local, horário e canal antes de agendar ou pagar.',
+      ],
+    ],
+  },
 ];
 
 export const BLOG_BASE_URL = 'https://www.amarracaoamorosacuritiba.shop/blog';

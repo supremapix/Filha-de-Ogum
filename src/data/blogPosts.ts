@@ -521,6 +521,174 @@ export const BLOG_POSTS: BlogPost[] = [
       ],
     ],
   },
+  {
+    slug: 'limpeza-espiritual-em-curitiba-como-funciona-o-atendimento',
+    title: 'Limpeza espiritual em Curitiba: como funciona o atendimento e o que perguntar antes de decidir',
+    description:
+      'Entenda o que significa limpeza espiritual no contexto da orientação com Pai Laércio, presencial no Jardim Social, em Curitiba, e online para todo o Brasil — como funciona, o que confirmar e o que nenhuma prática pode prometer.',
+    datePublished: '2026-12-09',
+    cover: '/assets/blog/capa-limpeza-espiritual.svg',
+    coverAlt: 'Vela branca acesa com ervas verdes sobre mesa de madeira — limpeza espiritual no Espaço Pai Laércio, em Curitiba',
+    sections: [
+      {
+        id: 'o-que-significa',
+        heading: 'O que significa limpeza espiritual',
+        paragraphs: [
+          'Limpeza espiritual é uma expressão usada em diferentes tradições religiosas e espirituais para práticas simbólicas ligadas a um momento de renovação, proteção ou reorganização da vida. As práticas e os seus significados variam de uma casa para outra, e o nome, sozinho, não diz como um atendimento será conduzido.',
+          'No Espaço Pai Laércio, a conversa começa pela escuta: o que você está vivendo, quais são as suas dúvidas e o que espera da orientação. A partir dessa conversa, você entende se a limpeza espiritual faz sentido para o seu momento e quais são as etapas e as condições antes de decidir qualquer coisa.',
+          'É importante saber, desde o início, que práticas espirituais pertencem ao campo da fé. Elas não garantem mudanças na vida de ninguém, não afastam problemas com prazo certo e não substituem cuidados de saúde, acompanhamento psicológico ou orientação profissional quando necessários.',
+        ],
+      },
+      {
+        id: 'como-funciona',
+        heading: 'Como funciona o atendimento',
+        paragraphs: [
+          'Os atendimentos são com hora marcada. No primeiro contato, diga qual assunto deseja conversar — vida amorosa, caminhos, um momento de mudança — e se procura atendimento presencial em Curitiba ou online. Você pode explicar a situação sem enviar documentos, fotos íntimas ou informações de outra pessoa.',
+          'A consulta pode incluir búzios e cartas, conforme a condução do atendimento, para orientar a conversa antes de qualquer decisão. Use somente os canais oficiais do Espaço Pai Laércio: WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276.',
+          'Antes de agendar, confirme a disponibilidade, o local, a modalidade, o valor e as condições. Pergunte o que a consulta inclui, quais etapas estão previstas e o que fica combinado — sem pressa e sem a obrigação de decidir no mesmo dia.',
+        ],
+        list: [
+          'Confirme valor, modalidade (presencial ou online) e o que a consulta inclui.',
+          'Pergunte quais etapas estão previstas e se alguma delas é opcional.',
+          'Escolha um lugar reservado para o atendimento online.',
+          'Pergunte como remarcar se surgir um imprevisto ou a conexão cair.',
+        ],
+      },
+      {
+        id: 'presencial-e-online',
+        heading: 'Presencial no Jardim Social e online para todo o Brasil',
+        paragraphs: [
+          'O atendimento presencial acontece no Jardim Social, em Curitiba, na Rua Frei Orlando, 437, com hora marcada. Confirme o horário e o endereço pelo canal oficial antes de sair de casa. Se você depende de transporte público ou precisa de acesso sem degraus, pergunte sobre a chegada antes de marcar.',
+          'O atendimento online atende o Paraná, Santa Catarina, Rio Grande do Sul, Goiás, Distrito Federal e todo o Brasil. Confirme como a conversa será feita e escolha um lugar onde consiga falar com tranquilidade e privacidade.',
+          'Moradores dos bairros de Curitiba, como no Batel, no Centro, no Pinheirinho e no Água Verde, e das cidades da região metropolitana podem usar os mesmos canais para confirmar as opções disponíveis e escolher a modalidade que combina com a sua rotina.',
+        ],
+      },
+      {
+        id: 'o-que-perguntar',
+        heading: 'O que perguntar antes de decidir',
+        paragraphs: [
+          'Antes de pagar qualquer valor, peça o valor da consulta e confirme o que ele inclui. Se sugerirem outro atendimento, pergunte se ele é opcional, quanto custa e como funciona o cancelamento. Não suponha que a limpeza espiritual seja igual ao atendimento descrito em outro site.',
+          'Desconfie de quem promete resultado garantido, prazo certo para a vida mudar ou usa medo para apressar a sua decisão. Nenhuma prática pode prometer isso — e quem promete está vendendo uma certeza que não existe.',
+          'Se você está em sofrimento intenso, considere também buscar apoio profissional de saúde. A orientação espiritual pode caminhar junto com esse cuidado, mas não o substitui. Não interrompa um tratamento por causa de uma orientação encontrada na internet.',
+        ],
+      },
+      {
+        id: 'o-que-nao-promete',
+        heading: 'O que a limpeza espiritual não promete',
+        paragraphs: [
+          'Práticas espirituais pertencem ao campo da fé. Elas não permitem garantir prosperidade, o fim de uma fase difícil ou mudanças nas escolhas de outras pessoas. Decisões, hábitos e circunstâncias concretas também fazem parte do caminho.',
+          'A orientação pode ser um espaço de reflexão sobre o seu momento, conforme as suas crenças. O que você faz a partir dessa conversa — as escolhas, os limites e os próximos passos — continua sendo seu.',
+          'Quando houver violência, ameaças ou medo, a prioridade é a sua segurança. Nesse caso, procure ajuda especializada e os canais de proteção disponíveis na sua cidade.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'O que é limpeza espiritual?',
+        'É uma expressão usada em diferentes tradições para práticas simbólicas ligadas a renovação e reorganização da vida. As práticas variam entre casas, e nenhuma delas garante mudanças com prazo certo.',
+      ],
+      [
+        'A limpeza espiritual garante que minha vida mude?',
+        'Não. Práticas espirituais pertencem ao campo da fé e não permitem garantir prosperidade, o fim de uma fase difícil ou mudanças nas escolhas de outras pessoas. Desconfie de quem promete resultado garantido.',
+      ],
+      [
+        'Como funciona o primeiro contato com Pai Laércio?',
+        'Os atendimentos são com hora marcada. Você explica a situação e tira as suas dúvidas pelos canais oficiais — WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276 — e confirma disponibilidade, valor e condições antes de decidir.',
+      ],
+      [
+        'O atendimento é presencial ou online?',
+        'Os dois. O presencial é no Jardim Social, em Curitiba, na Rua Frei Orlando, 437, com hora marcada. O online é para o Paraná, Santa Catarina, Rio Grande do Sul, Goiás, Distrito Federal e todo o Brasil.',
+      ],
+      [
+        'O que perguntar antes de contratar?',
+        'Pergunte o valor da consulta e o que ele inclui, quais etapas estão previstas, se outro atendimento sugerido é opcional, quanto custa e como funciona o cancelamento. Confirme local, horário e canal antes de agendar ou pagar.',
+      ],
+    ],
+  },
+  {
+    slug: 'consulta-com-cartas-em-curitiba-como-funciona',
+    title: 'Consulta com cartas em Curitiba: como funciona o atendimento presencial e online',
+    description:
+      'Entenda como funciona a consulta com cartas e búzios com Pai Laércio, presencial no Jardim Social, em Curitiba, e online para todo o Brasil — o que perguntar, como agendar e o que nenhuma consulta pode prometer.',
+    datePublished: '2026-12-09',
+    cover: '/assets/blog/capa-consulta-com-cartas.svg',
+    coverAlt: 'Cartas sobre tecido escuro ao lado de vela acesa — consulta com cartas no Espaço Pai Laércio, em Curitiba',
+    sections: [
+      {
+        id: 'o-que-e-a-consulta',
+        heading: 'O que é a consulta com cartas',
+        paragraphs: [
+          'A consulta com cartas é um oráculo usado em contextos espirituais para orientar quem busca clareza sobre um momento da vida. As interpretações variam entre tradições e cada casa conduz a consulta de acordo com os seus fundamentos.',
+          'No Espaço Pai Laércio, a consulta pode incluir cartas e búzios, conforme a condução do atendimento. A conversa começa pela escuta: o que você está vivendo, quais são as suas dúvidas e o que espera da orientação.',
+          'É importante saber, antes de agendar, que a consulta pertence ao campo da fé. Ela não garante acontecimentos, não determina o futuro de ninguém e não substitui ajuda psicológica, médica, jurídica ou financeira quando necessária.',
+        ],
+      },
+      {
+        id: 'como-funciona',
+        heading: 'Como funciona o atendimento',
+        paragraphs: [
+          'Os atendimentos são com hora marcada. No primeiro contato, diga qual assunto deseja conversar — vida amorosa, caminhos, decisões — e se procura atendimento presencial em Curitiba ou online. Você pode explicar a situação sem enviar documentos, fotos íntimas ou informações de outra pessoa.',
+          'Use somente os canais oficiais do Espaço Pai Laércio: WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276. Antes de agendar, confirme a disponibilidade, o local, a modalidade, o valor e as condições, e pergunte o que a consulta inclui.',
+          'Durante a conversa, você pode fazer as perguntas que preparou. Anotar as dúvidas antes ajuda a aproveitar o tempo e a sair da consulta com mais clareza sobre os próximos passos que dependem de você.',
+        ],
+        list: [
+          'Confirme valor, modalidade (presencial ou online) e o que a consulta inclui.',
+          'Prepare as perguntas que você quer fazer, por ordem de importância.',
+          'Escolha um lugar reservado para o atendimento online.',
+          'Pergunte como remarcar se surgir um imprevisto ou a conexão cair.',
+        ],
+      },
+      {
+        id: 'presencial-e-online',
+        heading: 'Presencial no Jardim Social e online para todo o Brasil',
+        paragraphs: [
+          'O atendimento presencial acontece no Jardim Social, em Curitiba, na Rua Frei Orlando, 437, com hora marcada. Confirme o horário e o endereço pelo canal oficial antes de sair de casa. Se você depende de transporte público ou precisa de acesso sem degraus, pergunte sobre a chegada antes de marcar.',
+          'O atendimento online atende o Paraná, Santa Catarina, Rio Grande do Sul, Goiás, Distrito Federal e todo o Brasil. Confirme como a conversa será feita e escolha um lugar onde consiga falar com tranquilidade e privacidade.',
+          'Moradores dos bairros de Curitiba, como no Santa Felicidade, no Cajuru, no Portão e no Novo Mundo, e das cidades da região metropolitana podem usar os mesmos canais para confirmar as opções disponíveis e escolher a modalidade que combina com a sua rotina.',
+        ],
+      },
+      {
+        id: 'o-que-perguntar',
+        heading: 'O que perguntar antes de decidir',
+        paragraphs: [
+          'Antes de pagar qualquer valor, peça o valor da consulta e confirme o que ele inclui. Se sugerirem outro atendimento, pergunte se ele é opcional, quanto custa e como funciona o cancelamento.',
+          'Desconfie de quem promete resultado garantido, prazo certo para a volta de alguém ou mudança imediata de uma situação. Nenhuma consulta pode prometer isso — e quem promete está vendendo uma certeza que não existe.',
+          'Se você está em sofrimento intenso, considere também buscar apoio profissional de saúde. A orientação espiritual pode caminhar junto com esse cuidado, mas não o substitui.',
+        ],
+      },
+      {
+        id: 'o-que-nao-promete',
+        heading: 'O que a consulta com cartas não promete',
+        paragraphs: [
+          'Oráculos pertencem ao campo da fé. Eles não permitem garantir o retorno de alguém, controlar sentimentos ou determinar um prazo para reconciliação. Reaproximação depende de escolhas, mudanças e vontade das duas pessoas.',
+          'Se a outra pessoa pediu distância ou bloqueou o contato, respeite o limite. Não use outros perfis, números ou amigos para contornar o pedido. Se houver uma pendência prática, use apenas um canal apropriado, sem insistência.',
+          'Quando houve violência, ameaças ou medo, a prioridade é a sua segurança, não reatar. Nesse caso, procure ajuda especializada e os canais de proteção disponíveis na sua cidade.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'O que é a consulta com cartas?',
+        'É um oráculo usado em contextos espirituais para orientar quem busca clareza sobre um momento da vida. As interpretações variam entre tradições, e nenhuma consulta garante acontecimentos.',
+      ],
+      [
+        'A consulta com cartas garante que a pessoa volte?',
+        'Não. Práticas espirituais pertencem ao campo da fé e não permitem garantir o retorno de alguém, controlar sentimentos ou determinar um prazo para reconciliação. Desconfie de quem promete volta garantida.',
+      ],
+      [
+        'Como funciona a primeira conversa com Pai Laércio?',
+        'Os atendimentos são com hora marcada. Você explica a situação e tira as suas dúvidas pelos canais oficiais — WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276 — e confirma disponibilidade, valor e condições antes de decidir.',
+      ],
+      [
+        'O atendimento é presencial ou online?',
+        'Os dois. O presencial é no Jardim Social, em Curitiba, na Rua Frei Orlando, 437, com hora marcada. O online é para o Paraná, Santa Catarina, Rio Grande do Sul, Goiás, Distrito Federal e todo o Brasil.',
+      ],
+      [
+        'O que perguntar antes de contratar?',
+        'Pergunte o valor da consulta e o que ele inclui, se outro atendimento sugerido é opcional, quanto custa e como funciona o cancelamento. Confirme local, horário e canal antes de agendar ou pagar.',
+      ],
+    ],
+  },
 ];
 
 export const BLOG_BASE_URL = 'https://www.amarracaoamorosacuritiba.shop/blog';

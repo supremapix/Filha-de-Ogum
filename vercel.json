@@ -1325,6 +1325,22 @@
       "source": "/local/goianesia/"
     },
     {
+      "destination": "/blog/limpeza-espiritual-em-curitiba-como-funciona-o-atendimento/index.html",
+      "source": "/blog/limpeza-espiritual-em-curitiba-como-funciona-o-atendimento"
+    },
+    {
+      "destination": "/blog/limpeza-espiritual-em-curitiba-como-funciona-o-atendimento/index.html",
+      "source": "/blog/limpeza-espiritual-em-curitiba-como-funciona-o-atendimento/"
+    },
+    {
+      "destination": "/blog/consulta-com-cartas-em-curitiba-como-funciona/index.html",
+      "source": "/blog/consulta-com-cartas-em-curitiba-como-funciona"
+    },
+    {
+      "destination": "/blog/consulta-com-cartas-em-curitiba-como-funciona/index.html",
+      "source": "/blog/consulta-com-cartas-em-curitiba-como-funciona/"
+    },
+    {
       "destination": "/spa.html",
       "source": "/(.*)"
     }

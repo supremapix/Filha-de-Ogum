@@ -1341,6 +1341,462 @@
       "source": "/blog/consulta-com-cartas-em-curitiba-como-funciona/"
     },
     {
+      "destination": "/local/alto-boqueirao/index.html",
+      "source": "/local/alto-boqueirao"
+    },
+    {
+      "destination": "/local/alto-boqueirao/index.html",
+      "source": "/local/alto-boqueirao/"
+    },
+    {
+      "destination": "/local/augusta/index.html",
+      "source": "/local/augusta"
+    },
+    {
+      "destination": "/local/augusta/index.html",
+      "source": "/local/augusta/"
+    },
+    {
+      "destination": "/local/lamenha-pequena/index.html",
+      "source": "/local/lamenha-pequena"
+    },
+    {
+      "destination": "/local/lamenha-pequena/index.html",
+      "source": "/local/lamenha-pequena/"
+    },
+    {
+      "destination": "/local/riviera/index.html",
+      "source": "/local/riviera"
+    },
+    {
+      "destination": "/local/riviera/index.html",
+      "source": "/local/riviera/"
+    },
+    {
+      "destination": "/local/sao-joao/index.html",
+      "source": "/local/sao-joao"
+    },
+    {
+      "destination": "/local/sao-joao/index.html",
+      "source": "/local/sao-joao/"
+    },
+    {
+      "destination": "/local/sao-miguel/index.html",
+      "source": "/local/sao-miguel"
+    },
+    {
+      "destination": "/local/sao-miguel/index.html",
+      "source": "/local/sao-miguel/"
+    },
+    {
+      "destination": "/local/taboao/index.html",
+      "source": "/local/taboao"
+    },
+    {
+      "destination": "/local/taboao/index.html",
+      "source": "/local/taboao/"
+    },
+    {
+      "destination": "/local/arapongas/index.html",
+      "source": "/local/arapongas"
+    },
+    {
+      "destination": "/local/arapongas/index.html",
+      "source": "/local/arapongas/"
+    },
+    {
+      "destination": "/local/cambe/index.html",
+      "source": "/local/cambe"
+    },
+    {
+      "destination": "/local/cambe/index.html",
+      "source": "/local/cambe/"
+    },
+    {
+      "destination": "/local/cianorte/index.html",
+      "source": "/local/cianorte"
+    },
+    {
+      "destination": "/local/cianorte/index.html",
+      "source": "/local/cianorte/"
+    },
+    {
+      "destination": "/local/ibipora/index.html",
+      "source": "/local/ibipora"
+    },
+    {
+      "destination": "/local/ibipora/index.html",
+      "source": "/local/ibipora/"
+    },
+    {
+      "destination": "/local/paranavai/index.html",
+      "source": "/local/paranavai"
+    },
+    {
+      "destination": "/local/paranavai/index.html",
+      "source": "/local/paranavai/"
+    },
+    {
+      "destination": "/local/rolandia/index.html",
+      "source": "/local/rolandia"
+    },
+    {
+      "destination": "/local/rolandia/index.html",
+      "source": "/local/rolandia/"
+    },
+    {
+      "destination": "/local/sarandi/index.html",
+      "source": "/local/sarandi"
+    },
+    {
+      "destination": "/local/sarandi/index.html",
+      "source": "/local/sarandi/"
+    },
+    {
+      "destination": "/local/uniao-da-vitoria/index.html",
+      "source": "/local/uniao-da-vitoria"
+    },
+    {
+      "destination": "/local/uniao-da-vitoria/index.html",
+      "source": "/local/uniao-da-vitoria/"
+    },
+    {
+      "destination": "/local/prudentopolis/index.html",
+      "source": "/local/prudentopolis"
+    },
+    {
+      "destination": "/local/prudentopolis/index.html",
+      "source": "/local/prudentopolis/"
+    },
+    {
+      "destination": "/local/camboriu/index.html",
+      "source": "/local/camboriu"
+    },
+    {
+      "destination": "/local/camboriu/index.html",
+      "source": "/local/camboriu/"
+    },
+    {
+      "destination": "/local/canoinhas/index.html",
+      "source": "/local/canoinhas"
+    },
+    {
+      "destination": "/local/canoinhas/index.html",
+      "source": "/local/canoinhas/"
+    },
+    {
+      "destination": "/local/cacador/index.html",
+      "source": "/local/cacador"
+    },
+    {
+      "destination": "/local/cacador/index.html",
+      "source": "/local/cacador/"
+    },
+    {
+      "destination": "/local/concordia/index.html",
+      "source": "/local/concordia"
+    },
+    {
+      "destination": "/local/concordia/index.html",
+      "source": "/local/concordia/"
+    },
+    {
+      "destination": "/local/mafra/index.html",
+      "source": "/local/mafra"
+    },
+    {
+      "destination": "/local/mafra/index.html",
+      "source": "/local/mafra/"
+    },
+    {
+      "destination": "/local/sao-bento-do-sul/index.html",
+      "source": "/local/sao-bento-do-sul"
+    },
+    {
+      "destination": "/local/sao-bento-do-sul/index.html",
+      "source": "/local/sao-bento-do-sul/"
+    },
+    {
+      "destination": "/local/tijucas/index.html",
+      "source": "/local/tijucas"
+    },
+    {
+      "destination": "/local/tijucas/index.html",
+      "source": "/local/tijucas/"
+    },
+    {
+      "destination": "/local/gaspar/index.html",
+      "source": "/local/gaspar"
+    },
+    {
+      "destination": "/local/gaspar/index.html",
+      "source": "/local/gaspar/"
+    },
+    {
+      "destination": "/local/indaial/index.html",
+      "source": "/local/indaial"
+    },
+    {
+      "destination": "/local/indaial/index.html",
+      "source": "/local/indaial/"
+    },
+    {
+      "destination": "/local/timbo/index.html",
+      "source": "/local/timbo"
+    },
+    {
+      "destination": "/local/timbo/index.html",
+      "source": "/local/timbo/"
+    },
+    {
+      "destination": "/local/xanxere/index.html",
+      "source": "/local/xanxere"
+    },
+    {
+      "destination": "/local/xanxere/index.html",
+      "source": "/local/xanxere/"
+    },
+    {
+      "destination": "/local/videira/index.html",
+      "source": "/local/videira"
+    },
+    {
+      "destination": "/local/videira/index.html",
+      "source": "/local/videira/"
+    },
+    {
+      "destination": "/local/curitibanos/index.html",
+      "source": "/local/curitibanos"
+    },
+    {
+      "destination": "/local/curitibanos/index.html",
+      "source": "/local/curitibanos/"
+    },
+    {
+      "destination": "/local/alvorada/index.html",
+      "source": "/local/alvorada"
+    },
+    {
+      "destination": "/local/alvorada/index.html",
+      "source": "/local/alvorada/"
+    },
+    {
+      "destination": "/local/cachoeirinha/index.html",
+      "source": "/local/cachoeirinha"
+    },
+    {
+      "destination": "/local/cachoeirinha/index.html",
+      "source": "/local/cachoeirinha/"
+    },
+    {
+      "destination": "/local/sapucaia-do-sul/index.html",
+      "source": "/local/sapucaia-do-sul"
+    },
+    {
+      "destination": "/local/sapucaia-do-sul/index.html",
+      "source": "/local/sapucaia-do-sul/"
+    },
+    {
+      "destination": "/local/guaiba/index.html",
+      "source": "/local/guaiba"
+    },
+    {
+      "destination": "/local/guaiba/index.html",
+      "source": "/local/guaiba/"
+    },
+    {
+      "destination": "/local/eldorado-do-sul/index.html",
+      "source": "/local/eldorado-do-sul"
+    },
+    {
+      "destination": "/local/eldorado-do-sul/index.html",
+      "source": "/local/eldorado-do-sul/"
+    },
+    {
+      "destination": "/local/ijui/index.html",
+      "source": "/local/ijui"
+    },
+    {
+      "destination": "/local/ijui/index.html",
+      "source": "/local/ijui/"
+    },
+    {
+      "destination": "/local/santo-angelo/index.html",
+      "source": "/local/santo-angelo"
+    },
+    {
+      "destination": "/local/santo-angelo/index.html",
+      "source": "/local/santo-angelo/"
+    },
+    {
+      "destination": "/local/sao-borja/index.html",
+      "source": "/local/sao-borja"
+    },
+    {
+      "destination": "/local/sao-borja/index.html",
+      "source": "/local/sao-borja/"
+    },
+    {
+      "destination": "/local/santana-do-livramento/index.html",
+      "source": "/local/santana-do-livramento"
+    },
+    {
+      "destination": "/local/santana-do-livramento/index.html",
+      "source": "/local/santana-do-livramento/"
+    },
+    {
+      "destination": "/local/lajeado/index.html",
+      "source": "/local/lajeado"
+    },
+    {
+      "destination": "/local/lajeado/index.html",
+      "source": "/local/lajeado/"
+    },
+    {
+      "destination": "/local/farroupilha/index.html",
+      "source": "/local/farroupilha"
+    },
+    {
+      "destination": "/local/farroupilha/index.html",
+      "source": "/local/farroupilha/"
+    },
+    {
+      "destination": "/local/esteio/index.html",
+      "source": "/local/esteio"
+    },
+    {
+      "destination": "/local/esteio/index.html",
+      "source": "/local/esteio/"
+    },
+    {
+      "destination": "/local/alegrete/index.html",
+      "source": "/local/alegrete"
+    },
+    {
+      "destination": "/local/alegrete/index.html",
+      "source": "/local/alegrete/"
+    },
+    {
+      "destination": "/local/camaqua/index.html",
+      "source": "/local/camaqua"
+    },
+    {
+      "destination": "/local/camaqua/index.html",
+      "source": "/local/camaqua/"
+    },
+    {
+      "destination": "/local/cidade-ocidental/index.html",
+      "source": "/local/cidade-ocidental"
+    },
+    {
+      "destination": "/local/cidade-ocidental/index.html",
+      "source": "/local/cidade-ocidental/"
+    },
+    {
+      "destination": "/local/santo-antonio-do-descoberto/index.html",
+      "source": "/local/santo-antonio-do-descoberto"
+    },
+    {
+      "destination": "/local/santo-antonio-do-descoberto/index.html",
+      "source": "/local/santo-antonio-do-descoberto/"
+    },
+    {
+      "destination": "/local/goianira/index.html",
+      "source": "/local/goianira"
+    },
+    {
+      "destination": "/local/goianira/index.html",
+      "source": "/local/goianira/"
+    },
+    {
+      "destination": "/local/inhumas/index.html",
+      "source": "/local/inhumas"
+    },
+    {
+      "destination": "/local/inhumas/index.html",
+      "source": "/local/inhumas/"
+    },
+    {
+      "destination": "/local/jaragua/index.html",
+      "source": "/local/jaragua"
+    },
+    {
+      "destination": "/local/jaragua/index.html",
+      "source": "/local/jaragua/"
+    },
+    {
+      "destination": "/local/morrinhos/index.html",
+      "source": "/local/morrinhos"
+    },
+    {
+      "destination": "/local/morrinhos/index.html",
+      "source": "/local/morrinhos/"
+    },
+    {
+      "destination": "/local/quirinopolis/index.html",
+      "source": "/local/quirinopolis"
+    },
+    {
+      "destination": "/local/quirinopolis/index.html",
+      "source": "/local/quirinopolis/"
+    },
+    {
+      "destination": "/local/porangatu/index.html",
+      "source": "/local/porangatu"
+    },
+    {
+      "destination": "/local/porangatu/index.html",
+      "source": "/local/porangatu/"
+    },
+    {
+      "destination": "/local/uruacu/index.html",
+      "source": "/local/uruacu"
+    },
+    {
+      "destination": "/local/uruacu/index.html",
+      "source": "/local/uruacu/"
+    },
+    {
+      "destination": "/local/mineiros/index.html",
+      "source": "/local/mineiros"
+    },
+    {
+      "destination": "/local/mineiros/index.html",
+      "source": "/local/mineiros/"
+    },
+    {
+      "destination": "/local/cristalina/index.html",
+      "source": "/local/cristalina"
+    },
+    {
+      "destination": "/local/cristalina/index.html",
+      "source": "/local/cristalina/"
+    },
+    {
+      "destination": "/local/padre-bernardo/index.html",
+      "source": "/local/padre-bernardo"
+    },
+    {
+      "destination": "/local/padre-bernardo/index.html",
+      "source": "/local/padre-bernardo/"
+    },
+    {
+      "destination": "/blog/amarracao-amorosa-e-pecado-o-que-considerar-antes-de-decidir/index.html",
+      "source": "/blog/amarracao-amorosa-e-pecado-o-que-considerar-antes-de-decidir"
+    },
+    {
+      "destination": "/blog/amarracao-amorosa-e-pecado-o-que-considerar-antes-de-decidir/index.html",
+      "source": "/blog/amarracao-amorosa-e-pecado-o-que-considerar-antes-de-decidir/"
+    },
+    {
+      "destination": "/blog/diferenca-entre-amarracao-amorosa-e-simpatia/index.html",
+      "source": "/blog/diferenca-entre-amarracao-amorosa-e-simpatia"
+    },
+    {
+      "destination": "/blog/diferenca-entre-amarracao-amorosa-e-simpatia/index.html",
+      "source": "/blog/diferenca-entre-amarracao-amorosa-e-simpatia/"
+    },
+    {
       "destination": "/spa.html",
       "source": "/(.*)"
     }

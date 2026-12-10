@@ -689,6 +689,174 @@ export const BLOG_POSTS: BlogPost[] = [
       ],
     ],
   },
+  {
+    slug: 'amarracao-amorosa-e-pecado-o-que-considerar-antes-de-decidir',
+    title: 'Amarração amorosa é pecado? O que considerar sobre fé e consciência antes de decidir',
+    description:
+      'Amarração amorosa é pecado? Entenda por que a resposta depende da fé de cada pessoa, o que perguntar em uma consulta de orientação espiritual em Curitiba e por que nenhuma prática pode prometer resultado.',
+    datePublished: '2026-12-10',
+    cover: '/assets/blog/capa-amarracao-amorosa-e-pecado.svg',
+    coverAlt: 'Vela vermelha acesa e rosas vermelhas sobre mesa de madeira, com casal de mãos dadas desfocado ao fundo — amarração amorosa e fé no Espaço Pai Laércio, em Curitiba',
+    sections: [
+      {
+        id: 'resposta-depende-da-fe',
+        heading: 'A resposta depende da fé de cada pessoa',
+        paragraphs: [
+          'Quem pesquisa se amarração amorosa é pecado geralmente está dividida entre o desejo de resolver uma situação amorosa e o receio de contrariar a própria fé. Não existe uma resposta única que valha para todas as pessoas: cada tradição religiosa e espiritual enxerga práticas como a amarração de um jeito, e a consciência de quem procura também faz parte da decisão.',
+          'Algumas igrejas condenam qualquer prática espiritual fora dos seus ensinamentos. Outras tradições, como as de matriz africana, entendem os trabalhos espirituais dentro dos seus próprios fundamentos, com regras e responsabilidades. Por isso, antes de decidir, vale conversar com uma referência da sua própria fé e ouvir, sem pressa, como o tema é tratado nela.',
+          'Este texto não pretende dizer o que você deve acreditar. A proposta é organizar as perguntas que ajudam a decidir com calma: o que a sua fé ensina, o que você espera de uma consulta e o que nenhuma prática pode prometer.',
+        ],
+      },
+      {
+        id: 'o-que-esta-em-jogo',
+        heading: 'O que está em jogo na sua decisão',
+        paragraphs: [
+          'Além da questão religiosa, existe uma questão prática: o que você espera que aconteça. Práticas espirituais pertencem ao campo da fé e não permitem garantir o retorno de alguém, controlar sentimentos ou determinar um prazo para reconciliação. Quem promete resultado garantido está vendendo uma certeza que não existe, em qualquer tradição.',
+          'Também vale olhar para a situação concreta. Se a outra pessoa pediu distância ou bloqueou o contato, respeite o limite: não use outros perfis, números ou amigos para contornar o pedido. Uma reaproximação, quando acontece, depende de escolhas, mudanças e vontade das duas pessoas.',
+          'Se a dúvida sobre pecado gera culpa ou sofrimento intenso, considere também buscar apoio profissional de saúde ou uma conversa com alguém de confiança da sua fé. A orientação espiritual pode caminhar junto com esse cuidado, mas não o substitui.',
+        ],
+        list: [
+          'O que a sua fé ensina sobre práticas espirituais como a amarração?',
+          'Você está decidindo com calma ou movida pelo medo de perder alguém?',
+          'O que você espera da consulta — e isso é algo que alguém pode prometer?',
+          'A outra pessoa pediu distância? Esse limite está sendo respeitado?',
+        ],
+      },
+      {
+        id: 'como-funciona-a-consulta',
+        heading: 'Como funciona a consulta de orientação',
+        paragraphs: [
+          'No Espaço Pai Laércio, os atendimentos são com hora marcada e a conversa começa pela escuta: o que você está vivendo, quais são as suas dúvidas e o que espera da orientação. A consulta pode incluir búzios e cartas, conforme a condução do atendimento, antes de qualquer decisão.',
+          'Você pode explicar a situação sem enviar documentos, fotos íntimas ou informações de outra pessoa, e pode fazer perguntas sobre os fundamentos do atendimento — inclusive sobre como o tema da fé é tratado na casa. Use somente os canais oficiais: WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276.',
+          'Antes de agendar, confirme a disponibilidade, o local, a modalidade, o valor e as condições. Pergunte o que a consulta inclui, se outro atendimento sugerido é opcional, quanto custa e como funciona o cancelamento — sem a obrigação de decidir no mesmo dia.',
+        ],
+      },
+      {
+        id: 'presencial-e-online',
+        heading: 'Presencial no Jardim Social e online para todo o Brasil',
+        paragraphs: [
+          'O atendimento presencial acontece no Jardim Social, em Curitiba, na Rua Frei Orlando, 437, com hora marcada. Confirme o horário e o endereço pelo canal oficial antes de sair de casa.',
+          'O atendimento online atende o Paraná, Santa Catarina, Rio Grande do Sul, Goiás, Distrito Federal e todo o Brasil. Escolha um lugar onde consiga falar com tranquilidade e privacidade.',
+          'Moradores dos bairros de Curitiba, como no Alto Boqueirão, no Taboão, no São João e no São Miguel, e das cidades da região metropolitana podem usar os mesmos canais para confirmar as opções disponíveis.',
+        ],
+      },
+      {
+        id: 'decidir-sem-pressa',
+        heading: 'Decidir sem pressa é parte do cuidado',
+        paragraphs: [
+          'Desconfie de quem usa medo, culpa ou urgência para apressar a sua decisão — por exemplo, dizendo que algo ruim vai acontecer se você não pagar hoje. Uma conversa séria sobre fé e consciência não precisa de pressão.',
+          'Se, depois de refletir, você entender que a prática não combina com a sua fé, essa também é uma resposta válida, e ninguém deve tentar convencer você do contrário. Se entender que combina, confirme valor, condições e o que está incluído antes de qualquer pagamento.',
+          'Quando houve violência, ameaças ou medo na relação, a prioridade é a sua segurança, não reatar. Nesse caso, procure ajuda especializada e os canais de proteção disponíveis na sua cidade.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Amarração amorosa é pecado?',
+        'Depende da fé de cada pessoa. Algumas igrejas condenam práticas espirituais fora dos seus ensinamentos; tradições de matriz africana as entendem dentro dos seus fundamentos. Vale conversar com uma referência da sua própria fé antes de decidir.',
+      ],
+      [
+        'Posso fazer perguntas sobre fé na consulta?',
+        'Sim. A conversa começa pela escuta e você pode perguntar como o tema é tratado na casa, o que a consulta inclui e quais são as condições, sem a obrigação de decidir no mesmo dia.',
+      ],
+      [
+        'A amarração garante que a pessoa volte?',
+        'Não. Práticas espirituais pertencem ao campo da fé e não permitem garantir o retorno de alguém, controlar sentimentos ou determinar um prazo para reconciliação. Desconfie de quem promete resultado garantido.',
+      ],
+      [
+        'Como funciona o primeiro contato com Pai Laércio?',
+        'Os atendimentos são com hora marcada. Você explica a situação e tira as suas dúvidas pelos canais oficiais — WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276 — e confirma disponibilidade, valor e condições antes de decidir.',
+      ],
+      [
+        'O atendimento é presencial ou online?',
+        'Os dois. O presencial é no Jardim Social, em Curitiba, na Rua Frei Orlando, 437, com hora marcada. O online é para o Paraná, Santa Catarina, Rio Grande do Sul, Goiás, Distrito Federal e todo o Brasil.',
+      ],
+    ],
+  },
+  {
+    slug: 'diferenca-entre-amarracao-amorosa-e-simpatia',
+    title: 'Diferença entre amarração amorosa e simpatia: o que cada termo significa',
+    description:
+      'Entenda a diferença entre amarração amorosa e simpatia, por que os termos se confundem na internet, como funciona a consulta de orientação espiritual em Curitiba e o que nenhuma das duas pode prometer.',
+    datePublished: '2026-12-10',
+    cover: '/assets/blog/capa-diferenca-amarracao-simpatia.svg',
+    coverAlt: 'Vela branca e vela rosa acesas com pétalas de rosa e copo de água sobre tecido escuro — diferença entre amarração amorosa e simpatia no Espaço Pai Laércio, em Curitiba',
+    sections: [
+      {
+        id: 'o-que-e-simpatia',
+        heading: 'O que é simpatia',
+        paragraphs: [
+          'Simpatia é o nome popular dado a práticas caseiras e rituais simples, geralmente feitos pela própria pessoa, que circulam em conversas, revistas e redes sociais: acender uma vela, escrever um nome, guardar um objeto. Não há uma tradição única por trás do termo, e as receitas variam de fonte para fonte.',
+          'Por ser um termo popular, a mesma simpatia aparece com passos diferentes em cada site, muitas vezes com promessas de prazo e resultado. Essas promessas não têm como ser cumpridas: nenhuma prática caseira garante o retorno de alguém ou uma mudança de sentimentos.',
+          'Se você faz uma simpatia como um gesto pessoal de fé ou de reflexão, o cuidado principal é com a sua segurança e com as suas expectativas: velas acesas exigem atenção, e o gesto não substitui conversas, limites e decisões concretas na relação.',
+        ],
+      },
+      {
+        id: 'o-que-e-amarracao',
+        heading: 'O que é amarração amorosa',
+        paragraphs: [
+          'Amarração amorosa é um termo usado para trabalhos espirituais conduzidos dentro de uma tradição religiosa ou espiritual, por uma pessoa com fundamentos naquela casa. Diferente da simpatia caseira, costuma envolver uma consulta prévia — que pode incluir búzios e cartas — para entender a situação antes de qualquer decisão.',
+          'As práticas e os significados variam entre casas e tradições, e o nome, sozinho, não diz como um atendimento será conduzido. Por isso, antes de contratar qualquer coisa, pergunte como funciona, o que está incluído, qual é o valor e quais são as condições.',
+          'Assim como a simpatia, a amarração pertence ao campo da fé. Ela não garante acontecimentos, não controla sentimentos de outra pessoa e não determina prazo para reconciliação. Quem promete resultado garantido está vendendo uma certeza que não existe.',
+        ],
+      },
+      {
+        id: 'principais-diferencas',
+        heading: 'As principais diferenças, em resumo',
+        paragraphs: [
+          'A simpatia é uma prática popular e caseira, feita pela própria pessoa a partir de receitas que circulam sem uma tradição única. A amarração é um trabalho conduzido dentro de uma casa e de uma tradição, geralmente depois de uma consulta de orientação.',
+          'Outra diferença está no compromisso envolvido: a simpatia costuma ser um gesto individual e sem custo; a consulta e o atendimento espiritual têm valor, condições e etapas que devem ser confirmados antes. Em nenhum dos dois casos existe garantia de resultado.',
+          'Na internet, os termos se misturam porque muitos sites usam as duas palavras para atrair buscas. Quando um anúncio promete volta em poucos dias ou resultado certo, desconfie — seja ele chamado de simpatia, amarração ou qualquer outro nome.',
+        ],
+        list: [
+          'Simpatia: prática popular e caseira, feita pela própria pessoa.',
+          'Amarração: trabalho conduzido dentro de uma tradição, após consulta.',
+          'As duas pertencem ao campo da fé e não garantem resultado.',
+          'Promessa de prazo ou de volta garantida é sinal de alerta em qualquer anúncio.',
+        ],
+      },
+      {
+        id: 'como-funciona-a-consulta',
+        heading: 'Como funciona a consulta no Espaço Pai Laércio',
+        paragraphs: [
+          'Os atendimentos são com hora marcada. No primeiro contato, diga qual assunto deseja conversar — vida amorosa, reconciliação, dúvidas sobre práticas espirituais — e se procura atendimento presencial em Curitiba ou online. Você pode explicar a situação sem enviar documentos, fotos íntimas ou informações de outra pessoa.',
+          'A consulta pode incluir búzios e cartas, conforme a condução do atendimento, para orientar a conversa antes de qualquer decisão. Use somente os canais oficiais: WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276.',
+          'O atendimento presencial acontece no Jardim Social, em Curitiba, na Rua Frei Orlando, 437. O online atende o Paraná, Santa Catarina, Rio Grande do Sul, Goiás, Distrito Federal e todo o Brasil. Moradores dos bairros de Curitiba, como no Augusta, no Riviera, no Lamenha Pequena e no Alto Boqueirão, podem usar os mesmos canais.',
+        ],
+      },
+      {
+        id: 'o-que-perguntar',
+        heading: 'O que perguntar antes de decidir',
+        paragraphs: [
+          'Antes de pagar qualquer valor, peça o valor da consulta e confirme o que ele inclui. Se sugerirem outro atendimento, pergunte se ele é opcional, quanto custa e como funciona o cancelamento. Não suponha que o atendimento seja igual ao descrito em outro site.',
+          'Se a outra pessoa pediu distância ou bloqueou o contato, respeite o limite. Não use outros perfis, números ou amigos para contornar o pedido. Reaproximação depende de escolhas, mudanças e vontade das duas pessoas.',
+          'Se você está em sofrimento intenso, considere também buscar apoio profissional de saúde. A orientação espiritual pode caminhar junto com esse cuidado, mas não o substitui. Quando houver violência, ameaças ou medo, a prioridade é a sua segurança.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Qual é a diferença entre amarração amorosa e simpatia?',
+        'A simpatia é uma prática popular e caseira, feita pela própria pessoa a partir de receitas que circulam sem uma tradição única. A amarração é um trabalho conduzido dentro de uma casa e de uma tradição, geralmente depois de uma consulta de orientação.',
+      ],
+      [
+        'Simpatia funciona para trazer alguém de volta?',
+        'Nenhuma prática pode garantir o retorno de alguém, controlar sentimentos ou determinar um prazo para reconciliação. Práticas espirituais e caseiras pertencem ao campo da fé, e promessas de resultado certo são sinal de alerta.',
+      ],
+      [
+        'Preciso fazer consulta antes de uma amarração?',
+        'No Espaço Pai Laércio, a conversa começa pela escuta e a consulta pode incluir búzios e cartas antes de qualquer decisão. Você confirma valor, condições e o que está incluído antes de decidir.',
+      ],
+      [
+        'Como funciona o primeiro contato com Pai Laércio?',
+        'Os atendimentos são com hora marcada. Você explica a situação e tira as suas dúvidas pelos canais oficiais — WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276 — e confirma disponibilidade, valor e condições antes de decidir.',
+      ],
+      [
+        'O atendimento é presencial ou online?',
+        'Os dois. O presencial é no Jardim Social, em Curitiba, na Rua Frei Orlando, 437, com hora marcada. O online é para o Paraná, Santa Catarina, Rio Grande do Sul, Goiás, Distrito Federal e todo o Brasil.',
+      ],
+    ],
+  },
 ];
 
 export const BLOG_BASE_URL = 'https://www.amarracaoamorosacuritiba.shop/blog';

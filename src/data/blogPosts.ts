@@ -857,6 +857,174 @@ export const BLOG_POSTS: BlogPost[] = [
       ],
     ],
   },
+  {
+    slug: 'amarracao-amorosa-online-como-funciona-o-atendimento',
+    title: 'Amarração amorosa online: como funciona o atendimento à distância',
+    description:
+      'Amarração amorosa online funciona? Entenda como é o atendimento à distância no Espaço Pai Laércio, em Curitiba, o que perguntar antes de decidir e por que nenhuma prática espiritual pode prometer resultado.',
+    datePublished: '2026-12-11',
+    cover: '/assets/blog/capa-amarracao-amorosa-online.svg',
+    coverAlt: 'Mulher em casa olhando o celular no sofá, com vela vermelha acesa e rosas vermelhas sobre mesa de madeira — amarração amorosa online no Espaço Pai Laércio, em Curitiba',
+    sections: [
+      {
+        id: 'o-que-e-atendimento-online',
+        heading: 'O que é o atendimento online',
+        paragraphs: [
+          'Quem pesquisa amarração amorosa online geralmente mora longe de Curitiba, tem pouco tempo para se deslocar ou prefere conversar sobre a vida amorosa com privacidade, de casa. O atendimento online é a mesma conversa de orientação espiritual, feita à distância, com hora marcada, pelos canais oficiais da casa.',
+          'Online não significa automático nem instantâneo. Não existe botão que resolva uma situação amorosa, e nenhum atendimento sério dispensa a escuta: antes de qualquer decisão, é preciso entender o que você está vivendo, quais são as suas dúvidas e o que você espera da orientação.',
+          'Também não significa garantia. Práticas espirituais pertencem ao campo da fé, presencialmente ou à distância: não permitem garantir o retorno de alguém, controlar sentimentos ou determinar um prazo para reconciliação. Quem promete resultado garantido pela internet está vendendo uma certeza que não existe.',
+        ],
+      },
+      {
+        id: 'como-funciona-na-pratica',
+        heading: 'Como funciona na prática, passo a passo',
+        paragraphs: [
+          'O primeiro contato é pelos canais oficiais: WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276. Diga que procura atendimento online, qual assunto deseja conversar — vida amorosa, reconciliação, dúvidas sobre práticas espirituais — e confirme a disponibilidade de horários.',
+          'A consulta pode incluir búzios e cartas, conforme a condução do atendimento, antes de qualquer decisão. Você pode explicar a situação sem enviar documentos, fotos íntimas ou informações de outra pessoa, e pode fazer perguntas sobre os fundamentos do atendimento.',
+          'Antes de agendar, confirme o valor, o que a consulta inclui, como funciona o cancelamento e se outro atendimento sugerido é opcional. Pergunte tudo antes de qualquer pagamento e sem a obrigação de decidir no mesmo dia.',
+        ],
+        list: [
+          'Primeiro contato pelos canais oficiais, com hora marcada.',
+          'Conversa de escuta sobre a sua situação e as suas dúvidas.',
+          'Consulta que pode incluir búzios e cartas, conforme a condução.',
+          'Valor e condições confirmados antes, sem decisão sob pressão.',
+        ],
+      },
+      {
+        id: 'online-ou-presencial',
+        heading: 'Online ou presencial: qual escolher',
+        paragraphs: [
+          'O atendimento presencial acontece no Jardim Social, em Curitiba, na Rua Frei Orlando, 437, com hora marcada. Para quem mora nos bairros de Curitiba, como no Vila Parolin, no Vila Torres, no Tanguá e no Vila Fanny, ou nas cidades da região metropolitana, o presencial pode ser uma opção simples de organizar.',
+          'O online atende o Paraná, Santa Catarina, Rio Grande do Sul, Goiás, Distrito Federal e todo o Brasil. É a escolha de quem está em outra cidade, de quem viaja muito ou de quem prefere a privacidade de conversar de casa, em um lugar onde consiga falar com tranquilidade.',
+          'A diferença está no canal, não na seriedade: nos dois formatos, a conversa começa pela escuta, as condições são confirmadas antes e nenhuma promessa de resultado é feita.',
+        ],
+      },
+      {
+        id: 'cuidados-na-internet',
+        heading: 'Cuidados ao procurar atendimento na internet',
+        paragraphs: [
+          'Confira se o número que você está usando é o canal oficial da casa. Golpes comuns usam fotos e nomes de espaços espirituais com números diferentes para pedir pagamentos urgentes. Em caso de dúvida, ligue para o telefone (41) 3222-8276 e confirme.',
+          'Desconfie de quem usa medo ou urgência para apressar a sua decisão — por exemplo, dizendo que algo ruim vai acontecer se você não pagar hoje. Uma conversa séria de orientação não precisa de pressão, e você pode encerrar o contato a qualquer momento.',
+          'Se a outra pessoa pediu distância ou bloqueou o contato, respeite o limite: não use outros perfis, números ou amigos para contornar o pedido. Uma reaproximação, quando acontece, depende de escolhas, mudanças e vontade das duas pessoas.',
+        ],
+      },
+      {
+        id: 'decidir-com-calma',
+        heading: 'Decidir com calma é parte do cuidado',
+        paragraphs: [
+          'Se você está em sofrimento intenso por causa da situação amorosa, considere também buscar apoio profissional de saúde ou uma conversa com alguém de confiança. A orientação espiritual pode caminhar junto com esse cuidado, mas não o substitui.',
+          'Quando houve violência, ameaças ou medo na relação, a prioridade é a sua segurança, não reatar. Nesse caso, procure ajuda especializada e os canais de proteção disponíveis na sua cidade.',
+          'Se, depois de refletir, você quiser conversar, use os canais oficiais e confirme disponibilidade, valor e condições antes de decidir. Decidir sem pressa também é uma forma de cuidar de si.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Amarração amorosa online funciona?',
+        'O atendimento online é a conversa de orientação espiritual feita à distância, com hora marcada. Práticas espirituais pertencem ao campo da fé e não permitem garantir o retorno de alguém, controlar sentimentos ou determinar prazo, presencialmente ou online.',
+      ],
+      [
+        'Como funciona o atendimento online no Espaço Pai Laércio?',
+        'O primeiro contato é pelos canais oficiais — WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276. A conversa começa pela escuta e a consulta pode incluir búzios e cartas, conforme a condução, antes de qualquer decisão.',
+      ],
+      [
+        'Preciso enviar fotos ou documentos de outra pessoa?',
+        'Não. Você pode explicar a situação sem enviar documentos, fotos íntimas ou informações de outra pessoa. Desconfie de quem pede esse tipo de material.',
+      ],
+      [
+        'O atendimento online atende quais cidades?',
+        'O online atende o Paraná, Santa Catarina, Rio Grande do Sul, Goiás, Distrito Federal e todo o Brasil. O presencial é no Jardim Social, em Curitiba, na Rua Frei Orlando, 437, com hora marcada.',
+      ],
+      [
+        'Como confirmo valor e condições antes de decidir?',
+        'Pergunte pelo canal oficial o valor da consulta, o que ela inclui, se outro atendimento sugerido é opcional e como funciona o cancelamento — tudo antes de qualquer pagamento e sem obrigação de decidir no mesmo dia.',
+      ],
+    ],
+  },
+  {
+    slug: 'consulta-espiritual-online-como-funciona-e-o-que-perguntar',
+    title: 'Consulta espiritual online: como funciona e o que perguntar antes de agendar',
+    description:
+      'Consulta espiritual online com búzios e cartas: como funciona o atendimento à distância do Espaço Pai Laércio, em Curitiba, o que perguntar antes de agendar e os cuidados para não cair em promessas falsas.',
+    datePublished: '2026-12-11',
+    cover: '/assets/blog/capa-consulta-espiritual-online.svg',
+    coverAlt: 'Búzios e cartas sobre mesa de madeira com vela branca acesa, copo de água e celular ao lado — consulta espiritual online no Espaço Pai Laércio, em Curitiba',
+    sections: [
+      {
+        id: 'o-que-e-consulta-online',
+        heading: 'O que é a consulta espiritual online',
+        paragraphs: [
+          'A consulta espiritual online é a conversa de orientação feita à distância, com hora marcada, para quem quer entender melhor uma situação — vida amorosa, reconciliação, caminhos e decisões — sem se deslocar até Curitiba. No Espaço Pai Laércio, a consulta pode incluir búzios e cartas, conforme a condução do atendimento.',
+          'Consultar não é receber uma sentença sobre o futuro. A orientação espiritual pertence ao campo da fé e ajuda a organizar perguntas, enxergar a situação por outro ângulo e decidir com mais calma. Ela não garante acontecimentos, não controla sentimentos de outra pessoa e não determina prazos.',
+          'Quem promete respostas certas sobre o que vai acontecer, ou resultado garantido em poucos dias, está vendendo uma certeza que não existe — em qualquer tradição.',
+        ],
+      },
+      {
+        id: 'como-funciona',
+        heading: 'Como funciona, do primeiro contato à consulta',
+        paragraphs: [
+          'O primeiro contato é pelos canais oficiais: WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276. Diga qual assunto deseja conversar e que procura atendimento online; confirme a disponibilidade, o valor e as condições antes de agendar.',
+          'No horário marcado, escolha um lugar onde consiga falar com tranquilidade e privacidade. A conversa começa pela escuta: o que você está vivendo, quais são as suas dúvidas e o que espera da orientação. Você pode explicar a situação sem enviar documentos, fotos íntimas ou informações de outra pessoa.',
+          'Se outro atendimento for sugerido depois da consulta, pergunte se ele é opcional, quanto custa e como funciona o cancelamento. Você não tem a obrigação de decidir no mesmo dia.',
+        ],
+        list: [
+          'Qual é o valor da consulta e o que ela inclui?',
+          'A consulta pode incluir búzios e cartas? Como é a condução?',
+          'Outro atendimento sugerido é opcional? Quanto custa?',
+          'Como funciona o cancelamento ou a remarcação?',
+        ],
+      },
+      {
+        id: 'quem-procura',
+        heading: 'Quem costuma procurar a consulta online',
+        paragraphs: [
+          'Procura a consulta online quem mora em outra cidade, quem tem a rotina apertada e quem prefere conversar de casa, com privacidade. O atendimento online alcança o Paraná, Santa Catarina, Rio Grande do Sul, Goiás, Distrito Federal e todo o Brasil.',
+          'Para quem está em Curitiba, o presencial continua sendo uma opção: o atendimento acontece no Jardim Social, na Rua Frei Orlando, 437, com hora marcada. Moradores dos bairros de Curitiba, como no Vila Hauer, no Alto da Rua XV, no Centro Histórico e no Vila Guaíra, podem escolher o formato que couber melhor na rotina.',
+          'Nos dois formatos, a conversa é a mesma: escuta primeiro, condições confirmadas antes e nenhuma promessa de resultado.',
+        ],
+      },
+      {
+        id: 'cuidados',
+        heading: 'Cuidados para não cair em promessas falsas',
+        paragraphs: [
+          'Confira se o número que você está usando é o canal oficial da casa. Golpes comuns copiam fotos e nomes de espaços espirituais com números diferentes para pedir pagamentos urgentes. Em caso de dúvida, ligue para o telefone (41) 3222-8276 e confirme.',
+          'Desconfie de medo e urgência como argumento de venda: dizer que algo ruim vai acontecer se você não pagar hoje é sinal de alerta, não de orientação. Uma conversa séria não precisa de pressão, e você pode encerrar o contato a qualquer momento.',
+          'Se a outra pessoa pediu distância ou bloqueou o contato, respeite o limite. Não use outros perfis, números ou amigos para contornar o pedido; reaproximação depende de escolhas, mudanças e vontade das duas pessoas.',
+        ],
+      },
+      {
+        id: 'orientacao-e-cuidado',
+        heading: 'Orientação espiritual e cuidado com você',
+        paragraphs: [
+          'Se a dúvida que motiva a consulta vem acompanhada de sofrimento intenso, considere também buscar apoio profissional de saúde ou uma conversa com alguém de confiança. A orientação espiritual pode caminhar junto com esse cuidado, mas não o substitui.',
+          'Quando houve violência, ameaças ou medo na relação, a prioridade é a sua segurança, não reatar. Nesse caso, procure ajuda especializada e os canais de proteção disponíveis na sua cidade.',
+          'Com calma e informação, a consulta online pode ser um momento de escuta e reflexão sobre os seus caminhos — sem promessas, sem pressão e com as condições claras desde o primeiro contato.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Como funciona a consulta espiritual online?',
+        'Com hora marcada, pelos canais oficiais. A conversa começa pela escuta da sua situação e pode incluir búzios e cartas, conforme a condução do atendimento. Você confirma valor e condições antes de agendar.',
+      ],
+      [
+        'A consulta online pode incluir búzios e cartas?',
+        'Sim, conforme a condução do atendimento. Pergunte no primeiro contato como a consulta é conduzida, o que ela inclui e qual é o valor, antes de decidir.',
+      ],
+      [
+        'Preciso enviar fotos ou documentos para consultar online?',
+        'Não. Você pode explicar a situação sem enviar documentos, fotos íntimas ou informações de outra pessoa. Desconfie de quem pede esse tipo de material.',
+      ],
+      [
+        'A consulta garante o que vai acontecer no futuro?',
+        'Não. A orientação espiritual pertence ao campo da fé e não garante acontecimentos, não controla sentimentos e não determina prazos. Quem promete resultado certo está vendendo uma certeza que não existe.',
+      ],
+      [
+        'Quais cidades o atendimento online atende?',
+        'O online atende o Paraná, Santa Catarina, Rio Grande do Sul, Goiás, Distrito Federal e todo o Brasil. O presencial é no Jardim Social, em Curitiba, na Rua Frei Orlando, 437, com hora marcada, pelos canais oficiais: WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276.',
+      ],
+    ],
+  },
 ];
 
 export const BLOG_BASE_URL = 'https://www.amarracaoamorosacuritiba.shop/blog';

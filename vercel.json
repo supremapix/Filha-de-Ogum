@@ -1797,6 +1797,374 @@
       "source": "/blog/diferenca-entre-amarracao-amorosa-e-simpatia/"
     },
     {
+      "destination": "/local/vila-parolin/index.html",
+      "source": "/local/vila-parolin"
+    },
+    {
+      "destination": "/local/vila-parolin/index.html",
+      "source": "/local/vila-parolin/"
+    },
+    {
+      "destination": "/local/vila-torres/index.html",
+      "source": "/local/vila-torres"
+    },
+    {
+      "destination": "/local/vila-torres/index.html",
+      "source": "/local/vila-torres/"
+    },
+    {
+      "destination": "/local/tangua/index.html",
+      "source": "/local/tangua"
+    },
+    {
+      "destination": "/local/tangua/index.html",
+      "source": "/local/tangua/"
+    },
+    {
+      "destination": "/local/vila-fanny/index.html",
+      "source": "/local/vila-fanny"
+    },
+    {
+      "destination": "/local/vila-fanny/index.html",
+      "source": "/local/vila-fanny/"
+    },
+    {
+      "destination": "/local/vila-hauer/index.html",
+      "source": "/local/vila-hauer"
+    },
+    {
+      "destination": "/local/vila-hauer/index.html",
+      "source": "/local/vila-hauer/"
+    },
+    {
+      "destination": "/local/alto-da-rua-xv/index.html",
+      "source": "/local/alto-da-rua-xv"
+    },
+    {
+      "destination": "/local/alto-da-rua-xv/index.html",
+      "source": "/local/alto-da-rua-xv/"
+    },
+    {
+      "destination": "/local/centro-historico/index.html",
+      "source": "/local/centro-historico"
+    },
+    {
+      "destination": "/local/centro-historico/index.html",
+      "source": "/local/centro-historico/"
+    },
+    {
+      "destination": "/local/vila-guaira/index.html",
+      "source": "/local/vila-guaira"
+    },
+    {
+      "destination": "/local/vila-guaira/index.html",
+      "source": "/local/vila-guaira/"
+    },
+    {
+      "destination": "/local/bandeirantes/index.html",
+      "source": "/local/bandeirantes"
+    },
+    {
+      "destination": "/local/bandeirantes/index.html",
+      "source": "/local/bandeirantes/"
+    },
+    {
+      "destination": "/local/assis-chateaubriand/index.html",
+      "source": "/local/assis-chateaubriand"
+    },
+    {
+      "destination": "/local/assis-chateaubriand/index.html",
+      "source": "/local/assis-chateaubriand/"
+    },
+    {
+      "destination": "/local/astorga/index.html",
+      "source": "/local/astorga"
+    },
+    {
+      "destination": "/local/astorga/index.html",
+      "source": "/local/astorga/"
+    },
+    {
+      "destination": "/local/arapoti/index.html",
+      "source": "/local/arapoti"
+    },
+    {
+      "destination": "/local/arapoti/index.html",
+      "source": "/local/arapoti/"
+    },
+    {
+      "destination": "/local/assai/index.html",
+      "source": "/local/assai"
+    },
+    {
+      "destination": "/local/assai/index.html",
+      "source": "/local/assai/"
+    },
+    {
+      "destination": "/local/balsa-nova/index.html",
+      "source": "/local/balsa-nova"
+    },
+    {
+      "destination": "/local/balsa-nova/index.html",
+      "source": "/local/balsa-nova/"
+    },
+    {
+      "destination": "/local/cerro-azul/index.html",
+      "source": "/local/cerro-azul"
+    },
+    {
+      "destination": "/local/cerro-azul/index.html",
+      "source": "/local/cerro-azul/"
+    },
+    {
+      "destination": "/local/tunas-do-parana/index.html",
+      "source": "/local/tunas-do-parana"
+    },
+    {
+      "destination": "/local/tunas-do-parana/index.html",
+      "source": "/local/tunas-do-parana/"
+    },
+    {
+      "destination": "/local/doutor-ulysses/index.html",
+      "source": "/local/doutor-ulysses"
+    },
+    {
+      "destination": "/local/doutor-ulysses/index.html",
+      "source": "/local/doutor-ulysses/"
+    },
+    {
+      "destination": "/local/adrianopolis/index.html",
+      "source": "/local/adrianopolis"
+    },
+    {
+      "destination": "/local/adrianopolis/index.html",
+      "source": "/local/adrianopolis/"
+    },
+    {
+      "destination": "/local/agudos-do-sul/index.html",
+      "source": "/local/agudos-do-sul"
+    },
+    {
+      "destination": "/local/agudos-do-sul/index.html",
+      "source": "/local/agudos-do-sul/"
+    },
+    {
+      "destination": "/local/pien/index.html",
+      "source": "/local/pien"
+    },
+    {
+      "destination": "/local/pien/index.html",
+      "source": "/local/pien/"
+    },
+    {
+      "destination": "/local/araquari/index.html",
+      "source": "/local/araquari"
+    },
+    {
+      "destination": "/local/araquari/index.html",
+      "source": "/local/araquari/"
+    },
+    {
+      "destination": "/local/barra-velha/index.html",
+      "source": "/local/barra-velha"
+    },
+    {
+      "destination": "/local/barra-velha/index.html",
+      "source": "/local/barra-velha/"
+    },
+    {
+      "destination": "/local/penha/index.html",
+      "source": "/local/penha"
+    },
+    {
+      "destination": "/local/penha/index.html",
+      "source": "/local/penha/"
+    },
+    {
+      "destination": "/local/itapema/index.html",
+      "source": "/local/itapema"
+    },
+    {
+      "destination": "/local/itapema/index.html",
+      "source": "/local/itapema/"
+    },
+    {
+      "destination": "/local/porto-belo/index.html",
+      "source": "/local/porto-belo"
+    },
+    {
+      "destination": "/local/porto-belo/index.html",
+      "source": "/local/porto-belo/"
+    },
+    {
+      "destination": "/local/bombinhas/index.html",
+      "source": "/local/bombinhas"
+    },
+    {
+      "destination": "/local/bombinhas/index.html",
+      "source": "/local/bombinhas/"
+    },
+    {
+      "destination": "/local/sao-francisco-do-sul/index.html",
+      "source": "/local/sao-francisco-do-sul"
+    },
+    {
+      "destination": "/local/sao-francisco-do-sul/index.html",
+      "source": "/local/sao-francisco-do-sul/"
+    },
+    {
+      "destination": "/local/rio-negrinho/index.html",
+      "source": "/local/rio-negrinho"
+    },
+    {
+      "destination": "/local/rio-negrinho/index.html",
+      "source": "/local/rio-negrinho/"
+    },
+    {
+      "destination": "/local/papanduva/index.html",
+      "source": "/local/papanduva"
+    },
+    {
+      "destination": "/local/papanduva/index.html",
+      "source": "/local/papanduva/"
+    },
+    {
+      "destination": "/local/porto-uniao/index.html",
+      "source": "/local/porto-uniao"
+    },
+    {
+      "destination": "/local/porto-uniao/index.html",
+      "source": "/local/porto-uniao/"
+    },
+    {
+      "destination": "/local/capao-da-canoa/index.html",
+      "source": "/local/capao-da-canoa"
+    },
+    {
+      "destination": "/local/capao-da-canoa/index.html",
+      "source": "/local/capao-da-canoa/"
+    },
+    {
+      "destination": "/local/tramandai/index.html",
+      "source": "/local/tramandai"
+    },
+    {
+      "destination": "/local/tramandai/index.html",
+      "source": "/local/tramandai/"
+    },
+    {
+      "destination": "/local/torres/index.html",
+      "source": "/local/torres"
+    },
+    {
+      "destination": "/local/torres/index.html",
+      "source": "/local/torres/"
+    },
+    {
+      "destination": "/local/arroio-do-sal/index.html",
+      "source": "/local/arroio-do-sal"
+    },
+    {
+      "destination": "/local/arroio-do-sal/index.html",
+      "source": "/local/arroio-do-sal/"
+    },
+    {
+      "destination": "/local/cidreira/index.html",
+      "source": "/local/cidreira"
+    },
+    {
+      "destination": "/local/cidreira/index.html",
+      "source": "/local/cidreira/"
+    },
+    {
+      "destination": "/local/balneario-pinhal/index.html",
+      "source": "/local/balneario-pinhal"
+    },
+    {
+      "destination": "/local/balneario-pinhal/index.html",
+      "source": "/local/balneario-pinhal/"
+    },
+    {
+      "destination": "/local/tavares/index.html",
+      "source": "/local/tavares"
+    },
+    {
+      "destination": "/local/tavares/index.html",
+      "source": "/local/tavares/"
+    },
+    {
+      "destination": "/local/alexania/index.html",
+      "source": "/local/alexania"
+    },
+    {
+      "destination": "/local/alexania/index.html",
+      "source": "/local/alexania/"
+    },
+    {
+      "destination": "/local/anicuns/index.html",
+      "source": "/local/anicuns"
+    },
+    {
+      "destination": "/local/anicuns/index.html",
+      "source": "/local/anicuns/"
+    },
+    {
+      "destination": "/local/bela-vista-de-goias/index.html",
+      "source": "/local/bela-vista-de-goias"
+    },
+    {
+      "destination": "/local/bela-vista-de-goias/index.html",
+      "source": "/local/bela-vista-de-goias/"
+    },
+    {
+      "destination": "/local/neropolis/index.html",
+      "source": "/local/neropolis"
+    },
+    {
+      "destination": "/local/neropolis/index.html",
+      "source": "/local/neropolis/"
+    },
+    {
+      "destination": "/local/palmeiras-de-goias/index.html",
+      "source": "/local/palmeiras-de-goias"
+    },
+    {
+      "destination": "/local/palmeiras-de-goias/index.html",
+      "source": "/local/palmeiras-de-goias/"
+    },
+    {
+      "destination": "/local/sao-luis-de-montes-belos/index.html",
+      "source": "/local/sao-luis-de-montes-belos"
+    },
+    {
+      "destination": "/local/sao-luis-de-montes-belos/index.html",
+      "source": "/local/sao-luis-de-montes-belos/"
+    },
+    {
+      "destination": "/local/ipora/index.html",
+      "source": "/local/ipora"
+    },
+    {
+      "destination": "/local/ipora/index.html",
+      "source": "/local/ipora/"
+    },
+    {
+      "destination": "/blog/amarracao-amorosa-online-como-funciona-o-atendimento/index.html",
+      "source": "/blog/amarracao-amorosa-online-como-funciona-o-atendimento"
+    },
+    {
+      "destination": "/blog/amarracao-amorosa-online-como-funciona-o-atendimento/index.html",
+      "source": "/blog/amarracao-amorosa-online-como-funciona-o-atendimento/"
+    },
+    {
+      "destination": "/blog/consulta-espiritual-online-como-funciona-e-o-que-perguntar/index.html",
+      "source": "/blog/consulta-espiritual-online-como-funciona-e-o-que-perguntar"
+    },
+    {
+      "destination": "/blog/consulta-espiritual-online-como-funciona-e-o-que-perguntar/index.html",
+      "source": "/blog/consulta-espiritual-online-como-funciona-e-o-que-perguntar/"
+    },
+    {
       "destination": "/spa.html",
       "source": "/(.*)"
     }

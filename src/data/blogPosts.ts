@@ -1025,6 +1025,174 @@ export const BLOG_POSTS: BlogPost[] = [
       ],
     ],
   },
+  {
+    slug: 'amarracao-amorosa-forte-o-que-significa-e-o-que-considerar',
+    title: 'Amarração amorosa forte: o que o termo significa e o que considerar antes de decidir',
+    description:
+      'Quem pesquisa amarração amorosa forte quer entender se existe diferença entre os atendimentos. Veja o que o termo costuma significar, os sinais de promessa falsa e como é a orientação no Espaço Pai Laércio, em Curitiba.',
+    datePublished: '2026-12-12',
+    cover: '/assets/blog/capa-amarracao-amorosa-forte.svg',
+    coverAlt: 'Vela vermelha acesa, rosas vermelhas, novelo de fio vermelho e copo de água sobre mesa de madeira escura — amarração amorosa forte no Espaço Pai Laércio, em Curitiba',
+    sections: [
+      {
+        id: 'o-que-significa-forte',
+        heading: 'O que “forte” costuma significar nas buscas',
+        paragraphs: [
+          'Quem digita amarração amorosa forte geralmente está em um momento de urgência: um afastamento recente, uma reconciliação que não avança ou o medo de perder alguém. A palavra “forte” aparece nas buscas como sinônimo de algo mais intenso, mais rápido ou mais garantido.',
+          'Na prática, não existe uma escala oficial que classifique práticas espirituais em fracas e fortes, nem um procedimento que garanta o retorno de alguém. O termo é usado de formas diferentes por cada casa e, muitas vezes, funciona apenas como argumento de venda.',
+          'Por isso, antes de comparar anúncios, vale trocar a pergunta: em vez de “qual é a mais forte?”, pergunte “como é o atendimento, o que ele inclui, quais são as condições e o que não pode ser prometido?”. É essa conversa que protege você de decisões tomadas no impulso.',
+        ],
+      },
+      {
+        id: 'o-que-nao-pode-ser-prometido',
+        heading: 'O que nenhuma prática espiritual pode prometer',
+        paragraphs: [
+          'Práticas espirituais pertencem ao campo da fé. Elas não permitem garantir o retorno de uma pessoa, controlar sentimentos, apagar o livre-arbítrio de ninguém ou determinar um prazo para uma reconciliação acontecer.',
+          'Quando um anúncio promete resultado em poucos dias, porcentagem de sucesso ou garantia de volta, ele está vendendo uma certeza que não existe. Pressão para pagar hoje, medo como argumento e urgência artificial também são sinais de alerta.',
+          'Uma orientação séria começa pela escuta: entender o que você está vivendo, quais são as suas dúvidas e se faz sentido seguir para uma consulta com búzios e cartas antes de qualquer decisão.',
+        ],
+        list: [
+          'Desconfie de prazo garantido para a pessoa voltar.',
+          'Desconfie de porcentagem de sucesso e de “garantia de resultado”.',
+          'Desconfie de medo e urgência para você pagar sem pensar.',
+          'Confira se o número usado é o canal oficial da casa.',
+        ],
+      },
+      {
+        id: 'como-e-o-atendimento',
+        heading: 'Como é o atendimento no Espaço Pai Laércio',
+        paragraphs: [
+          'O primeiro contato é pelos canais oficiais: WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276. O atendimento presencial acontece no Jardim Social, em Curitiba, na Rua Frei Orlando, 437, com hora marcada; o online atende o Paraná, Santa Catarina, Rio Grande do Sul, Goiás, Distrito Federal e todo o Brasil.',
+          'A conversa começa pela escuta da sua situação. A consulta pode incluir búzios e cartas, conforme a condução do atendimento, para organizar perguntas e enxergar a situação com mais calma antes de qualquer decisão.',
+          'Confirme antes o valor, o que a consulta inclui, se outro atendimento sugerido é opcional e como funciona o cancelamento. Você pode explicar a situação sem enviar documentos, fotos íntimas ou informações de outra pessoa, e não tem obrigação de decidir no mesmo dia.',
+        ],
+      },
+      {
+        id: 'quem-mora-perto-e-quem-esta-longe',
+        heading: 'Para quem mora perto e para quem está longe',
+        paragraphs: [
+          'Quem mora nos bairros de Curitiba, como no Jardim Schaffer, no Vila Sabará, no Vila Zumbi e no Vila Nossa Senhora da Luz, pode escolher o presencial no Jardim Social ou o online, conforme a rotina e a privacidade que procura.',
+          'Quem está em outras cidades do Paraná, como em Andirá, em Cambará, em Cornélio Procópio e em Jacarezinho, ou em Santa Catarina, no Rio Grande do Sul e em Goiás, pode conversar pelo atendimento online, com hora marcada.',
+          'Nos dois formatos, a seriedade é a mesma: escuta primeiro, condições claras desde o primeiro contato e nenhuma promessa de resultado.',
+        ],
+      },
+      {
+        id: 'cuidar-de-voce',
+        heading: 'Cuidar de você também faz parte da decisão',
+        paragraphs: [
+          'Se a outra pessoa pediu distância ou bloqueou o contato, respeite o limite. Não use outros perfis, números ou amigos para contornar o pedido; uma reaproximação, quando acontece, depende de escolhas, mudanças e vontade das duas pessoas.',
+          'Se o sofrimento está intenso, considere também buscar apoio profissional de saúde ou uma conversa com alguém de confiança. A orientação espiritual pode caminhar junto com esse cuidado, mas não o substitui.',
+          'Quando houve violência, ameaças ou medo na relação, a prioridade é a sua segurança, não reatar. Nesse caso, procure ajuda especializada e os canais de proteção disponíveis na sua cidade.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Existe amarração amorosa forte com resultado garantido?',
+        'Não. Não existe escala oficial de força nem procedimento que garanta o retorno de alguém. Práticas espirituais pertencem ao campo da fé e não controlam sentimentos nem determinam prazos.',
+      ],
+      [
+        'Por que alguns anúncios prometem volta em poucos dias?',
+        'É um argumento de venda que usa urgência e sofrimento. Prazo garantido, porcentagem de sucesso e medo para apressar o pagamento são sinais de alerta.',
+      ],
+      [
+        'Como funciona o atendimento no Espaço Pai Laércio?',
+        'Pelos canais oficiais — WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276 — com hora marcada. A conversa começa pela escuta e a consulta pode incluir búzios e cartas, conforme a condução.',
+      ],
+      [
+        'O atendimento é presencial ou online?',
+        'Os dois. O presencial é no Jardim Social, em Curitiba, na Rua Frei Orlando, 437. O online atende o Paraná, Santa Catarina, Rio Grande do Sul, Goiás, Distrito Federal e todo o Brasil.',
+      ],
+      [
+        'Preciso decidir e pagar no primeiro contato?',
+        'Não. Confirme valor, o que a consulta inclui, se outro atendimento é opcional e como funciona o cancelamento, tudo antes de qualquer pagamento e sem obrigação de decidir no mesmo dia.',
+      ],
+    ],
+  },
+  {
+    slug: 'alta-magia-o-que-e-e-como-funciona-o-atendimento',
+    title: 'Alta magia: o que é, para que as pessoas procuram e como funciona o atendimento',
+    description:
+      'Alta magia aparece entre os atendimentos do Espaço Pai Laércio, em Curitiba. Entenda o que o termo significa, como é a conversa de orientação, o que perguntar antes de agendar e por que não há promessa de resultado.',
+    datePublished: '2026-12-12',
+    cover: '/assets/blog/capa-alta-magia.svg',
+    coverAlt: 'Vela branca acesa, ervas verdes frescas, búzios sobre pano claro e copo de água em mesa de madeira — alta magia no Espaço Pai Laércio, em Curitiba',
+    sections: [
+      {
+        id: 'o-que-e-alta-magia',
+        heading: 'O que é alta magia',
+        paragraphs: [
+          'Alta magia é um termo usado em diferentes tradições espirituais para falar de práticas conduzidas com fundamento, preparo e responsabilidade. O significado varia conforme a casa e a tradição, por isso a primeira conversa serve também para entender como o atendimento é conduzido.',
+          'No Espaço Pai Laércio, em Curitiba, a alta magia aparece entre os atendimentos ao lado da amarração amorosa, da união de casais, da limpeza espiritual, da reconciliação e das consultas com búzios e cartas.',
+          'Como toda prática espiritual, ela pertence ao campo da fé: não garante acontecimentos, não controla sentimentos de outra pessoa e não determina prazos. Quem promete resultado certo em nome da alta magia está vendendo uma certeza que não existe.',
+        ],
+      },
+      {
+        id: 'por-que-procuram',
+        heading: 'Por que as pessoas procuram esse atendimento',
+        paragraphs: [
+          'As pessoas procuram orientação espiritual em momentos de dúvida: vida amorosa, reconciliação, caminhos travados, sensação de peso ou decisões importantes. Muitas chegam querendo primeiro entender a situação, e não necessariamente contratar algo de imediato.',
+          'Por isso, a consulta tem um papel central. Búzios e cartas, conforme a condução do atendimento, ajudam a organizar perguntas e a enxergar a situação por outro ângulo antes de qualquer decisão.',
+          'Consultar não é receber uma sentença sobre o futuro. É um momento de escuta e reflexão, com condições claras e sem pressão para decidir no mesmo dia.',
+        ],
+        list: [
+          'Dúvidas sobre vida amorosa e reconciliação.',
+          'Caminhos e decisões importantes.',
+          'Busca por limpeza espiritual e equilíbrio.',
+          'Vontade de entender antes de decidir qualquer atendimento.',
+        ],
+      },
+      {
+        id: 'como-funciona',
+        heading: 'Como funciona o atendimento, passo a passo',
+        paragraphs: [
+          'O primeiro contato é pelos canais oficiais: WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276. Diga qual assunto deseja conversar, se procura presencial ou online, e confirme disponibilidade, valor e condições antes de agendar.',
+          'O atendimento presencial acontece no Jardim Social, em Curitiba, na Rua Frei Orlando, 437, com hora marcada. O online atende o Paraná, Santa Catarina, Rio Grande do Sul, Goiás, Distrito Federal e todo o Brasil.',
+          'Você pode explicar a situação sem enviar documentos, fotos íntimas ou informações de outra pessoa. Se outro atendimento for sugerido depois da consulta, pergunte se ele é opcional, quanto custa e como funciona o cancelamento.',
+        ],
+      },
+      {
+        id: 'bairros-e-cidades',
+        heading: 'Quem mora nos bairros e quem está em outras cidades',
+        paragraphs: [
+          'Moradores dos bairros de Curitiba, como no Vila Oficinas, no Batel Soho, no Vila Pantanal e no Vila Verde, podem escolher entre o presencial no Jardim Social e o online, conforme a rotina.',
+          'Quem está em cidades como em Dois Vizinhos, em Medianeira e em Palmas, no Paraná, ou em Garopaba, em Laguna e em Pomerode, em Santa Catarina, pode conversar pelo atendimento online, com hora marcada.',
+          'Também há atendimento online para o Rio Grande do Sul e para Goiás, por exemplo em Carazinho, em Vacaria, em Pirenópolis e em Posse — sempre pelos canais oficiais da casa.',
+        ],
+      },
+      {
+        id: 'cuidados',
+        heading: 'Cuidados antes de decidir',
+        paragraphs: [
+          'Confira se o número que você está usando é o canal oficial. Golpes comuns copiam fotos e nomes de espaços espirituais com números diferentes para pedir pagamentos urgentes. Em caso de dúvida, ligue para o telefone (41) 3222-8276 e confirme.',
+          'Desconfie de medo e urgência como argumento de venda. Uma conversa séria de orientação não precisa de pressão, e você pode encerrar o contato a qualquer momento.',
+          'Se a situação envolve sofrimento intenso, considere também apoio profissional de saúde ou uma conversa com alguém de confiança. E, quando houve violência ou medo na relação, a prioridade é a sua segurança, não reatar.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'O que é alta magia?',
+        'É um termo usado em tradições espirituais para práticas conduzidas com fundamento e responsabilidade. O significado varia conforme a casa; no Espaço Pai Laércio, ela está entre os atendimentos ao lado de amarração amorosa, união de casais, limpeza espiritual e consultas com búzios e cartas.',
+      ],
+      [
+        'Alta magia garante resultado?',
+        'Não. Práticas espirituais pertencem ao campo da fé e não garantem acontecimentos, não controlam sentimentos e não determinam prazos.',
+      ],
+      [
+        'Como funciona o atendimento?',
+        'Pelos canais oficiais — WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276 — com hora marcada. A conversa começa pela escuta e a consulta pode incluir búzios e cartas, conforme a condução.',
+      ],
+      [
+        'O atendimento de alta magia é presencial ou online?',
+        'Os dois formatos existem. O presencial é no Jardim Social, em Curitiba, na Rua Frei Orlando, 437. O online atende o Paraná, Santa Catarina, Rio Grande do Sul, Goiás, Distrito Federal e todo o Brasil.',
+      ],
+      [
+        'O que devo perguntar antes de agendar?',
+        'Pergunte o valor da consulta, o que ela inclui, como é a condução, se outro atendimento sugerido é opcional e como funciona o cancelamento — tudo antes de qualquer pagamento.',
+      ],
+    ],
+  },
 ];
 
 export const BLOG_BASE_URL = 'https://www.amarracaoamorosacuritiba.shop/blog';

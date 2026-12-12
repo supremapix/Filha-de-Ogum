@@ -2165,6 +2165,374 @@
       "source": "/blog/consulta-espiritual-online-como-funciona-e-o-que-perguntar/"
     },
     {
+      "destination": "/local/jardim-schaffer/index.html",
+      "source": "/local/jardim-schaffer"
+    },
+    {
+      "destination": "/local/jardim-schaffer/index.html",
+      "source": "/local/jardim-schaffer/"
+    },
+    {
+      "destination": "/local/vila-sabara/index.html",
+      "source": "/local/vila-sabara"
+    },
+    {
+      "destination": "/local/vila-sabara/index.html",
+      "source": "/local/vila-sabara/"
+    },
+    {
+      "destination": "/local/vila-zumbi/index.html",
+      "source": "/local/vila-zumbi"
+    },
+    {
+      "destination": "/local/vila-zumbi/index.html",
+      "source": "/local/vila-zumbi/"
+    },
+    {
+      "destination": "/local/vila-nossa-senhora-da-luz/index.html",
+      "source": "/local/vila-nossa-senhora-da-luz"
+    },
+    {
+      "destination": "/local/vila-nossa-senhora-da-luz/index.html",
+      "source": "/local/vila-nossa-senhora-da-luz/"
+    },
+    {
+      "destination": "/local/vila-oficinas/index.html",
+      "source": "/local/vila-oficinas"
+    },
+    {
+      "destination": "/local/vila-oficinas/index.html",
+      "source": "/local/vila-oficinas/"
+    },
+    {
+      "destination": "/local/batel-soho/index.html",
+      "source": "/local/batel-soho"
+    },
+    {
+      "destination": "/local/batel-soho/index.html",
+      "source": "/local/batel-soho/"
+    },
+    {
+      "destination": "/local/vila-pantanal/index.html",
+      "source": "/local/vila-pantanal"
+    },
+    {
+      "destination": "/local/vila-pantanal/index.html",
+      "source": "/local/vila-pantanal/"
+    },
+    {
+      "destination": "/local/vila-verde/index.html",
+      "source": "/local/vila-verde"
+    },
+    {
+      "destination": "/local/vila-verde/index.html",
+      "source": "/local/vila-verde/"
+    },
+    {
+      "destination": "/local/andira/index.html",
+      "source": "/local/andira"
+    },
+    {
+      "destination": "/local/andira/index.html",
+      "source": "/local/andira/"
+    },
+    {
+      "destination": "/local/cambara/index.html",
+      "source": "/local/cambara"
+    },
+    {
+      "destination": "/local/cambara/index.html",
+      "source": "/local/cambara/"
+    },
+    {
+      "destination": "/local/carambei/index.html",
+      "source": "/local/carambei"
+    },
+    {
+      "destination": "/local/carambei/index.html",
+      "source": "/local/carambei/"
+    },
+    {
+      "destination": "/local/cornelio-procopio/index.html",
+      "source": "/local/cornelio-procopio"
+    },
+    {
+      "destination": "/local/cornelio-procopio/index.html",
+      "source": "/local/cornelio-procopio/"
+    },
+    {
+      "destination": "/local/dois-vizinhos/index.html",
+      "source": "/local/dois-vizinhos"
+    },
+    {
+      "destination": "/local/dois-vizinhos/index.html",
+      "source": "/local/dois-vizinhos/"
+    },
+    {
+      "destination": "/local/ibaiti/index.html",
+      "source": "/local/ibaiti"
+    },
+    {
+      "destination": "/local/ibaiti/index.html",
+      "source": "/local/ibaiti/"
+    },
+    {
+      "destination": "/local/jacarezinho/index.html",
+      "source": "/local/jacarezinho"
+    },
+    {
+      "destination": "/local/jacarezinho/index.html",
+      "source": "/local/jacarezinho/"
+    },
+    {
+      "destination": "/local/jaguariaiva/index.html",
+      "source": "/local/jaguariaiva"
+    },
+    {
+      "destination": "/local/jaguariaiva/index.html",
+      "source": "/local/jaguariaiva/"
+    },
+    {
+      "destination": "/local/marechal-candido-rondon/index.html",
+      "source": "/local/marechal-candido-rondon"
+    },
+    {
+      "destination": "/local/marechal-candido-rondon/index.html",
+      "source": "/local/marechal-candido-rondon/"
+    },
+    {
+      "destination": "/local/medianeira/index.html",
+      "source": "/local/medianeira"
+    },
+    {
+      "destination": "/local/medianeira/index.html",
+      "source": "/local/medianeira/"
+    },
+    {
+      "destination": "/local/palmas/index.html",
+      "source": "/local/palmas"
+    },
+    {
+      "destination": "/local/palmas/index.html",
+      "source": "/local/palmas/"
+    },
+    {
+      "destination": "/local/palmeira/index.html",
+      "source": "/local/palmeira"
+    },
+    {
+      "destination": "/local/palmeira/index.html",
+      "source": "/local/palmeira/"
+    },
+    {
+      "destination": "/local/campos-novos/index.html",
+      "source": "/local/campos-novos"
+    },
+    {
+      "destination": "/local/campos-novos/index.html",
+      "source": "/local/campos-novos/"
+    },
+    {
+      "destination": "/local/capinzal/index.html",
+      "source": "/local/capinzal"
+    },
+    {
+      "destination": "/local/capinzal/index.html",
+      "source": "/local/capinzal/"
+    },
+    {
+      "destination": "/local/fraiburgo/index.html",
+      "source": "/local/fraiburgo"
+    },
+    {
+      "destination": "/local/fraiburgo/index.html",
+      "source": "/local/fraiburgo/"
+    },
+    {
+      "destination": "/local/garopaba/index.html",
+      "source": "/local/garopaba"
+    },
+    {
+      "destination": "/local/garopaba/index.html",
+      "source": "/local/garopaba/"
+    },
+    {
+      "destination": "/local/icara/index.html",
+      "source": "/local/icara"
+    },
+    {
+      "destination": "/local/icara/index.html",
+      "source": "/local/icara/"
+    },
+    {
+      "destination": "/local/imbituba/index.html",
+      "source": "/local/imbituba"
+    },
+    {
+      "destination": "/local/imbituba/index.html",
+      "source": "/local/imbituba/"
+    },
+    {
+      "destination": "/local/joacaba/index.html",
+      "source": "/local/joacaba"
+    },
+    {
+      "destination": "/local/joacaba/index.html",
+      "source": "/local/joacaba/"
+    },
+    {
+      "destination": "/local/laguna/index.html",
+      "source": "/local/laguna"
+    },
+    {
+      "destination": "/local/laguna/index.html",
+      "source": "/local/laguna/"
+    },
+    {
+      "destination": "/local/pomerode/index.html",
+      "source": "/local/pomerode"
+    },
+    {
+      "destination": "/local/pomerode/index.html",
+      "source": "/local/pomerode/"
+    },
+    {
+      "destination": "/local/sao-joaquim/index.html",
+      "source": "/local/sao-joaquim"
+    },
+    {
+      "destination": "/local/sao-joaquim/index.html",
+      "source": "/local/sao-joaquim/"
+    },
+    {
+      "destination": "/local/carazinho/index.html",
+      "source": "/local/carazinho"
+    },
+    {
+      "destination": "/local/carazinho/index.html",
+      "source": "/local/carazinho/"
+    },
+    {
+      "destination": "/local/charqueadas/index.html",
+      "source": "/local/charqueadas"
+    },
+    {
+      "destination": "/local/charqueadas/index.html",
+      "source": "/local/charqueadas/"
+    },
+    {
+      "destination": "/local/dom-pedrito/index.html",
+      "source": "/local/dom-pedrito"
+    },
+    {
+      "destination": "/local/dom-pedrito/index.html",
+      "source": "/local/dom-pedrito/"
+    },
+    {
+      "destination": "/local/encruzilhada-do-sul/index.html",
+      "source": "/local/encruzilhada-do-sul"
+    },
+    {
+      "destination": "/local/encruzilhada-do-sul/index.html",
+      "source": "/local/encruzilhada-do-sul/"
+    },
+    {
+      "destination": "/local/taquara/index.html",
+      "source": "/local/taquara"
+    },
+    {
+      "destination": "/local/taquara/index.html",
+      "source": "/local/taquara/"
+    },
+    {
+      "destination": "/local/vacaria/index.html",
+      "source": "/local/vacaria"
+    },
+    {
+      "destination": "/local/vacaria/index.html",
+      "source": "/local/vacaria/"
+    },
+    {
+      "destination": "/local/venancio-aires/index.html",
+      "source": "/local/venancio-aires"
+    },
+    {
+      "destination": "/local/venancio-aires/index.html",
+      "source": "/local/venancio-aires/"
+    },
+    {
+      "destination": "/local/ceres/index.html",
+      "source": "/local/ceres"
+    },
+    {
+      "destination": "/local/ceres/index.html",
+      "source": "/local/ceres/"
+    },
+    {
+      "destination": "/local/hidrolandia/index.html",
+      "source": "/local/hidrolandia"
+    },
+    {
+      "destination": "/local/hidrolandia/index.html",
+      "source": "/local/hidrolandia/"
+    },
+    {
+      "destination": "/local/ipameri/index.html",
+      "source": "/local/ipameri"
+    },
+    {
+      "destination": "/local/ipameri/index.html",
+      "source": "/local/ipameri/"
+    },
+    {
+      "destination": "/local/pirenopolis/index.html",
+      "source": "/local/pirenopolis"
+    },
+    {
+      "destination": "/local/pirenopolis/index.html",
+      "source": "/local/pirenopolis/"
+    },
+    {
+      "destination": "/local/pires-do-rio/index.html",
+      "source": "/local/pires-do-rio"
+    },
+    {
+      "destination": "/local/pires-do-rio/index.html",
+      "source": "/local/pires-do-rio/"
+    },
+    {
+      "destination": "/local/posse/index.html",
+      "source": "/local/posse"
+    },
+    {
+      "destination": "/local/posse/index.html",
+      "source": "/local/posse/"
+    },
+    {
+      "destination": "/local/rubiataba/index.html",
+      "source": "/local/rubiataba"
+    },
+    {
+      "destination": "/local/rubiataba/index.html",
+      "source": "/local/rubiataba/"
+    },
+    {
+      "destination": "/blog/amarracao-amorosa-forte-o-que-significa-e-o-que-considerar/index.html",
+      "source": "/blog/amarracao-amorosa-forte-o-que-significa-e-o-que-considerar"
+    },
+    {
+      "destination": "/blog/amarracao-amorosa-forte-o-que-significa-e-o-que-considerar/index.html",
+      "source": "/blog/amarracao-amorosa-forte-o-que-significa-e-o-que-considerar/"
+    },
+    {
+      "destination": "/blog/alta-magia-o-que-e-e-como-funciona-o-atendimento/index.html",
+      "source": "/blog/alta-magia-o-que-e-e-como-funciona-o-atendimento"
+    },
+    {
+      "destination": "/blog/alta-magia-o-que-e-e-como-funciona-o-atendimento/index.html",
+      "source": "/blog/alta-magia-o-que-e-e-como-funciona-o-atendimento/"
+    },
+    {
       "destination": "/spa.html",
       "source": "/(.*)"
     }

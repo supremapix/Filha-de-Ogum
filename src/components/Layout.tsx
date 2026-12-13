@@ -48,8 +48,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
           </nav>
         </div>
       </header>
-      {location.pathname !== '/' && !isLoveGuide && <ReflectionCard />}
-      <main id="conteudo" tabIndex={-1}>{children}{isLoveGuide && <ReflectionCard />}<ClaritySupport /><ReflectionQuiz /><OfficialVideo /><ContactCard /></main>
+      <main id="conteudo" tabIndex={-1}>{children}{location.pathname !== '/' && <ReflectionCard />}<ClaritySupport /><ReflectionQuiz /><OfficialVideo /><ContactCard /></main>
       <footer className="site-footer" id="rodape">
         <div className="footer-grid">
           <section>

@@ -72,7 +72,7 @@ const LocationPage: React.FC = () => {
                 className="bg-white p-7 rounded-2xl border border-stone-200 shadow-sm hover:shadow-md transition-all"
               >
                 <div className="flex items-center gap-3 mb-6">
-                  <div className="w-10 h-10 bg-amber-50 rounded-full flex items-center justify-center text-red-800">
+                  <div className="w-10 h-10 shrink-0 bg-amber-50 rounded-full flex items-center justify-center text-red-800">
                     {index % 3 === 0 ? <Heart size={20} /> : index % 3 === 1 ? <Star size={20} /> : <Shield size={20} />}
                   </div>
                   <h2 className="text-xl font-bold text-stone-800">{text.title}</h2>
@@ -82,7 +82,7 @@ const LocationPage: React.FC = () => {
                 </p>
                 <div className="mt-6 pt-6 border-t border-stone-50 flex items-center justify-between">
                   <span className="text-sm font-bold text-stone-600">Informação para decidir</span>
-                  <Link to="/" className="text-red-800 text-sm font-bold underline">Saiba mais</Link>
+                  <Link to="/" className="text-red-800 text-sm font-bold underline whitespace-nowrap">Saiba mais</Link>
                 </div>
               </motion.article>
             ))}

@@ -25,7 +25,7 @@ export const EnhancedSEO: React.FC<EnhancedSEOProps> = ({
 }) => {
   const fullTitle = title.includes("Espaço Pai Laércio") ? title : `${title} | Espaço Pai Laércio`;
   const siteUrl = "https://www.amarracaoamorosacuritiba.shop";
-  const ogImage = image ?? `${siteUrl}/og-amarracao.svg`;
+  const ogImage = image && !image.endsWith('.svg') ? image : `${siteUrl}/og-amarracao.jpg`;
   const schema = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
@@ -61,7 +61,11 @@ export const EnhancedSEO: React.FC<EnhancedSEOProps> = ({
       <title>{fullTitle}</title>
       <meta name="description" content={description} />
       <link rel="canonical" href={canonical} />
+      <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
       <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+      <link rel="shortcut icon" href="/favicon.ico" />
+      <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+      <link rel="manifest" href="/site.webmanifest" />
       <meta name="google-site-verification" content="5XMamsK6WwP7Yfw9IBCR0pdnOtaRh4822VJm5zDg1So" />
       <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
       
@@ -75,9 +79,14 @@ export const EnhancedSEO: React.FC<EnhancedSEOProps> = ({
       <meta property="og:title" content={fullTitle} />
       <meta property="og:description" content={description} />
       <meta property="og:image" content={ogImage} />
+      <meta property="og:image:type" content="image/jpeg" />
+      <meta property="og:image:width" content="1200" />
+      <meta property="og:image:height" content="630" />
+      <meta property="og:locale" content="pt_BR" />
+      <meta property="og:site_name" content="Espaço Pai Laércio — Amarração Amorosa Curitiba" />
 
       {/* Twitter */}
-      <meta name="twitter:card" content="summary" />
+      <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:url" content={canonical} />
       <meta name="twitter:title" content={fullTitle} />
       <meta name="twitter:description" content={description} />

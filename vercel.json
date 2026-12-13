@@ -2533,6 +2533,382 @@
       "source": "/blog/alta-magia-o-que-e-e-como-funciona-o-atendimento/"
     },
     {
+      "destination": "/local/vila-barigui/index.html",
+      "source": "/local/vila-barigui"
+    },
+    {
+      "destination": "/local/vila-barigui/index.html",
+      "source": "/local/vila-barigui/"
+    },
+    {
+      "destination": "/local/caiua/index.html",
+      "source": "/local/caiua"
+    },
+    {
+      "destination": "/local/caiua/index.html",
+      "source": "/local/caiua/"
+    },
+    {
+      "destination": "/local/vila-vitoria-regia/index.html",
+      "source": "/local/vila-vitoria-regia"
+    },
+    {
+      "destination": "/local/vila-vitoria-regia/index.html",
+      "source": "/local/vila-vitoria-regia/"
+    },
+    {
+      "destination": "/local/vila-santa-helena/index.html",
+      "source": "/local/vila-santa-helena"
+    },
+    {
+      "destination": "/local/vila-santa-helena/index.html",
+      "source": "/local/vila-santa-helena/"
+    },
+    {
+      "destination": "/local/vila-conquista/index.html",
+      "source": "/local/vila-conquista"
+    },
+    {
+      "destination": "/local/vila-conquista/index.html",
+      "source": "/local/vila-conquista/"
+    },
+    {
+      "destination": "/local/vila-itatiaia/index.html",
+      "source": "/local/vila-itatiaia"
+    },
+    {
+      "destination": "/local/vila-itatiaia/index.html",
+      "source": "/local/vila-itatiaia/"
+    },
+    {
+      "destination": "/local/vila-atenas/index.html",
+      "source": "/local/vila-atenas"
+    },
+    {
+      "destination": "/local/vila-atenas/index.html",
+      "source": "/local/vila-atenas/"
+    },
+    {
+      "destination": "/local/vila-sandra/index.html",
+      "source": "/local/vila-sandra"
+    },
+    {
+      "destination": "/local/vila-sandra/index.html",
+      "source": "/local/vila-sandra/"
+    },
+    {
+      "destination": "/local/curitiba/index.html",
+      "source": "/local/curitiba"
+    },
+    {
+      "destination": "/local/curitiba/index.html",
+      "source": "/local/curitiba/"
+    },
+    {
+      "destination": "/local/chopinzinho/index.html",
+      "source": "/local/chopinzinho"
+    },
+    {
+      "destination": "/local/chopinzinho/index.html",
+      "source": "/local/chopinzinho/"
+    },
+    {
+      "destination": "/local/capanema/index.html",
+      "source": "/local/capanema"
+    },
+    {
+      "destination": "/local/capanema/index.html",
+      "source": "/local/capanema/"
+    },
+    {
+      "destination": "/local/cruzeiro-do-oeste/index.html",
+      "source": "/local/cruzeiro-do-oeste"
+    },
+    {
+      "destination": "/local/cruzeiro-do-oeste/index.html",
+      "source": "/local/cruzeiro-do-oeste/"
+    },
+    {
+      "destination": "/local/faxinal/index.html",
+      "source": "/local/faxinal"
+    },
+    {
+      "destination": "/local/faxinal/index.html",
+      "source": "/local/faxinal/"
+    },
+    {
+      "destination": "/local/guaraniacu/index.html",
+      "source": "/local/guaraniacu"
+    },
+    {
+      "destination": "/local/guaraniacu/index.html",
+      "source": "/local/guaraniacu/"
+    },
+    {
+      "destination": "/local/laranjeiras-do-sul/index.html",
+      "source": "/local/laranjeiras-do-sul"
+    },
+    {
+      "destination": "/local/laranjeiras-do-sul/index.html",
+      "source": "/local/laranjeiras-do-sul/"
+    },
+    {
+      "destination": "/local/loanda/index.html",
+      "source": "/local/loanda"
+    },
+    {
+      "destination": "/local/loanda/index.html",
+      "source": "/local/loanda/"
+    },
+    {
+      "destination": "/local/nova-esperanca/index.html",
+      "source": "/local/nova-esperanca"
+    },
+    {
+      "destination": "/local/nova-esperanca/index.html",
+      "source": "/local/nova-esperanca/"
+    },
+    {
+      "destination": "/local/pitanga/index.html",
+      "source": "/local/pitanga"
+    },
+    {
+      "destination": "/local/pitanga/index.html",
+      "source": "/local/pitanga/"
+    },
+    {
+      "destination": "/local/santo-antonio-da-platina/index.html",
+      "source": "/local/santo-antonio-da-platina"
+    },
+    {
+      "destination": "/local/santo-antonio-da-platina/index.html",
+      "source": "/local/santo-antonio-da-platina/"
+    },
+    {
+      "destination": "/local/wenceslau-braz/index.html",
+      "source": "/local/wenceslau-braz"
+    },
+    {
+      "destination": "/local/wenceslau-braz/index.html",
+      "source": "/local/wenceslau-braz/"
+    },
+    {
+      "destination": "/local/braco-do-norte/index.html",
+      "source": "/local/braco-do-norte"
+    },
+    {
+      "destination": "/local/braco-do-norte/index.html",
+      "source": "/local/braco-do-norte/"
+    },
+    {
+      "destination": "/local/capivari-de-baixo/index.html",
+      "source": "/local/capivari-de-baixo"
+    },
+    {
+      "destination": "/local/capivari-de-baixo/index.html",
+      "source": "/local/capivari-de-baixo/"
+    },
+    {
+      "destination": "/local/forquilhinha/index.html",
+      "source": "/local/forquilhinha"
+    },
+    {
+      "destination": "/local/forquilhinha/index.html",
+      "source": "/local/forquilhinha/"
+    },
+    {
+      "destination": "/local/governador-celso-ramos/index.html",
+      "source": "/local/governador-celso-ramos"
+    },
+    {
+      "destination": "/local/governador-celso-ramos/index.html",
+      "source": "/local/governador-celso-ramos/"
+    },
+    {
+      "destination": "/local/sombrio/index.html",
+      "source": "/local/sombrio"
+    },
+    {
+      "destination": "/local/sombrio/index.html",
+      "source": "/local/sombrio/"
+    },
+    {
+      "destination": "/local/taio/index.html",
+      "source": "/local/taio"
+    },
+    {
+      "destination": "/local/taio/index.html",
+      "source": "/local/taio/"
+    },
+    {
+      "destination": "/local/urussanga/index.html",
+      "source": "/local/urussanga"
+    },
+    {
+      "destination": "/local/urussanga/index.html",
+      "source": "/local/urussanga/"
+    },
+    {
+      "destination": "/local/maravilha/index.html",
+      "source": "/local/maravilha"
+    },
+    {
+      "destination": "/local/maravilha/index.html",
+      "source": "/local/maravilha/"
+    },
+    {
+      "destination": "/local/pinhalzinho/index.html",
+      "source": "/local/pinhalzinho"
+    },
+    {
+      "destination": "/local/pinhalzinho/index.html",
+      "source": "/local/pinhalzinho/"
+    },
+    {
+      "destination": "/local/sao-lourenco-do-oeste/index.html",
+      "source": "/local/sao-lourenco-do-oeste"
+    },
+    {
+      "destination": "/local/sao-lourenco-do-oeste/index.html",
+      "source": "/local/sao-lourenco-do-oeste/"
+    },
+    {
+      "destination": "/local/dionisio-cerqueira/index.html",
+      "source": "/local/dionisio-cerqueira"
+    },
+    {
+      "destination": "/local/dionisio-cerqueira/index.html",
+      "source": "/local/dionisio-cerqueira/"
+    },
+    {
+      "destination": "/local/campo-bom/index.html",
+      "source": "/local/campo-bom"
+    },
+    {
+      "destination": "/local/campo-bom/index.html",
+      "source": "/local/campo-bom/"
+    },
+    {
+      "destination": "/local/carlos-barbosa/index.html",
+      "source": "/local/carlos-barbosa"
+    },
+    {
+      "destination": "/local/carlos-barbosa/index.html",
+      "source": "/local/carlos-barbosa/"
+    },
+    {
+      "destination": "/local/flores-da-cunha/index.html",
+      "source": "/local/flores-da-cunha"
+    },
+    {
+      "destination": "/local/flores-da-cunha/index.html",
+      "source": "/local/flores-da-cunha/"
+    },
+    {
+      "destination": "/local/garibaldi/index.html",
+      "source": "/local/garibaldi"
+    },
+    {
+      "destination": "/local/garibaldi/index.html",
+      "source": "/local/garibaldi/"
+    },
+    {
+      "destination": "/local/igrejinha/index.html",
+      "source": "/local/igrejinha"
+    },
+    {
+      "destination": "/local/igrejinha/index.html",
+      "source": "/local/igrejinha/"
+    },
+    {
+      "destination": "/local/montenegro/index.html",
+      "source": "/local/montenegro"
+    },
+    {
+      "destination": "/local/montenegro/index.html",
+      "source": "/local/montenegro/"
+    },
+    {
+      "destination": "/local/osorio/index.html",
+      "source": "/local/osorio"
+    },
+    {
+      "destination": "/local/osorio/index.html",
+      "source": "/local/osorio/"
+    },
+    {
+      "destination": "/local/alto-paraiso-de-goias/index.html",
+      "source": "/local/alto-paraiso-de-goias"
+    },
+    {
+      "destination": "/local/alto-paraiso-de-goias/index.html",
+      "source": "/local/alto-paraiso-de-goias/"
+    },
+    {
+      "destination": "/local/aragarcas/index.html",
+      "source": "/local/aragarcas"
+    },
+    {
+      "destination": "/local/aragarcas/index.html",
+      "source": "/local/aragarcas/"
+    },
+    {
+      "destination": "/local/caiaponia/index.html",
+      "source": "/local/caiaponia"
+    },
+    {
+      "destination": "/local/caiaponia/index.html",
+      "source": "/local/caiaponia/"
+    },
+    {
+      "destination": "/local/campos-belos/index.html",
+      "source": "/local/campos-belos"
+    },
+    {
+      "destination": "/local/campos-belos/index.html",
+      "source": "/local/campos-belos/"
+    },
+    {
+      "destination": "/local/cavalcante/index.html",
+      "source": "/local/cavalcante"
+    },
+    {
+      "destination": "/local/cavalcante/index.html",
+      "source": "/local/cavalcante/"
+    },
+    {
+      "destination": "/local/goiatuba/index.html",
+      "source": "/local/goiatuba"
+    },
+    {
+      "destination": "/local/goiatuba/index.html",
+      "source": "/local/goiatuba/"
+    },
+    {
+      "destination": "/local/itaberai/index.html",
+      "source": "/local/itaberai"
+    },
+    {
+      "destination": "/local/itaberai/index.html",
+      "source": "/local/itaberai/"
+    },
+    {
+      "destination": "/blog/consequencias-da-amarracao-amorosa-o-que-considerar/index.html",
+      "source": "/blog/consequencias-da-amarracao-amorosa-o-que-considerar"
+    },
+    {
+      "destination": "/blog/consequencias-da-amarracao-amorosa-o-que-considerar/index.html",
+      "source": "/blog/consequencias-da-amarracao-amorosa-o-que-considerar/"
+    },
+    {
+      "destination": "/blog/quanto-custa-amarracao-amorosa-o-que-perguntar-antes/index.html",
+      "source": "/blog/quanto-custa-amarracao-amorosa-o-que-perguntar-antes"
+    },
+    {
+      "destination": "/blog/quanto-custa-amarracao-amorosa-o-que-perguntar-antes/index.html",
+      "source": "/blog/quanto-custa-amarracao-amorosa-o-que-perguntar-antes/"
+    },
+    {
       "destination": "/spa.html",
       "source": "/(.*)"
     }

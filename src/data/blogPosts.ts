@@ -1193,6 +1193,193 @@ export const BLOG_POSTS: BlogPost[] = [
       ],
     ],
   },
+  {
+    slug: 'consequencias-da-amarracao-amorosa-o-que-considerar',
+    title: 'Consequências da amarração amorosa: o que considerar antes de decidir',
+    description:
+      'Quem pesquisa as consequências da amarração amorosa quer decidir sem medo. Entenda o que pode e o que não pode ser afirmado, os cuidados com promessas falsas e como é a orientação no Espaço Pai Laércio, em Curitiba.',
+    datePublished: '2026-12-13',
+    cover: '/assets/blog/capa-consequencias-amarracao-amorosa.svg',
+    coverAlt: 'Vela branca acesa, copo de água, ervas verdes e búzios sobre pano claro em mesa de madeira — consequências da amarração amorosa no Espaço Pai Laércio, em Curitiba',
+    sections: [
+      {
+        id: 'por-que-essa-busca',
+        heading: 'Por que tanta gente pesquisa as consequências',
+        paragraphs: [
+          'Quem digita consequências da amarração amorosa geralmente está dividido: sente vontade de buscar orientação espiritual, mas também tem receio do que pode acontecer depois. Na internet, essa dúvida costuma ser respondida com medo — listas de sintomas, castigos e efeitos garantidos que ninguém pode comprovar.',
+          'Práticas espirituais pertencem ao campo da fé. Não existe uma lista oficial de consequências, sintomas ou efeitos que aconteçam com todas as pessoas, e nenhum atendimento sério deveria usar o seu medo como argumento de venda.',
+          'A pergunta mais útil não é “o que vai acontecer comigo?”, e sim “como é esse atendimento, quais são as condições, o que não pode ser prometido e eu me sinto respeitada nessa conversa?”. É isso que você consegue avaliar antes de decidir.',
+        ],
+      },
+      {
+        id: 'o-que-nao-pode-ser-afirmado',
+        heading: 'O que não pode ser afirmado sobre consequências',
+        paragraphs: [
+          'Não é possível afirmar que uma prática espiritual vá causar um efeito específico na sua vida ou na vida de outra pessoa, nem que ela garanta o retorno de alguém, controle sentimentos ou determine prazos. Quem promete isso está vendendo uma certeza que não existe.',
+          'Também desconfie de quem descreve “sinais” genéricos para depois vender a solução: cansaço, sonhos ou mudanças de humor fazem parte da vida e de momentos de sofrimento amoroso, e não provam nada sobre um atendimento.',
+          'Se a sua preocupação é com a sua saúde física ou emocional, o caminho certo é procurar apoio profissional de saúde. A orientação espiritual pode caminhar junto com esse cuidado, mas nunca substitui médico ou psicólogo.',
+        ],
+        list: [
+          'Desconfie de listas de sintomas e castigos garantidos.',
+          'Desconfie de medo e urgência para você pagar sem pensar.',
+          'Desconfie de prazo garantido para a pessoa voltar.',
+          'Confira se o número usado é o canal oficial da casa.',
+        ],
+      },
+      {
+        id: 'consequencias-praticas',
+        heading: 'As consequências práticas que você deve avaliar',
+        paragraphs: [
+          'Existem consequências bem concretas que merecem atenção antes de qualquer atendimento: o valor que você vai investir, o que exatamente está incluído, se outro atendimento sugerido depois é opcional e como funciona o cancelamento. Tudo isso deve ficar claro antes do pagamento.',
+          'Outra consequência prática é emocional: criar expectativa de que outra pessoa volte em uma data certa costuma aumentar o sofrimento. Uma conversa de orientação responsável ajuda a organizar o que você sente, sem transformar esperança em promessa.',
+          'E há o cuidado com os seus dados: você pode explicar a sua situação sem enviar documentos, fotos íntimas ou informações de outra pessoa. Se pedirem isso, pare e reavalie.',
+        ],
+      },
+      {
+        id: 'como-e-o-atendimento',
+        heading: 'Como é o atendimento no Espaço Pai Laércio',
+        paragraphs: [
+          'O primeiro contato é pelos canais oficiais: WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276. O atendimento presencial acontece no Jardim Social, em Curitiba, na Rua Frei Orlando, 437, com hora marcada; o online atende o Paraná, Santa Catarina, Rio Grande do Sul, Goiás, Distrito Federal e todo o Brasil.',
+          'A conversa começa pela escuta da sua situação e das suas dúvidas — inclusive sobre consequências. A consulta pode incluir búzios e cartas, conforme a condução do atendimento, para organizar perguntas antes de qualquer decisão.',
+          'Você não tem obrigação de decidir no mesmo dia. Confirme valor, condições e o que a consulta inclui, pense com calma e só siga se fizer sentido para você.',
+        ],
+      },
+      {
+        id: 'bairros-e-cidades',
+        heading: 'Para quem mora perto e para quem está longe',
+        paragraphs: [
+          'Quem mora nos bairros de Curitiba, como no Vila Barigui, no Caiuá, no Vila Vitória Régia e no Vila Santa Helena, pode escolher o presencial no Jardim Social ou o online, conforme a rotina e a privacidade que procura.',
+          'Quem está em outras cidades do Paraná, como em Chopinzinho, em Capanema, em Loanda e em Pitanga, ou em Santa Catarina, no Rio Grande do Sul e em Goiás, pode conversar pelo atendimento online, com hora marcada.',
+          'Nos dois formatos, a seriedade é a mesma: escuta primeiro, condições claras desde o primeiro contato e nenhuma promessa de resultado.',
+        ],
+      },
+      {
+        id: 'cuidar-de-voce',
+        heading: 'Cuidar de você também faz parte da decisão',
+        paragraphs: [
+          'Se a outra pessoa pediu distância ou bloqueou o contato, respeite o limite. Não use outros perfis, números ou amigos para contornar o pedido; uma reaproximação, quando acontece, depende de escolhas, mudanças e vontade das duas pessoas.',
+          'Se o sofrimento está intenso, considere também buscar apoio profissional de saúde ou uma conversa com alguém de confiança.',
+          'Quando houve violência, ameaças ou medo na relação, a prioridade é a sua segurança, não reatar. Nesse caso, procure ajuda especializada e os canais de proteção disponíveis na sua cidade.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Quais são as consequências da amarração amorosa?',
+        'Não existe uma lista oficial de consequências ou sintomas. Práticas espirituais pertencem ao campo da fé e não permitem garantir efeitos na sua vida ou na de outra pessoa. Desconfie de quem usa medo para vender.',
+      ],
+      [
+        'Amarração amorosa pode fazer mal para a saúde?',
+        'Preocupações com saúde devem ser levadas a profissionais de saúde. A orientação espiritual não substitui médico ou psicólogo e não deve ser vendida com promessas ou ameaças sobre o seu corpo.',
+      ],
+      [
+        'Como funciona o atendimento no Espaço Pai Laércio?',
+        'Pelos canais oficiais — WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276 — com hora marcada. A conversa começa pela escuta e a consulta pode incluir búzios e cartas, conforme a condução.',
+      ],
+      [
+        'O atendimento é presencial ou online?',
+        'Os dois. O presencial é no Jardim Social, em Curitiba, na Rua Frei Orlando, 437. O online atende o Paraná, Santa Catarina, Rio Grande do Sul, Goiás, Distrito Federal e todo o Brasil.',
+      ],
+      [
+        'Preciso decidir e pagar no primeiro contato?',
+        'Não. Confirme valor, o que a consulta inclui, se outro atendimento é opcional e como funciona o cancelamento, tudo antes de qualquer pagamento e sem obrigação de decidir no mesmo dia.',
+      ],
+    ],
+  },
+  {
+    slug: 'quanto-custa-amarracao-amorosa-o-que-perguntar-antes',
+    title: 'Quanto custa uma amarração amorosa? O que perguntar antes de agendar',
+    description:
+      'Não existe tabela única para amarração amorosa. Entenda o que influencia o valor de uma consulta espiritual, o que perguntar antes de pagar e como confirmar as condições no Espaço Pai Laércio, em Curitiba.',
+    datePublished: '2026-12-13',
+    cover: '/assets/blog/capa-quanto-custa-amarracao-amorosa.svg',
+    coverAlt: 'Celular, vela vermelha acesa, rosas vermelhas e caderno fechado sobre mesa de madeira — quanto custa amarração amorosa no Espaço Pai Laércio, em Curitiba',
+    sections: [
+      {
+        id: 'nao-existe-tabela-unica',
+        heading: 'Por que não existe uma tabela única',
+        paragraphs: [
+          'Quem pesquisa quanto custa uma amarração amorosa espera encontrar um preço fechado, mas esse valor não é padronizado: cada casa espiritual define as suas condições, o formato do atendimento e o que está incluído na consulta.',
+          'Por isso, desconfie de páginas que anunciam um valor muito baixo para depois cobrar várias etapas obrigatórias, e de quem só revela o preço depois de criar medo ou urgência. Preço sério é preço explicado antes, com calma.',
+          'Neste texto, não vamos inventar um valor. O caminho correto é confirmar as condições atuais diretamente pelos canais oficiais, antes de agendar e antes de qualquer pagamento.',
+        ],
+      },
+      {
+        id: 'o-que-influencia-o-valor',
+        heading: 'O que costuma influenciar o valor de uma consulta',
+        paragraphs: [
+          'Em geral, o valor de um atendimento espiritual varia conforme o formato — presencial ou online —, a duração da conversa, se a consulta inclui búzios e cartas e se existe algum outro atendimento sugerido depois da primeira conversa.',
+          'O ponto mais importante é separar as etapas: a consulta é uma coisa; qualquer atendimento posterior é outra, e deve ser opcional, com valor próprio informado antes. Você pode fazer só a consulta e decidir o resto depois, ou não fazer mais nada.',
+          'Também pergunte como funciona o cancelamento e o reagendamento. Condições claras desde o início protegem você e mostram a seriedade da casa.',
+        ],
+        list: [
+          'Qual é o valor da consulta e o que ela inclui?',
+          'A consulta inclui búzios e cartas ou é só conversa?',
+          'Se outro atendimento for sugerido, ele é opcional? Quanto custa?',
+          'Como funciona o cancelamento e o reagendamento?',
+          'O pagamento é feito quando, e por qual canal oficial?',
+        ],
+      },
+      {
+        id: 'sinais-de-alerta',
+        heading: 'Sinais de alerta ao falar de preço',
+        paragraphs: [
+          'Golpes comuns copiam fotos e nomes de espaços espirituais com números diferentes para pedir pagamentos urgentes. Confira sempre se você está falando com o canal oficial: WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276.',
+          'Desconfie de desconto que só vale hoje, de ameaça de que algo ruim vai acontecer se você não pagar e de promessa de resultado em troca do pagamento. Práticas espirituais pertencem ao campo da fé e não garantem retorno de ninguém, nem prazo.',
+          'Você também não precisa enviar documentos, fotos íntimas ou informações de outra pessoa para saber o valor de uma consulta. Se pedirem isso, pare e reavalie.',
+        ],
+      },
+      {
+        id: 'como-confirmar',
+        heading: 'Como confirmar as condições no Espaço Pai Laércio',
+        paragraphs: [
+          'Chame pelos canais oficiais — WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276 — diga qual assunto deseja conversar, se procura presencial ou online, e pergunte o valor e as condições da consulta antes de agendar.',
+          'O atendimento presencial acontece no Jardim Social, em Curitiba, na Rua Frei Orlando, 437, com hora marcada. O online atende o Paraná, Santa Catarina, Rio Grande do Sul, Goiás, Distrito Federal e todo o Brasil.',
+          'A conversa começa pela escuta da sua situação. Você pode tirar todas as dúvidas sobre valor e condições, pensar com calma e decidir sem obrigação de fechar no mesmo dia.',
+        ],
+      },
+      {
+        id: 'bairros-e-cidades',
+        heading: 'Quem mora nos bairros e quem está em outras cidades',
+        paragraphs: [
+          'Moradores dos bairros de Curitiba, como no Vila Conquista, no Vila Itatiaia, no Vila Atenas e no Vila Sandra, podem escolher entre o presencial no Jardim Social e o online, conforme a rotina.',
+          'Quem está em cidades como em Santo Antônio da Platina, em Wenceslau Braz e em Nova Esperança, no Paraná, ou em Braço do Norte, em Sombrio e em Urussanga, em Santa Catarina, pode conversar pelo atendimento online, com hora marcada.',
+          'Também há atendimento online para o Rio Grande do Sul e para Goiás, por exemplo em Campo Bom, em Carlos Barbosa, em Alto Paraíso de Goiás e em Cavalcante — sempre pelos canais oficiais da casa.',
+        ],
+      },
+      {
+        id: 'decidir-com-calma',
+        heading: 'Decidir com calma faz parte do cuidado',
+        paragraphs: [
+          'Se o valor não cabe no seu momento, diga isso com tranquilidade. Uma casa séria não pressiona quem está sofrendo e não transforma a sua dor em urgência de pagamento.',
+          'Se a outra pessoa pediu distância, respeite o limite, e se o sofrimento está intenso, considere também apoio profissional de saúde ou uma conversa com alguém de confiança.',
+          'Quando houve violência, ameaças ou medo na relação, a prioridade é a sua segurança, não reatar. Nesse caso, procure ajuda especializada e os canais de proteção disponíveis na sua cidade.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Quanto custa uma amarração amorosa?',
+        'Não existe tabela única: cada casa define valor e condições. Confirme o valor atual da consulta diretamente pelos canais oficiais — WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276 — antes de agendar.',
+      ],
+      [
+        'O que devo perguntar antes de pagar?',
+        'Pergunte o valor da consulta, o que ela inclui, se inclui búzios e cartas, se outro atendimento sugerido é opcional e quanto custa, e como funciona o cancelamento — tudo antes de qualquer pagamento.',
+      ],
+      [
+        'Preciso pagar para saber o preço?',
+        'Não. Valor e condições devem ser informados antes, sem pagamento e sem envio de documentos ou fotos. Desconfie de urgência, medo e desconto que só vale hoje.',
+      ],
+      [
+        'O atendimento é presencial ou online?',
+        'Os dois. O presencial é no Jardim Social, em Curitiba, na Rua Frei Orlando, 437. O online atende o Paraná, Santa Catarina, Rio Grande do Sul, Goiás, Distrito Federal e todo o Brasil.',
+      ],
+      [
+        'O pagamento garante o resultado?',
+        'Não. Práticas espirituais pertencem ao campo da fé e não garantem o retorno de ninguém, nem prazo. Quem promete resultado em troca de pagamento está vendendo uma certeza que não existe.',
+      ],
+    ],
+  },
 ];
 
 export const BLOG_BASE_URL = 'https://www.amarracaoamorosacuritiba.shop/blog';

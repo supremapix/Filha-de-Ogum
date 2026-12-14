@@ -2909,6 +2909,342 @@
       "source": "/blog/quanto-custa-amarracao-amorosa-o-que-perguntar-antes/"
     },
     {
+      "destination": "/local/jardim-gabineto/index.html",
+      "source": "/local/jardim-gabineto"
+    },
+    {
+      "destination": "/local/jardim-gabineto/index.html",
+      "source": "/local/jardim-gabineto/"
+    },
+    {
+      "destination": "/local/belo-ar/index.html",
+      "source": "/local/belo-ar"
+    },
+    {
+      "destination": "/local/belo-ar/index.html",
+      "source": "/local/belo-ar/"
+    },
+    {
+      "destination": "/local/colina-verde/index.html",
+      "source": "/local/colina-verde"
+    },
+    {
+      "destination": "/local/colina-verde/index.html",
+      "source": "/local/colina-verde/"
+    },
+    {
+      "destination": "/local/gralha-azul/index.html",
+      "source": "/local/gralha-azul"
+    },
+    {
+      "destination": "/local/gralha-azul/index.html",
+      "source": "/local/gralha-azul/"
+    },
+    {
+      "destination": "/local/barro-preto/index.html",
+      "source": "/local/barro-preto"
+    },
+    {
+      "destination": "/local/barro-preto/index.html",
+      "source": "/local/barro-preto/"
+    },
+    {
+      "destination": "/local/vila-tecnologica/index.html",
+      "source": "/local/vila-tecnologica"
+    },
+    {
+      "destination": "/local/vila-tecnologica/index.html",
+      "source": "/local/vila-tecnologica/"
+    },
+    {
+      "destination": "/local/cic-norte/index.html",
+      "source": "/local/cic-norte"
+    },
+    {
+      "destination": "/local/cic-norte/index.html",
+      "source": "/local/cic-norte/"
+    },
+    {
+      "destination": "/local/cic-sul/index.html",
+      "source": "/local/cic-sul"
+    },
+    {
+      "destination": "/local/cic-sul/index.html",
+      "source": "/local/cic-sul/"
+    },
+    {
+      "destination": "/local/abatia/index.html",
+      "source": "/local/abatia"
+    },
+    {
+      "destination": "/local/abatia/index.html",
+      "source": "/local/abatia/"
+    },
+    {
+      "destination": "/local/altamira-do-parana/index.html",
+      "source": "/local/altamira-do-parana"
+    },
+    {
+      "destination": "/local/altamira-do-parana/index.html",
+      "source": "/local/altamira-do-parana/"
+    },
+    {
+      "destination": "/local/alto-paraiso/index.html",
+      "source": "/local/alto-paraiso"
+    },
+    {
+      "destination": "/local/alto-paraiso/index.html",
+      "source": "/local/alto-paraiso/"
+    },
+    {
+      "destination": "/local/alto-parana/index.html",
+      "source": "/local/alto-parana"
+    },
+    {
+      "destination": "/local/alto-parana/index.html",
+      "source": "/local/alto-parana/"
+    },
+    {
+      "destination": "/local/ampere/index.html",
+      "source": "/local/ampere"
+    },
+    {
+      "destination": "/local/ampere/index.html",
+      "source": "/local/ampere/"
+    },
+    {
+      "destination": "/local/anahy/index.html",
+      "source": "/local/anahy"
+    },
+    {
+      "destination": "/local/anahy/index.html",
+      "source": "/local/anahy/"
+    },
+    {
+      "destination": "/local/angulo/index.html",
+      "source": "/local/angulo"
+    },
+    {
+      "destination": "/local/angulo/index.html",
+      "source": "/local/angulo/"
+    },
+    {
+      "destination": "/local/antonio-olinto/index.html",
+      "source": "/local/antonio-olinto"
+    },
+    {
+      "destination": "/local/antonio-olinto/index.html",
+      "source": "/local/antonio-olinto/"
+    },
+    {
+      "destination": "/local/abdon-batista/index.html",
+      "source": "/local/abdon-batista"
+    },
+    {
+      "destination": "/local/abdon-batista/index.html",
+      "source": "/local/abdon-batista/"
+    },
+    {
+      "destination": "/local/abelardo-luz/index.html",
+      "source": "/local/abelardo-luz"
+    },
+    {
+      "destination": "/local/abelardo-luz/index.html",
+      "source": "/local/abelardo-luz/"
+    },
+    {
+      "destination": "/local/agrolandia/index.html",
+      "source": "/local/agrolandia"
+    },
+    {
+      "destination": "/local/agrolandia/index.html",
+      "source": "/local/agrolandia/"
+    },
+    {
+      "destination": "/local/anchieta/index.html",
+      "source": "/local/anchieta"
+    },
+    {
+      "destination": "/local/anchieta/index.html",
+      "source": "/local/anchieta/"
+    },
+    {
+      "destination": "/local/apiuna/index.html",
+      "source": "/local/apiuna"
+    },
+    {
+      "destination": "/local/apiuna/index.html",
+      "source": "/local/apiuna/"
+    },
+    {
+      "destination": "/local/ascurra/index.html",
+      "source": "/local/ascurra"
+    },
+    {
+      "destination": "/local/ascurra/index.html",
+      "source": "/local/ascurra/"
+    },
+    {
+      "destination": "/local/agua-doce/index.html",
+      "source": "/local/agua-doce"
+    },
+    {
+      "destination": "/local/agua-doce/index.html",
+      "source": "/local/agua-doce/"
+    },
+    {
+      "destination": "/local/alfredo-wagner/index.html",
+      "source": "/local/alfredo-wagner"
+    },
+    {
+      "destination": "/local/alfredo-wagner/index.html",
+      "source": "/local/alfredo-wagner/"
+    },
+    {
+      "destination": "/local/acegua/index.html",
+      "source": "/local/acegua"
+    },
+    {
+      "destination": "/local/acegua/index.html",
+      "source": "/local/acegua/"
+    },
+    {
+      "destination": "/local/agudo/index.html",
+      "source": "/local/agudo"
+    },
+    {
+      "destination": "/local/agudo/index.html",
+      "source": "/local/agudo/"
+    },
+    {
+      "destination": "/local/antonio-prado/index.html",
+      "source": "/local/antonio-prado"
+    },
+    {
+      "destination": "/local/antonio-prado/index.html",
+      "source": "/local/antonio-prado/"
+    },
+    {
+      "destination": "/local/arroio-do-meio/index.html",
+      "source": "/local/arroio-do-meio"
+    },
+    {
+      "destination": "/local/arroio-do-meio/index.html",
+      "source": "/local/arroio-do-meio/"
+    },
+    {
+      "destination": "/local/ajuricaba/index.html",
+      "source": "/local/ajuricaba"
+    },
+    {
+      "destination": "/local/ajuricaba/index.html",
+      "source": "/local/ajuricaba/"
+    },
+    {
+      "destination": "/local/alecrim/index.html",
+      "source": "/local/alecrim"
+    },
+    {
+      "destination": "/local/alecrim/index.html",
+      "source": "/local/alecrim/"
+    },
+    {
+      "destination": "/local/alto-feliz/index.html",
+      "source": "/local/alto-feliz"
+    },
+    {
+      "destination": "/local/alto-feliz/index.html",
+      "source": "/local/alto-feliz/"
+    },
+    {
+      "destination": "/local/arambare/index.html",
+      "source": "/local/arambare"
+    },
+    {
+      "destination": "/local/arambare/index.html",
+      "source": "/local/arambare/"
+    },
+    {
+      "destination": "/local/abadia-de-goias/index.html",
+      "source": "/local/abadia-de-goias"
+    },
+    {
+      "destination": "/local/abadia-de-goias/index.html",
+      "source": "/local/abadia-de-goias/"
+    },
+    {
+      "destination": "/local/abadiania/index.html",
+      "source": "/local/abadiania"
+    },
+    {
+      "destination": "/local/abadiania/index.html",
+      "source": "/local/abadiania/"
+    },
+    {
+      "destination": "/local/acreuna/index.html",
+      "source": "/local/acreuna"
+    },
+    {
+      "destination": "/local/acreuna/index.html",
+      "source": "/local/acreuna/"
+    },
+    {
+      "destination": "/local/agua-fria-de-goias/index.html",
+      "source": "/local/agua-fria-de-goias"
+    },
+    {
+      "destination": "/local/agua-fria-de-goias/index.html",
+      "source": "/local/agua-fria-de-goias/"
+    },
+    {
+      "destination": "/local/aloandia/index.html",
+      "source": "/local/aloandia"
+    },
+    {
+      "destination": "/local/aloandia/index.html",
+      "source": "/local/aloandia/"
+    },
+    {
+      "destination": "/local/alto-horizonte/index.html",
+      "source": "/local/alto-horizonte"
+    },
+    {
+      "destination": "/local/alto-horizonte/index.html",
+      "source": "/local/alto-horizonte/"
+    },
+    {
+      "destination": "/local/americano-do-brasil/index.html",
+      "source": "/local/americano-do-brasil"
+    },
+    {
+      "destination": "/local/americano-do-brasil/index.html",
+      "source": "/local/americano-do-brasil/"
+    },
+    {
+      "destination": "/local/anhanguera/index.html",
+      "source": "/local/anhanguera"
+    },
+    {
+      "destination": "/local/anhanguera/index.html",
+      "source": "/local/anhanguera/"
+    },
+    {
+      "destination": "/blog/amarracao-amorosa-perto-de-mim-em-curitiba/index.html",
+      "source": "/blog/amarracao-amorosa-perto-de-mim-em-curitiba"
+    },
+    {
+      "destination": "/blog/amarracao-amorosa-perto-de-mim-em-curitiba/index.html",
+      "source": "/blog/amarracao-amorosa-perto-de-mim-em-curitiba/"
+    },
+    {
+      "destination": "/blog/desfazer-trabalho-espiritual-como-saber/index.html",
+      "source": "/blog/desfazer-trabalho-espiritual-como-saber"
+    },
+    {
+      "destination": "/blog/desfazer-trabalho-espiritual-como-saber/index.html",
+      "source": "/blog/desfazer-trabalho-espiritual-como-saber/"
+    },
+    {
       "destination": "/spa.html",
       "source": "/(.*)"
     }

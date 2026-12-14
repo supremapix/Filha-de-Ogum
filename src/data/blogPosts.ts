@@ -1380,6 +1380,192 @@ export const BLOG_POSTS: BlogPost[] = [
       ],
     ],
   },
+  {
+    slug: 'amarracao-amorosa-perto-de-mim-em-curitiba',
+    title: 'Amarração amorosa perto de mim em Curitiba: como escolher com segurança',
+    description:
+      'Quem pesquisa amarração amorosa perto de mim em Curitiba quer atendimento próximo e confiável. Veja como conferir endereço, canais oficiais e condições antes de agendar no Espaço Pai Laércio, no Jardim Social.',
+    datePublished: '2026-12-14',
+    cover: '/assets/blog/capa-amarracao-perto-de-mim.svg',
+    coverAlt: 'Mulher segurando celular com mapa e alfinete de localização, vela vermelha e rosas sobre mesa — amarração amorosa perto de mim em Curitiba, Espaço Pai Laércio',
+    sections: [
+      {
+        id: 'o-que-significa-perto',
+        heading: 'O que “perto de mim” significa nesta busca',
+        paragraphs: [
+          'Quem digita amarração amorosa perto de mim geralmente está em Curitiba ou na região metropolitana e quer resolver duas coisas ao mesmo tempo: encontrar um atendimento próximo e ter certeza de que está falando com uma casa de verdade, e não com um perfil copiado.',
+          'A proximidade ajuda no deslocamento, mas não é o critério mais importante. Endereço divulgado, canais oficiais conferíveis, condições explicadas antes do pagamento e ausência de promessa de resultado valem mais do que estar a poucos minutos da sua casa.',
+          'Neste texto, você encontra como conferir esses pontos e como é o atendimento divulgado neste site, presencial no Jardim Social e também online para quem está longe.',
+        ],
+      },
+      {
+        id: 'endereco-divulgado',
+        heading: 'O endereço divulgado em Curitiba',
+        paragraphs: [
+          'O atendimento presencial divulgado neste site acontece no Jardim Social, em Curitiba, na Rua Frei Orlando, 437, com hora marcada. Não há filiais divulgadas nos bairros: as páginas de bairro existem para ajudar quem pesquisa por região a encontrar a casa e entender como chegar.',
+          'Antes de se deslocar, confirme horário e modalidade pelos canais oficiais: WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276. Assim você evita viagem perdida e garante que está falando com a casa certa.',
+          'Se a sua rotina ou a sua privacidade pedem discrição, o atendimento online é uma alternativa com a mesma condução: escuta primeiro, condições claras e nenhuma promessa de resultado.',
+        ],
+        list: [
+          'Confira se o endereço divulgado é sempre o mesmo.',
+          'Confira se o número usado é o canal oficial da casa.',
+          'Pergunte valor, o que a consulta inclui e cancelamento.',
+          'Desconfie de urgência, medo e prazo garantido.',
+        ],
+      },
+      {
+        id: 'como-escolher-com-seguranca',
+        heading: 'Como escolher com segurança, perto ou longe',
+        paragraphs: [
+          'Golpes comuns copiam fotos e nomes de espaços espirituais com números diferentes para pedir pagamentos urgentes. Por isso, o primeiro cuidado é conferir o canal: neste site, os canais oficiais são o WhatsApp (41) 98467-9910 e o telefone (41) 3222-8276.',
+          'O segundo cuidado é com promessas. Práticas espirituais pertencem ao campo da fé e não garantem o retorno de ninguém, nem prazo, nem mudança de sentimento de outra pessoa. Quem promete isso está vendendo uma certeza que não existe.',
+          'O terceiro cuidado é com os seus dados: você pode explicar a sua situação sem enviar documentos, fotos íntimas ou informações de outra pessoa. Se pedirem isso para agendar, pare e reavalie.',
+        ],
+      },
+      {
+        id: 'como-e-a-consulta',
+        heading: 'Como é a primeira conversa e a consulta',
+        paragraphs: [
+          'A conversa começa pela escuta da sua situação e das suas dúvidas. A consulta pode incluir búzios e cartas, conforme a condução do atendimento, para organizar perguntas antes de qualquer decisão.',
+          'Você pode perguntar tudo antes: valor da consulta, o que ela inclui, se outro atendimento sugerido depois é opcional e como funciona o cancelamento. Tudo isso deve ficar claro antes de qualquer pagamento.',
+          'Você não tem obrigação de decidir no mesmo dia. Pense com calma, compare com o que você procura e só siga se fizer sentido para você.',
+        ],
+      },
+      {
+        id: 'bairros-e-cidades',
+        heading: 'Para quem mora nos bairros e para quem está longe',
+        paragraphs: [
+          'Quem mora nos bairros de Curitiba, como no Jardim Gabineto, no Belo Ar, no Colina Verde e no Gralha Azul, pode escolher entre o presencial no Jardim Social e o online, conforme a rotina e a privacidade que procura.',
+          'Também há páginas para quem pesquisa no Barro Preto, no Vila Tecnológica, no CIC Norte e no CIC Sul — sempre lembrando que página de bairro não indica filial; o endereço divulgado continua sendo o do Jardim Social.',
+          'Quem está em outras cidades do Paraná, como em Abatiá, em Ampére e em Antônio Olinto, ou em Santa Catarina, no Rio Grande do Sul e em Goiás, pode conversar pelo atendimento online, com hora marcada pelos canais oficiais.',
+        ],
+      },
+      {
+        id: 'cuidar-de-voce',
+        heading: 'Cuidar de você também faz parte da escolha',
+        paragraphs: [
+          'Se a outra pessoa pediu distância ou bloqueou o contato, respeite o limite. Não use outros perfis, números ou amigos para contornar o pedido; uma reaproximação, quando acontece, depende de escolhas e vontade das duas pessoas.',
+          'Se o sofrimento está intenso, considere também apoio profissional de saúde ou uma conversa com alguém de confiança. A orientação espiritual pode caminhar junto com esse cuidado, mas nunca substitui médico ou psicólogo.',
+          'Quando houve violência, ameaças ou medo na relação, a prioridade é a sua segurança, não reatar. Nesse caso, procure ajuda especializada e os canais de proteção disponíveis na sua cidade.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Onde encontrar amarração amorosa perto de mim em Curitiba?',
+        'O endereço divulgado neste site é Rua Frei Orlando, 437, no Jardim Social, em Curitiba, com hora marcada. Confirme horário e modalidade pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276 antes de se deslocar.',
+      ],
+      [
+        'Existe filial nos bairros de Curitiba?',
+        'Não há filiais divulgadas nos bairros. As páginas de bairro ajudam quem pesquisa por região; o atendimento presencial divulgado é no Jardim Social e também existe o formato online.',
+      ],
+      [
+        'Como sei que estou falando com a casa certa?',
+        'Confira se o número é o canal oficial divulgado neste site: WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276. Desconfie de números diferentes pedindo pagamento urgente.',
+      ],
+      [
+        'O atendimento pode ser online?',
+        'Sim. O online atende o Paraná, Santa Catarina, Rio Grande do Sul, Goiás, Distrito Federal e todo o Brasil, com hora marcada e as mesmas condições explicadas antes.',
+      ],
+      [
+        'A consulta garante o retorno da pessoa?',
+        'Não. Práticas espirituais pertencem ao campo da fé e não garantem retorno, prazo ou mudança de sentimento de outra pessoa. Desconfie de quem promete resultado.',
+      ],
+    ],
+  },
+  {
+    slug: 'desfazer-trabalho-espiritual-como-saber',
+    title: 'Como saber se fizeram trabalho espiritual para mim? Desfazer feitiço e limites',
+    description:
+      'Desconfia que fizeram trabalho espiritual para você? Entenda o que pode e o que não pode ser afirmado, os cuidados com diagnósticos de medo e como a consulta no Espaço Pai Laércio, em Curitiba, organiza essa dúvida.',
+    datePublished: '2026-12-14',
+    cover: '/assets/blog/capa-desfazer-trabalho-espiritual.svg',
+    coverAlt: 'Vela branca, copo de água, ervas verdes e búzios sobre pano claro — desfazer trabalho espiritual no Espaço Pai Laércio, em Curitiba',
+    sections: [
+      {
+        id: 'a-duvida',
+        heading: 'A dúvida por trás da busca',
+        paragraphs: [
+          'Quem pesquisa como saber se fizeram trabalho espiritual para mim, desfazer feitiço ou desfazer amarração geralmente está vivendo uma fase difícil no amor e procura uma explicação. É uma dúvida legítima e merece ser ouvida com respeito, sem medo e sem pressa.',
+          'Ao mesmo tempo, é importante saber: não existe exame, lista de sintomas ou sinal que prove que alguém fez um trabalho espiritual contra você. Cansaço, sonhos, azar repetido e mudanças de humor fazem parte da vida e de momentos de sofrimento, e não provam nada por si só.',
+          'Práticas espirituais pertencem ao campo da fé. Uma conversa de orientação pode organizar o que você sente e o que você quer fazer a partir daqui, mas nenhum atendimento sério deveria transformar a sua desconfiança em diagnóstico garantido para vender etapas cada vez mais caras.',
+        ],
+      },
+      {
+        id: 'sinais-que-nao-provam',
+        heading: 'Sinais que não provam nada — e o cuidado com o medo',
+        paragraphs: [
+          'Na internet, listas de “sintomas de feitiço” costumam descrever situações tão genéricas que qualquer pessoa em sofrimento se reconhece nelas. Esse é justamente o mecanismo de vendas desonestas: primeiro criam o medo, depois vendem a solução.',
+          'Desconfie de quem afirma com certeza absoluta, na primeira mensagem, que fizeram algo contra você, de quem descreve consequências terríveis se você não pagar hoje e de quem pede sigilo total sobre valores.',
+          'Se a sua preocupação envolve saúde física ou emocional — sono, ansiedade, tristeza persistente —, procure também apoio profissional de saúde. A orientação espiritual pode caminhar junto, mas nunca substitui médico ou psicólogo.',
+        ],
+        list: [
+          'Desconfie de diagnóstico garantido na primeira mensagem.',
+          'Desconfie de medo e urgência para pagar sem pensar.',
+          'Desconfie de etapas obrigatórias cada vez mais caras.',
+          'Confira se o número usado é o canal oficial da casa.',
+        ],
+      },
+      {
+        id: 'o-que-a-consulta-organiza',
+        heading: 'O que a consulta pode organizar',
+        paragraphs: [
+          'A consulta é o momento de separar hipóteses com calma: o que está acontecendo na sua vida amorosa, o que você sente, o que você já tentou e o que você espera de uma orientação espiritual. A conversa pode incluir búzios e cartas, conforme a condução do atendimento.',
+          'Temas como limpeza espiritual e desfazer feitiços são divulgados neste site como assuntos de atendimento, sempre sem promessa de resultado: ninguém pode garantir efeito na sua vida ou na vida de outra pessoa.',
+          'Você pode fazer só a consulta, entender as condições de qualquer etapa seguinte — que deve ser opcional, com valor informado antes — e decidir depois, ou não fazer mais nada.',
+        ],
+      },
+      {
+        id: 'como-e-o-atendimento',
+        heading: 'Como é o atendimento no Espaço Pai Laércio',
+        paragraphs: [
+          'O primeiro contato é pelos canais oficiais: WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276. O presencial acontece no Jardim Social, em Curitiba, na Rua Frei Orlando, 437, com hora marcada; o online atende o Paraná, Santa Catarina, Rio Grande do Sul, Goiás, Distrito Federal e todo o Brasil.',
+          'Você pode explicar a sua desconfiança sem enviar documentos, fotos íntimas ou informações de outra pessoa. Se pedirem isso, pare e reavalie.',
+          'Confirme valor, o que a consulta inclui e como funciona o cancelamento antes de qualquer pagamento, e decida sem obrigação de fechar no mesmo dia.',
+        ],
+      },
+      {
+        id: 'bairros-e-cidades',
+        heading: 'Para quem mora perto e para quem está longe',
+        paragraphs: [
+          'Quem mora nos bairros de Curitiba, como no Jardim Gabineto, no Belo Ar, no Colina Verde e no Gralha Azul, pode escolher o presencial no Jardim Social ou o online, conforme a rotina e a privacidade que procura.',
+          'Quem está em outras cidades, como em Abelardo Luz, em Agrolândia e em Apiúna, em Santa Catarina, ou em Agudo e em Antônio Prado, no Rio Grande do Sul, pode conversar pelo atendimento online, com hora marcada.',
+          'Também há atendimento online para Goiás, por exemplo em Abadiânia, em Acreúna e em Anhanguera — sempre pelos canais oficiais da casa, sem filiais divulgadas nessas cidades.',
+        ],
+      },
+      {
+        id: 'cuidar-de-voce',
+        heading: 'Cuidar de você vem primeiro',
+        paragraphs: [
+          'Se a desconfiança envolve uma pessoa específica, evite acusações e confrontos baseados apenas em suspeita. Uma conversa de orientação ajuda a organizar sentimentos sem transformar desconfiança em certeza sobre alguém.',
+          'Se houve violência, ameaças ou medo na relação, a prioridade é a sua segurança. Nesse caso, procure ajuda especializada e os canais de proteção disponíveis na sua cidade.',
+          'E se o sofrimento está intenso, considere apoio profissional de saúde ou uma conversa com alguém de confiança, junto com qualquer orientação espiritual que você escolher buscar.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Como saber se fizeram trabalho espiritual para mim?',
+        'Não existe exame ou lista de sintomas que prove isso. Práticas espirituais pertencem ao campo da fé; uma consulta pode organizar a sua dúvida e o que você sente, sem diagnóstico garantido e sem usar medo para vender.',
+      ],
+      [
+        'É possível desfazer um feitiço ou uma amarração?',
+        'Desfazer feitiços e limpeza espiritual são temas de atendimento divulgados neste site, sempre sem promessa de resultado. Ninguém pode garantir efeito na sua vida ou na de outra pessoa.',
+      ],
+      [
+        'Quais sinais indicam que devo desconfiar da oferta?',
+        'Diagnóstico garantido na primeira mensagem, medo e urgência para pagar, etapas obrigatórias cada vez mais caras e pedidos de documentos ou fotos íntimas são sinais de alerta.',
+      ],
+      [
+        'Como funciona o atendimento no Espaço Pai Laércio?',
+        'Pelos canais oficiais — WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276 — com hora marcada, presencial no Jardim Social, em Curitiba, ou online para todo o Brasil. A consulta pode incluir búzios e cartas.',
+      ],
+      [
+        'Preciso contratar um trabalho já na primeira conversa?',
+        'Não. Comece pela consulta, entenda o que está incluído, confirme valores e condições antes de qualquer pagamento e decida com calma.',
+      ],
+    ],
+  },
 ];
 
 export const BLOG_BASE_URL = 'https://www.amarracaoamorosacuritiba.shop/blog';

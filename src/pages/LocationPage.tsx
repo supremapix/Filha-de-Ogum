@@ -56,6 +56,10 @@ const LocationPage: React.FC = () => {
             </div>
             <p className="hero-visit-note">Presencial em Curitiba · Online · Com hora marcada</p>
           </div>
+          <figure className="hero-portrait">
+            <img src="/images/pai-laercio-altar.jpg" width="1024" height="972" alt="Pai Laércio no altar do Centro Sagrado Coração de Jesus, em Curitiba." fetchPriority="high" />
+            <figcaption><strong>Pai Laércio</strong><span>Centro Sagrado Coração de Jesus</span><span>Jardim Social · Curitiba</span></figcaption>
+          </figure>
         </div>
       </section>
 

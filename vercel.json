@@ -3245,6 +3245,342 @@
       "source": "/blog/desfazer-trabalho-espiritual-como-saber/"
     },
     {
+      "destination": "/local/boqueirao-de-baixo/index.html",
+      "source": "/local/boqueirao-de-baixo"
+    },
+    {
+      "destination": "/local/boqueirao-de-baixo/index.html",
+      "source": "/local/boqueirao-de-baixo/"
+    },
+    {
+      "destination": "/local/boqueirao-de-cima/index.html",
+      "source": "/local/boqueirao-de-cima"
+    },
+    {
+      "destination": "/local/boqueirao-de-cima/index.html",
+      "source": "/local/boqueirao-de-cima/"
+    },
+    {
+      "destination": "/local/abranches-de-baixo/index.html",
+      "source": "/local/abranches-de-baixo"
+    },
+    {
+      "destination": "/local/abranches-de-baixo/index.html",
+      "source": "/local/abranches-de-baixo/"
+    },
+    {
+      "destination": "/local/abranches-de-cima/index.html",
+      "source": "/local/abranches-de-cima"
+    },
+    {
+      "destination": "/local/abranches-de-cima/index.html",
+      "source": "/local/abranches-de-cima/"
+    },
+    {
+      "destination": "/local/cic-central/index.html",
+      "source": "/local/cic-central"
+    },
+    {
+      "destination": "/local/cic-central/index.html",
+      "source": "/local/cic-central/"
+    },
+    {
+      "destination": "/local/carmo-abranches/index.html",
+      "source": "/local/carmo-abranches"
+    },
+    {
+      "destination": "/local/carmo-abranches/index.html",
+      "source": "/local/carmo-abranches/"
+    },
+    {
+      "destination": "/local/santa-quiteria-velha/index.html",
+      "source": "/local/santa-quiteria-velha"
+    },
+    {
+      "destination": "/local/santa-quiteria-velha/index.html",
+      "source": "/local/santa-quiteria-velha/"
+    },
+    {
+      "destination": "/local/portao-velho/index.html",
+      "source": "/local/portao-velho"
+    },
+    {
+      "destination": "/local/portao-velho/index.html",
+      "source": "/local/portao-velho/"
+    },
+    {
+      "destination": "/local/alto-piquiri/index.html",
+      "source": "/local/alto-piquiri"
+    },
+    {
+      "destination": "/local/alto-piquiri/index.html",
+      "source": "/local/alto-piquiri/"
+    },
+    {
+      "destination": "/local/altonia/index.html",
+      "source": "/local/altonia"
+    },
+    {
+      "destination": "/local/altonia/index.html",
+      "source": "/local/altonia/"
+    },
+    {
+      "destination": "/local/alvorada-do-sul/index.html",
+      "source": "/local/alvorada-do-sul"
+    },
+    {
+      "destination": "/local/alvorada-do-sul/index.html",
+      "source": "/local/alvorada-do-sul/"
+    },
+    {
+      "destination": "/local/amapora/index.html",
+      "source": "/local/amapora"
+    },
+    {
+      "destination": "/local/amapora/index.html",
+      "source": "/local/amapora/"
+    },
+    {
+      "destination": "/local/arapua/index.html",
+      "source": "/local/arapua"
+    },
+    {
+      "destination": "/local/arapua/index.html",
+      "source": "/local/arapua/"
+    },
+    {
+      "destination": "/local/araruna/index.html",
+      "source": "/local/araruna"
+    },
+    {
+      "destination": "/local/araruna/index.html",
+      "source": "/local/araruna/"
+    },
+    {
+      "destination": "/local/ariranha-do-ivai/index.html",
+      "source": "/local/ariranha-do-ivai"
+    },
+    {
+      "destination": "/local/ariranha-do-ivai/index.html",
+      "source": "/local/ariranha-do-ivai/"
+    },
+    {
+      "destination": "/local/atalaia/index.html",
+      "source": "/local/atalaia"
+    },
+    {
+      "destination": "/local/atalaia/index.html",
+      "source": "/local/atalaia/"
+    },
+    {
+      "destination": "/local/agronomica/index.html",
+      "source": "/local/agronomica"
+    },
+    {
+      "destination": "/local/agronomica/index.html",
+      "source": "/local/agronomica/"
+    },
+    {
+      "destination": "/local/aguas-de-chapeco/index.html",
+      "source": "/local/aguas-de-chapeco"
+    },
+    {
+      "destination": "/local/aguas-de-chapeco/index.html",
+      "source": "/local/aguas-de-chapeco/"
+    },
+    {
+      "destination": "/local/aguas-frias/index.html",
+      "source": "/local/aguas-frias"
+    },
+    {
+      "destination": "/local/aguas-frias/index.html",
+      "source": "/local/aguas-frias/"
+    },
+    {
+      "destination": "/local/aguas-mornas/index.html",
+      "source": "/local/aguas-mornas"
+    },
+    {
+      "destination": "/local/aguas-mornas/index.html",
+      "source": "/local/aguas-mornas/"
+    },
+    {
+      "destination": "/local/anitapolis/index.html",
+      "source": "/local/anitapolis"
+    },
+    {
+      "destination": "/local/anitapolis/index.html",
+      "source": "/local/anitapolis/"
+    },
+    {
+      "destination": "/local/antonio-carlos/index.html",
+      "source": "/local/antonio-carlos"
+    },
+    {
+      "destination": "/local/antonio-carlos/index.html",
+      "source": "/local/antonio-carlos/"
+    },
+    {
+      "destination": "/local/arabuta/index.html",
+      "source": "/local/arabuta"
+    },
+    {
+      "destination": "/local/arabuta/index.html",
+      "source": "/local/arabuta/"
+    },
+    {
+      "destination": "/local/armazem/index.html",
+      "source": "/local/armazem"
+    },
+    {
+      "destination": "/local/armazem/index.html",
+      "source": "/local/armazem/"
+    },
+    {
+      "destination": "/local/agua-santa/index.html",
+      "source": "/local/agua-santa"
+    },
+    {
+      "destination": "/local/agua-santa/index.html",
+      "source": "/local/agua-santa/"
+    },
+    {
+      "destination": "/local/alegria/index.html",
+      "source": "/local/alegria"
+    },
+    {
+      "destination": "/local/alegria/index.html",
+      "source": "/local/alegria/"
+    },
+    {
+      "destination": "/local/almirante-tamandare-do-sul/index.html",
+      "source": "/local/almirante-tamandare-do-sul"
+    },
+    {
+      "destination": "/local/almirante-tamandare-do-sul/index.html",
+      "source": "/local/almirante-tamandare-do-sul/"
+    },
+    {
+      "destination": "/local/alpestre/index.html",
+      "source": "/local/alpestre"
+    },
+    {
+      "destination": "/local/alpestre/index.html",
+      "source": "/local/alpestre/"
+    },
+    {
+      "destination": "/local/alto-alegre/index.html",
+      "source": "/local/alto-alegre"
+    },
+    {
+      "destination": "/local/alto-alegre/index.html",
+      "source": "/local/alto-alegre/"
+    },
+    {
+      "destination": "/local/amaral-ferrador/index.html",
+      "source": "/local/amaral-ferrador"
+    },
+    {
+      "destination": "/local/amaral-ferrador/index.html",
+      "source": "/local/amaral-ferrador/"
+    },
+    {
+      "destination": "/local/ametista-do-sul/index.html",
+      "source": "/local/ametista-do-sul"
+    },
+    {
+      "destination": "/local/ametista-do-sul/index.html",
+      "source": "/local/ametista-do-sul/"
+    },
+    {
+      "destination": "/local/andre-da-rocha/index.html",
+      "source": "/local/andre-da-rocha"
+    },
+    {
+      "destination": "/local/andre-da-rocha/index.html",
+      "source": "/local/andre-da-rocha/"
+    },
+    {
+      "destination": "/local/agua-limpa/index.html",
+      "source": "/local/agua-limpa"
+    },
+    {
+      "destination": "/local/agua-limpa/index.html",
+      "source": "/local/agua-limpa/"
+    },
+    {
+      "destination": "/local/alvorada-do-norte/index.html",
+      "source": "/local/alvorada-do-norte"
+    },
+    {
+      "destination": "/local/alvorada-do-norte/index.html",
+      "source": "/local/alvorada-do-norte/"
+    },
+    {
+      "destination": "/local/amaralina/index.html",
+      "source": "/local/amaralina"
+    },
+    {
+      "destination": "/local/amaralina/index.html",
+      "source": "/local/amaralina/"
+    },
+    {
+      "destination": "/local/amorinopolis/index.html",
+      "source": "/local/amorinopolis"
+    },
+    {
+      "destination": "/local/amorinopolis/index.html",
+      "source": "/local/amorinopolis/"
+    },
+    {
+      "destination": "/local/apore/index.html",
+      "source": "/local/apore"
+    },
+    {
+      "destination": "/local/apore/index.html",
+      "source": "/local/apore/"
+    },
+    {
+      "destination": "/local/araguapaz/index.html",
+      "source": "/local/araguapaz"
+    },
+    {
+      "destination": "/local/araguapaz/index.html",
+      "source": "/local/araguapaz/"
+    },
+    {
+      "destination": "/local/arenopolis/index.html",
+      "source": "/local/arenopolis"
+    },
+    {
+      "destination": "/local/arenopolis/index.html",
+      "source": "/local/arenopolis/"
+    },
+    {
+      "destination": "/local/aruana/index.html",
+      "source": "/local/aruana"
+    },
+    {
+      "destination": "/local/aruana/index.html",
+      "source": "/local/aruana/"
+    },
+    {
+      "destination": "/blog/amarracao-amorosa-urgente-o-que-considerar-antes/index.html",
+      "source": "/blog/amarracao-amorosa-urgente-o-que-considerar-antes"
+    },
+    {
+      "destination": "/blog/amarracao-amorosa-urgente-o-que-considerar-antes/index.html",
+      "source": "/blog/amarracao-amorosa-urgente-o-que-considerar-antes/"
+    },
+    {
+      "destination": "/blog/pai-de-santo-em-curitiba-como-escolher/index.html",
+      "source": "/blog/pai-de-santo-em-curitiba-como-escolher"
+    },
+    {
+      "destination": "/blog/pai-de-santo-em-curitiba-como-escolher/index.html",
+      "source": "/blog/pai-de-santo-em-curitiba-como-escolher/"
+    },
+    {
       "destination": "/spa.html",
       "source": "/(.*)"
     }

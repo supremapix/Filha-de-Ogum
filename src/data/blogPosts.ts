@@ -1566,6 +1566,192 @@ export const BLOG_POSTS: BlogPost[] = [
       ],
     ],
   },
+  {
+    slug: 'amarracao-amorosa-urgente-o-que-considerar-antes',
+    title: 'Amarração amorosa urgente: o que considerar antes de decidir',
+    description:
+      'Quem pesquisa amarração amorosa urgente geralmente está sofrendo e quer uma resposta rápida. Veja por que urgência e prazo garantido são sinais de alerta e como decidir com calma no Espaço Pai Laércio, em Curitiba.',
+    datePublished: '2026-12-15',
+    cover: '/assets/blog/capa-amarracao-urgente.svg',
+    coverAlt: 'Vela vermelha acesa, rosas vermelhas, celular e ampulheta sobre mesa de madeira — amarração amorosa urgente, Espaço Pai Laércio em Curitiba',
+    sections: [
+      {
+        id: 'por-que-urgente',
+        heading: 'Por que a busca vem com a palavra urgente',
+        paragraphs: [
+          'Quem digita amarração amorosa urgente costuma estar no auge da dor: uma briga recente, um bloqueio, o medo de a outra pessoa seguir em frente. A pressa é compreensível, mas é justamente nesse momento que decidir com calma mais protege você.',
+          'Práticas espirituais pertencem ao campo da fé. Ninguém pode garantir o retorno de uma pessoa, nem prazo, nem mudança de sentimento de outra pessoa. Quem promete resultado em horas ou dias está vendendo uma certeza que não existe.',
+          'Neste texto, você encontra como separar a sua urgência emocional da urgência de venda, e como é o atendimento divulgado neste site, presencial no Jardim Social, em Curitiba, e também online.',
+        ],
+      },
+      {
+        id: 'sinais-de-alerta',
+        heading: 'Urgência de venda: sinais de alerta',
+        paragraphs: [
+          'Golpes e ofertas abusivas usam a pressa como ferramenta: desconto que vence em minutos, medo de que “se não fizer hoje, perde a pessoa para sempre” e pagamento exigido antes de qualquer explicação.',
+          'Outro sinal é o diagnóstico garantido na primeira mensagem, sem escuta da sua situação. Uma conversa séria começa ouvindo você, não assustando você.',
+          'Confira também o canal: neste site, os canais oficiais são o WhatsApp (41) 98467-9910 e o telefone (41) 3222-8276. Perfis copiados com números diferentes são um golpe comum.',
+        ],
+        list: [
+          'Desconfie de prazo e resultado garantidos.',
+          'Desconfie de medo e contagem regressiva para pagar.',
+          'Desconfie de etapas obrigatórias cada vez mais caras.',
+          'Confira se o número usado é o canal oficial da casa.',
+        ],
+      },
+      {
+        id: 'o-que-da-para-fazer-rapido',
+        heading: 'O que dá para fazer rápido, sem promessa',
+        paragraphs: [
+          'O que pode ser rápido é o primeiro contato e o agendamento da consulta, conforme a disponibilidade da agenda. A consulta pode incluir búzios e cartas, conforme a condução do atendimento, para organizar perguntas antes de qualquer decisão.',
+          'Você pode perguntar tudo antes: valor da consulta, o que ela inclui, se outro atendimento sugerido depois é opcional e como funciona o cancelamento. Tudo isso deve ficar claro antes de qualquer pagamento.',
+          'Você não tem obrigação de decidir no mesmo dia. Respirar, pensar e comparar com o que você procura faz parte de uma escolha segura, mesmo quando o coração está apertado.',
+        ],
+      },
+      {
+        id: 'como-e-o-atendimento',
+        heading: 'Como é o atendimento no Espaço Pai Laércio',
+        paragraphs: [
+          'O primeiro contato é pelos canais oficiais: WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276. O presencial acontece no Jardim Social, em Curitiba, na Rua Frei Orlando, 437, com hora marcada; o online atende o Paraná, Santa Catarina, Rio Grande do Sul, Goiás, Distrito Federal e todo o Brasil.',
+          'Você pode explicar a sua situação sem enviar documentos, fotos íntimas ou informações de outra pessoa. Se pedirem isso para agendar, pare e reavalie.',
+          'Temas como amarração amorosa, união de casais, reconciliação, limpeza espiritual e alta magia são assuntos de atendimento divulgados neste site, sempre sem promessa de resultado.',
+        ],
+      },
+      {
+        id: 'bairros-e-cidades',
+        heading: 'Para quem mora perto e para quem está longe',
+        paragraphs: [
+          'Quem mora nos bairros de Curitiba, como no Boqueirão de Baixo, no Boqueirão de Cima, no Abranches de Baixo e no Abranches de Cima, pode escolher o presencial no Jardim Social ou o online, conforme a rotina e a privacidade que procura.',
+          'Também há páginas para quem pesquisa no CIC Central, no Carmo Abranches, no Santa Quitéria Velha e no Portão Velho — sempre lembrando que página de bairro não indica filial; o endereço divulgado continua sendo o do Jardim Social.',
+          'Quem está em outras cidades, como em Alto Piquiri, em Altônia e em Alvorada do Sul, no Paraná, ou em Agronômica e em Águas de Chapecó, em Santa Catarina, pode conversar pelo atendimento online, com hora marcada pelos canais oficiais.',
+        ],
+      },
+      {
+        id: 'cuidar-de-voce',
+        heading: 'Cuidar de você também é urgente',
+        paragraphs: [
+          'Se a outra pessoa pediu distância ou bloqueou o contato, respeite o limite. Não use outros perfis, números ou amigos para contornar o pedido; uma reaproximação, quando acontece, depende de escolhas e vontade das duas pessoas.',
+          'Se o sofrimento está intenso, considere também apoio profissional de saúde ou uma conversa com alguém de confiança. A orientação espiritual pode caminhar junto com esse cuidado, mas nunca substitui médico ou psicólogo.',
+          'Quando houve violência, ameaças ou medo na relação, a prioridade é a sua segurança, não reatar. Nesse caso, procure ajuda especializada e os canais de proteção disponíveis na sua cidade.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Existe amarração amorosa urgente com resultado garantido?',
+        'Não. Práticas espirituais pertencem ao campo da fé e ninguém pode garantir retorno, prazo ou mudança de sentimento de outra pessoa. Promessa de resultado rápido é sinal de alerta.',
+      ],
+      [
+        'Consigo atendimento rápido em Curitiba?',
+        'O primeiro contato e o agendamento podem ser rápidos, conforme a disponibilidade da agenda, pelos canais oficiais: WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276. O presencial é no Jardim Social, com hora marcada.',
+      ],
+      [
+        'Quais sinais indicam urgência de venda?',
+        'Prazo garantido, medo de perder a pessoa se não pagar hoje, desconto que vence em minutos, diagnóstico garantido na primeira mensagem e etapas obrigatórias cada vez mais caras.',
+      ],
+      [
+        'Preciso decidir tudo na primeira conversa?',
+        'Não. Comece pela consulta, entenda o que está incluído, confirme valores e condições antes de qualquer pagamento e decida com calma.',
+      ],
+      [
+        'O atendimento online funciona para quem está longe?',
+        'Sim, o atendimento online é divulgado para o Paraná, Santa Catarina, Rio Grande do Sul, Goiás, Distrito Federal e todo o Brasil, com hora marcada pelos canais oficiais e sem promessa de resultado.',
+      ],
+    ],
+  },
+  {
+    slug: 'pai-de-santo-em-curitiba-como-escolher',
+    title: 'Pai de santo em Curitiba: como escolher com segurança',
+    description:
+      'Procurando pai de santo em Curitiba? Veja como conferir endereço, canais oficiais, tradição da casa e condições antes de agendar no Espaço Pai Laércio, no Jardim Social, sem promessa de resultado.',
+    datePublished: '2026-12-15',
+    cover: '/assets/blog/capa-pai-de-santo-curitiba.svg',
+    coverAlt: 'Búzios em cesta de palha, velas brancas, ervas e flores brancas sobre mesa de madeira — pai de santo em Curitiba, Espaço Pai Laércio',
+    sections: [
+      {
+        id: 'o-que-procurar',
+        heading: 'O que procurar em um pai de santo em Curitiba',
+        paragraphs: [
+          'Quem pesquisa pai de santo em Curitiba geralmente procura uma casa de verdade, com endereço divulgado, tradição e acolhimento para falar de amor, família, trabalho ou espiritualidade.',
+          'Os critérios mais importantes não são promessas, e sim transparência: endereço e canais oficiais conferíveis, condições explicadas antes do pagamento e respeito à sua fé e aos seus limites.',
+          'Neste texto, você encontra como conferir esses pontos e como é o atendimento divulgado neste site, no Espaço Pai Laércio, presencial no Jardim Social e também online.',
+        ],
+      },
+      {
+        id: 'endereco-e-canais',
+        heading: 'Endereço divulgado e canais oficiais',
+        paragraphs: [
+          'O atendimento presencial divulgado neste site acontece no Jardim Social, em Curitiba, na Rua Frei Orlando, 437, com hora marcada. Não há filiais divulgadas nos bairros: as páginas de bairro ajudam quem pesquisa por região a encontrar a casa.',
+          'Antes de se deslocar, confirme horário e modalidade pelos canais oficiais: WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276. Assim você evita viagem perdida e garante que está falando com a casa certa.',
+          'Golpes comuns copiam fotos e nomes de espaços espirituais com números diferentes para pedir pagamentos urgentes. Conferir o canal é o primeiro cuidado.',
+        ],
+        list: [
+          'Confira se o endereço divulgado é sempre o mesmo.',
+          'Confira se o número usado é o canal oficial da casa.',
+          'Pergunte valor, o que a consulta inclui e cancelamento.',
+          'Desconfie de urgência, medo e prazo garantido.',
+        ],
+      },
+      {
+        id: 'consulta-buzios-cartas',
+        heading: 'Consulta, búzios e cartas: como funciona',
+        paragraphs: [
+          'A conversa começa pela escuta da sua situação e das suas dúvidas. A consulta pode incluir búzios e cartas, conforme a condução do atendimento, para organizar perguntas antes de qualquer decisão.',
+          'Temas de atendimento divulgados neste site incluem amarração amorosa, união de casais, reconciliação, limpeza espiritual, alta magia, búzios e cartas — sempre sem promessa de resultado, porque práticas espirituais pertencem ao campo da fé.',
+          'Você pode fazer só a consulta, entender as condições de qualquer etapa seguinte, que deve ser opcional e com valor informado antes, e decidir depois, ou não fazer mais nada.',
+        ],
+      },
+      {
+        id: 'respeito-e-limites',
+        heading: 'Respeito, privacidade e limites',
+        paragraphs: [
+          'Você pode explicar a sua situação sem enviar documentos, fotos íntimas ou informações de outra pessoa. Se pedirem isso para agendar, pare e reavalie.',
+          'Se a outra pessoa pediu distância ou bloqueou o contato, respeite o limite. Uma reaproximação, quando acontece, depende de escolhas e vontade das duas pessoas, e nenhuma orientação séria promete controlar o sentimento de alguém.',
+          'Quando houve violência, ameaças ou medo na relação, a prioridade é a sua segurança. E se o sofrimento está intenso, considere também apoio profissional de saúde, junto com qualquer orientação espiritual.',
+        ],
+      },
+      {
+        id: 'bairros-e-cidades',
+        heading: 'Para quem mora nos bairros e para quem está longe',
+        paragraphs: [
+          'Quem mora nos bairros de Curitiba, como no Boqueirão de Baixo, no Boqueirão de Cima, no CIC Central e no Carmo Abranches, pode escolher o presencial no Jardim Social ou o online, conforme a rotina e a privacidade que procura.',
+          'Quem está em outras cidades do Paraná, como em Amaporã, em Arapuã, em Araruna e em Atalaia, pode conversar pelo atendimento online, com hora marcada pelos canais oficiais.',
+          'Também há atendimento online para Santa Catarina, Rio Grande do Sul, Goiás e Distrito Federal — por exemplo em Anitápolis, em Água Santa, em Amaral Ferrador e em Aruanã — sem filiais divulgadas nessas cidades.',
+        ],
+      },
+      {
+        id: 'antes-de-agendar',
+        heading: 'Antes de agendar, pergunte',
+        paragraphs: [
+          'Pergunte o valor da consulta, o que ela inclui, quanto tempo dura, se outro atendimento sugerido depois é opcional e como funciona o cancelamento. Tudo deve ficar claro antes de qualquer pagamento.',
+          'Pergunte também como funciona a modalidade que você prefere, presencial ou online, e o que você precisa levar ou preparar — sem enviar documentos ou fotos íntimas.',
+          'Você não tem obrigação de decidir no mesmo dia. Pense com calma e só siga se fizer sentido para você e para a sua fé.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Onde fica o atendimento de pai de santo divulgado neste site?',
+        'No Espaço Pai Laércio, no Jardim Social, em Curitiba, na Rua Frei Orlando, 437, com hora marcada pelos canais oficiais: WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276.',
+      ],
+      [
+        'A consulta inclui búzios e cartas?',
+        'A consulta pode incluir búzios e cartas, conforme a condução do atendimento, para organizar perguntas antes de qualquer decisão e sempre sem promessa de resultado.',
+      ],
+      [
+        'Quais temas são atendidos?',
+        'Amarração amorosa, união de casais, reconciliação, limpeza espiritual, alta magia, búzios e cartas são temas de atendimento divulgados neste site, sem garantia de retorno, prazo ou resultado.',
+      ],
+      [
+        'Como evito golpes ao procurar pai de santo?',
+        'Confira endereço e canais oficiais, desconfie de números diferentes dos divulgados, de urgência e medo para pagar, de diagnóstico garantido e de pedidos de documentos ou fotos íntimas.',
+      ],
+      [
+        'Quem mora longe de Curitiba pode ser atendido?',
+        'Sim, o atendimento online é divulgado para o Paraná, Santa Catarina, Rio Grande do Sul, Goiás, Distrito Federal e todo o Brasil, com hora marcada pelos canais oficiais.',
+      ],
+    ],
+  },
 ];
 
 export const BLOG_BASE_URL = 'https://www.amarracaoamorosacuritiba.shop/blog';

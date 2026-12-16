@@ -3581,6 +3581,342 @@
       "source": "/blog/pai-de-santo-em-curitiba-como-escolher/"
     },
     {
+      "destination": "/local/guaira-velho/index.html",
+      "source": "/local/guaira-velho"
+    },
+    {
+      "destination": "/local/guaira-velho/index.html",
+      "source": "/local/guaira-velho/"
+    },
+    {
+      "destination": "/local/uberaba-de-cima/index.html",
+      "source": "/local/uberaba-de-cima"
+    },
+    {
+      "destination": "/local/uberaba-de-cima/index.html",
+      "source": "/local/uberaba-de-cima/"
+    },
+    {
+      "destination": "/local/uberaba-de-baixo/index.html",
+      "source": "/local/uberaba-de-baixo"
+    },
+    {
+      "destination": "/local/uberaba-de-baixo/index.html",
+      "source": "/local/uberaba-de-baixo/"
+    },
+    {
+      "destination": "/local/sao-braz-velho/index.html",
+      "source": "/local/sao-braz-velho"
+    },
+    {
+      "destination": "/local/sao-braz-velho/index.html",
+      "source": "/local/sao-braz-velho/"
+    },
+    {
+      "destination": "/local/xaxim-velho/index.html",
+      "source": "/local/xaxim-velho"
+    },
+    {
+      "destination": "/local/xaxim-velho/index.html",
+      "source": "/local/xaxim-velho/"
+    },
+    {
+      "destination": "/local/campo-comprido-velho/index.html",
+      "source": "/local/campo-comprido-velho"
+    },
+    {
+      "destination": "/local/campo-comprido-velho/index.html",
+      "source": "/local/campo-comprido-velho/"
+    },
+    {
+      "destination": "/local/bacacheri-velho/index.html",
+      "source": "/local/bacacheri-velho"
+    },
+    {
+      "destination": "/local/bacacheri-velho/index.html",
+      "source": "/local/bacacheri-velho/"
+    },
+    {
+      "destination": "/local/capao-da-imbuia-velho/index.html",
+      "source": "/local/capao-da-imbuia-velho"
+    },
+    {
+      "destination": "/local/capao-da-imbuia-velho/index.html",
+      "source": "/local/capao-da-imbuia-velho/"
+    },
+    {
+      "destination": "/local/barbosa-ferraz/index.html",
+      "source": "/local/barbosa-ferraz"
+    },
+    {
+      "destination": "/local/barbosa-ferraz/index.html",
+      "source": "/local/barbosa-ferraz/"
+    },
+    {
+      "destination": "/local/barra-do-jacare/index.html",
+      "source": "/local/barra-do-jacare"
+    },
+    {
+      "destination": "/local/barra-do-jacare/index.html",
+      "source": "/local/barra-do-jacare/"
+    },
+    {
+      "destination": "/local/barracao/index.html",
+      "source": "/local/barracao"
+    },
+    {
+      "destination": "/local/barracao/index.html",
+      "source": "/local/barracao/"
+    },
+    {
+      "destination": "/local/bela-vista-da-caroba/index.html",
+      "source": "/local/bela-vista-da-caroba"
+    },
+    {
+      "destination": "/local/bela-vista-da-caroba/index.html",
+      "source": "/local/bela-vista-da-caroba/"
+    },
+    {
+      "destination": "/local/bela-vista-do-paraiso/index.html",
+      "source": "/local/bela-vista-do-paraiso"
+    },
+    {
+      "destination": "/local/bela-vista-do-paraiso/index.html",
+      "source": "/local/bela-vista-do-paraiso/"
+    },
+    {
+      "destination": "/local/bituruna/index.html",
+      "source": "/local/bituruna"
+    },
+    {
+      "destination": "/local/bituruna/index.html",
+      "source": "/local/bituruna/"
+    },
+    {
+      "destination": "/local/boa-esperanca/index.html",
+      "source": "/local/boa-esperanca"
+    },
+    {
+      "destination": "/local/boa-esperanca/index.html",
+      "source": "/local/boa-esperanca/"
+    },
+    {
+      "destination": "/local/boa-esperanca-do-iguacu/index.html",
+      "source": "/local/boa-esperanca-do-iguacu"
+    },
+    {
+      "destination": "/local/boa-esperanca-do-iguacu/index.html",
+      "source": "/local/boa-esperanca-do-iguacu/"
+    },
+    {
+      "destination": "/local/arroio-trinta/index.html",
+      "source": "/local/arroio-trinta"
+    },
+    {
+      "destination": "/local/arroio-trinta/index.html",
+      "source": "/local/arroio-trinta/"
+    },
+    {
+      "destination": "/local/arvoredo/index.html",
+      "source": "/local/arvoredo"
+    },
+    {
+      "destination": "/local/arvoredo/index.html",
+      "source": "/local/arvoredo/"
+    },
+    {
+      "destination": "/local/atalanta/index.html",
+      "source": "/local/atalanta"
+    },
+    {
+      "destination": "/local/atalanta/index.html",
+      "source": "/local/atalanta/"
+    },
+    {
+      "destination": "/local/aurora/index.html",
+      "source": "/local/aurora"
+    },
+    {
+      "destination": "/local/aurora/index.html",
+      "source": "/local/aurora/"
+    },
+    {
+      "destination": "/local/balneario-arroio-do-silva/index.html",
+      "source": "/local/balneario-arroio-do-silva"
+    },
+    {
+      "destination": "/local/balneario-arroio-do-silva/index.html",
+      "source": "/local/balneario-arroio-do-silva/"
+    },
+    {
+      "destination": "/local/balneario-barra-do-sul/index.html",
+      "source": "/local/balneario-barra-do-sul"
+    },
+    {
+      "destination": "/local/balneario-barra-do-sul/index.html",
+      "source": "/local/balneario-barra-do-sul/"
+    },
+    {
+      "destination": "/local/balneario-gaivota/index.html",
+      "source": "/local/balneario-gaivota"
+    },
+    {
+      "destination": "/local/balneario-gaivota/index.html",
+      "source": "/local/balneario-gaivota/"
+    },
+    {
+      "destination": "/local/bandeirante/index.html",
+      "source": "/local/bandeirante"
+    },
+    {
+      "destination": "/local/bandeirante/index.html",
+      "source": "/local/bandeirante/"
+    },
+    {
+      "destination": "/local/anta-gorda/index.html",
+      "source": "/local/anta-gorda"
+    },
+    {
+      "destination": "/local/anta-gorda/index.html",
+      "source": "/local/anta-gorda/"
+    },
+    {
+      "destination": "/local/ararica/index.html",
+      "source": "/local/ararica"
+    },
+    {
+      "destination": "/local/ararica/index.html",
+      "source": "/local/ararica/"
+    },
+    {
+      "destination": "/local/aratiba/index.html",
+      "source": "/local/aratiba"
+    },
+    {
+      "destination": "/local/aratiba/index.html",
+      "source": "/local/aratiba/"
+    },
+    {
+      "destination": "/local/arroio-do-padre/index.html",
+      "source": "/local/arroio-do-padre"
+    },
+    {
+      "destination": "/local/arroio-do-padre/index.html",
+      "source": "/local/arroio-do-padre/"
+    },
+    {
+      "destination": "/local/arroio-do-tigre/index.html",
+      "source": "/local/arroio-do-tigre"
+    },
+    {
+      "destination": "/local/arroio-do-tigre/index.html",
+      "source": "/local/arroio-do-tigre/"
+    },
+    {
+      "destination": "/local/arroio-dos-ratos/index.html",
+      "source": "/local/arroio-dos-ratos"
+    },
+    {
+      "destination": "/local/arroio-dos-ratos/index.html",
+      "source": "/local/arroio-dos-ratos/"
+    },
+    {
+      "destination": "/local/arroio-grande/index.html",
+      "source": "/local/arroio-grande"
+    },
+    {
+      "destination": "/local/arroio-grande/index.html",
+      "source": "/local/arroio-grande/"
+    },
+    {
+      "destination": "/local/arvorezinha/index.html",
+      "source": "/local/arvorezinha"
+    },
+    {
+      "destination": "/local/arvorezinha/index.html",
+      "source": "/local/arvorezinha/"
+    },
+    {
+      "destination": "/local/adelandia/index.html",
+      "source": "/local/adelandia"
+    },
+    {
+      "destination": "/local/adelandia/index.html",
+      "source": "/local/adelandia/"
+    },
+    {
+      "destination": "/local/aurilandia/index.html",
+      "source": "/local/aurilandia"
+    },
+    {
+      "destination": "/local/aurilandia/index.html",
+      "source": "/local/aurilandia/"
+    },
+    {
+      "destination": "/local/avelinopolis/index.html",
+      "source": "/local/avelinopolis"
+    },
+    {
+      "destination": "/local/avelinopolis/index.html",
+      "source": "/local/avelinopolis/"
+    },
+    {
+      "destination": "/local/baliza/index.html",
+      "source": "/local/baliza"
+    },
+    {
+      "destination": "/local/baliza/index.html",
+      "source": "/local/baliza/"
+    },
+    {
+      "destination": "/local/barro-alto/index.html",
+      "source": "/local/barro-alto"
+    },
+    {
+      "destination": "/local/barro-alto/index.html",
+      "source": "/local/barro-alto/"
+    },
+    {
+      "destination": "/local/bom-jardim-de-goias/index.html",
+      "source": "/local/bom-jardim-de-goias"
+    },
+    {
+      "destination": "/local/bom-jardim-de-goias/index.html",
+      "source": "/local/bom-jardim-de-goias/"
+    },
+    {
+      "destination": "/local/bom-jesus-de-goias/index.html",
+      "source": "/local/bom-jesus-de-goias"
+    },
+    {
+      "destination": "/local/bom-jesus-de-goias/index.html",
+      "source": "/local/bom-jesus-de-goias/"
+    },
+    {
+      "destination": "/local/bonopolis/index.html",
+      "source": "/local/bonopolis"
+    },
+    {
+      "destination": "/local/bonopolis/index.html",
+      "source": "/local/bonopolis/"
+    },
+    {
+      "destination": "/blog/amarracao-amorosa-funciona-mesmo-o-que-considerar/index.html",
+      "source": "/blog/amarracao-amorosa-funciona-mesmo-o-que-considerar"
+    },
+    {
+      "destination": "/blog/amarracao-amorosa-funciona-mesmo-o-que-considerar/index.html",
+      "source": "/blog/amarracao-amorosa-funciona-mesmo-o-que-considerar/"
+    },
+    {
+      "destination": "/blog/simpatia-para-trazer-amor-de-volta-cuidados/index.html",
+      "source": "/blog/simpatia-para-trazer-amor-de-volta-cuidados"
+    },
+    {
+      "destination": "/blog/simpatia-para-trazer-amor-de-volta-cuidados/index.html",
+      "source": "/blog/simpatia-para-trazer-amor-de-volta-cuidados/"
+    },
+    {
       "destination": "/spa.html",
       "source": "/(.*)"
     }

@@ -1752,6 +1752,192 @@ export const BLOG_POSTS: BlogPost[] = [
       ],
     ],
   },
+  {
+    slug: 'amarracao-amorosa-funciona-mesmo-o-que-considerar',
+    title: 'Amarração amorosa funciona mesmo? O que considerar antes de decidir',
+    description:
+      'Quem pesquisa amarração amorosa funciona mesmo quer uma resposta direta. Entenda o que pode e o que não pode ser prometido, por que depoimentos não são prova e como decidir com calma no Espaço Pai Laércio, em Curitiba.',
+    datePublished: '2026-12-16',
+    cover: '/assets/blog/capa-amarracao-funciona-mesmo.svg',
+    coverAlt: 'Mulher pensativa diante de velas vermelha e branca acesas, rosas vermelhas e caderno sobre mesa de madeira — amarração amorosa funciona mesmo, Espaço Pai Laércio em Curitiba',
+    sections: [
+      {
+        id: 'a-pergunta-direta',
+        heading: 'A pergunta direta por trás da busca',
+        paragraphs: [
+          'Quem digita amarração amorosa funciona mesmo geralmente está sofrendo e quer uma resposta honesta antes de gastar tempo, dinheiro e esperança. É uma pergunta legítima — e a resposta honesta começa por separar fé de garantia.',
+          'Práticas espirituais pertencem ao campo da fé e da tradição de cada casa. Ninguém pode provar, prometer ou garantir que um trabalho espiritual vai trazer uma pessoa de volta, mudar o sentimento de alguém ou dar resultado em um prazo.',
+          'Neste texto, você encontra o que uma consulta séria pode oferecer — escuta, orientação e organização das suas perguntas — e os sinais de alerta de quem vende certeza onde ela não existe.',
+        ],
+      },
+      {
+        id: 'por-que-nao-ha-garantia',
+        heading: 'Por que não existe garantia de resultado',
+        paragraphs: [
+          'Uma relação envolve duas pessoas, com vontade, história e escolhas próprias. Nenhuma prática, espiritual ou não, controla a decisão de outra pessoa — e quem afirma o contrário está vendendo uma promessa que não pode cumprir.',
+          'Depoimentos e prints de conversa também não são prova: podem ser selecionados, fora de contexto ou inventados. Histórias de reconciliação acontecem por muitos motivos, e atribuir todas elas a um trabalho é uma conclusão que ninguém pode fazer por você.',
+          'Isso não significa que a busca espiritual não tenha valor para quem tem fé. Significa que ela deve ser procurada como orientação e acolhimento, com expectativas honestas — nunca como compra de um resultado garantido.',
+        ],
+        list: [
+          'Desconfie de resultado e prazo garantidos.',
+          'Desconfie de depoimento usado como prova.',
+          'Desconfie de diagnóstico garantido na primeira mensagem.',
+          'Confira se o número usado é o canal oficial da casa.',
+        ],
+      },
+      {
+        id: 'o-que-a-consulta-pode-fazer',
+        heading: 'O que a consulta pode fazer por você',
+        paragraphs: [
+          'A consulta é uma conversa de escuta: você conta a sua situação, o que já tentou e o que espera, e a orientação ajuda a organizar perguntas antes de qualquer decisão. Ela pode incluir búzios e cartas, conforme a condução do atendimento.',
+          'Temas como amarração amorosa, união de casais, reconciliação e limpeza espiritual são assuntos de atendimento divulgados neste site, sempre sem promessa de resultado e com condições explicadas antes de qualquer pagamento.',
+          'Você pode fazer só a consulta, entender se alguma etapa seguinte faz sentido — sempre opcional, com valor informado antes — e decidir depois, ou não fazer mais nada.',
+        ],
+      },
+      {
+        id: 'como-e-o-atendimento',
+        heading: 'Como é o atendimento no Espaço Pai Laércio',
+        paragraphs: [
+          'O primeiro contato é pelos canais oficiais: WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276. O presencial acontece no Jardim Social, em Curitiba, na Rua Frei Orlando, 437, com hora marcada; o online atende o Paraná, Santa Catarina, Rio Grande do Sul, Goiás, Distrito Federal e todo o Brasil.',
+          'Antes de agendar, pergunte o valor da consulta, o que ela inclui, quanto tempo dura e como funciona o cancelamento. Tudo deve ficar claro antes de qualquer pagamento.',
+          'Você pode explicar a sua situação sem enviar documentos, fotos íntimas ou informações de outra pessoa. Se pedirem isso para agendar, pare e reavalie.',
+        ],
+      },
+      {
+        id: 'bairros-e-cidades',
+        heading: 'Para quem mora perto e para quem está longe',
+        paragraphs: [
+          'Quem mora nos bairros de Curitiba, como no Guaíra Velho, no Uberaba de Cima, no Uberaba de Baixo e no São Braz Velho, pode escolher o presencial no Jardim Social ou o online, conforme a rotina e a privacidade que procura.',
+          'Também há páginas para quem pesquisa no Xaxim Velho, no Campo Comprido Velho, no Bacacheri Velho e no Capão da Imbuia Velho — sempre lembrando que página de bairro não indica filial; o endereço divulgado continua sendo o do Jardim Social.',
+          'Quem está em outras cidades do Paraná, como em Barbosa Ferraz, em Bituruna e em Boa Esperança, ou em Santa Catarina, no Rio Grande do Sul e em Goiás, pode conversar pelo atendimento online, com hora marcada pelos canais oficiais.',
+        ],
+      },
+      {
+        id: 'cuidar-de-voce',
+        heading: 'Cuidar de você também faz parte da resposta',
+        paragraphs: [
+          'Se a outra pessoa pediu distância ou bloqueou o contato, respeite o limite. Não use outros perfis, números ou amigos para contornar o pedido; uma reaproximação, quando acontece, depende de escolhas e vontade das duas pessoas.',
+          'Se o sofrimento está intenso, considere também apoio profissional de saúde ou uma conversa com alguém de confiança. A orientação espiritual pode caminhar junto com esse cuidado, mas nunca substitui médico ou psicólogo.',
+          'Quando houve violência, ameaças ou medo na relação, a prioridade é a sua segurança, não reatar. Nesse caso, procure ajuda especializada e os canais de proteção disponíveis na sua cidade.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Amarração amorosa funciona mesmo?',
+        'Não existe prova nem garantia de resultado. Práticas espirituais pertencem ao campo da fé: uma consulta pode oferecer escuta e orientação, mas ninguém pode prometer retorno, prazo ou mudança de sentimento de outra pessoa.',
+      ],
+      [
+        'Depoimentos de quem voltou provam que funciona?',
+        'Não. Depoimentos podem ser selecionados ou inventados e reconciliações acontecem por muitos motivos. Trate relatos como histórias pessoais, nunca como prova ou garantia para o seu caso.',
+      ],
+      [
+        'O que a consulta pode me oferecer, então?',
+        'Escuta da sua situação, organização das suas perguntas e orientação dentro da tradição da casa, podendo incluir búzios e cartas. Qualquer etapa seguinte deve ser opcional, com valor e condições explicados antes.',
+      ],
+      [
+        'Como funciona o atendimento no Espaço Pai Laércio?',
+        'Pelos canais oficiais — WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276 — com hora marcada, presencial no Jardim Social, em Curitiba, ou online para todo o Brasil, sem promessa de resultado.',
+      ],
+      [
+        'Quais sinais indicam que devo desconfiar?',
+        'Resultado e prazo garantidos, depoimento usado como prova, diagnóstico garantido na primeira mensagem, medo e urgência para pagar e pedidos de documentos ou fotos íntimas.',
+      ],
+    ],
+  },
+  {
+    slug: 'simpatia-para-trazer-amor-de-volta-cuidados',
+    title: 'Simpatia para trazer amor de volta: cuidados antes de fazer',
+    description:
+      'Procurando simpatia para trazer amor de volta? Veja os cuidados com velas e promessas da internet, por que nenhuma simpatia garante retorno e quando uma consulta de orientação em Curitiba pode ajudar a decidir com calma.',
+    datePublished: '2026-12-16',
+    cover: '/assets/blog/capa-simpatia-amor-de-volta.svg',
+    coverAlt: 'Mãos arrumando pétalas de rosa ao redor de vela branca apagada em copo de vidro sobre pires, copo de água e carta sobre mesa de madeira — simpatia para trazer amor de volta, Espaço Pai Laércio',
+    sections: [
+      {
+        id: 'por-que-tanta-gente-procura',
+        heading: 'Por que tanta gente procura uma simpatia',
+        paragraphs: [
+          'Quem pesquisa simpatia para trazer amor de volta costuma estar no começo da busca: quer algo simples, caseiro e rápido para tentar antes de procurar uma casa espiritual. É compreensível — a simpatia parece acessível e sem compromisso.',
+          'O problema é que a internet mistura o gesto de fé com promessas que nenhuma simpatia pode cumprir: prazo para a pessoa voltar, resultado garantido e passo a passo apresentado como fórmula certa.',
+          'Neste texto, você encontra os cuidados práticos e emocionais antes de fazer qualquer simpatia, e como uma consulta de orientação pode ajudar você a decidir com calma o que faz sentido para a sua fé.',
+        ],
+      },
+      {
+        id: 'o-que-nenhuma-simpatia-garante',
+        heading: 'O que nenhuma simpatia pode garantir',
+        paragraphs: [
+          'Simpatia é um gesto popular de fé, sem condução de uma casa e sem consulta prévia. Justamente por isso, ninguém pode garantir que ela traga alguém de volta, mude sentimentos ou funcione em determinado número de dias.',
+          'A mesma simpatia aparece com passos diferentes em cada site, muitas vezes copiada e adaptada para atrair cliques. Se existisse uma fórmula comprovada, ela não mudaria de versão em versão.',
+          'Se você faz uma simpatia como gesto pessoal de reflexão, faça com expectativas honestas: ela não substitui conversa, limites, decisões concretas na relação — nem o respeito à vontade da outra pessoa.',
+        ],
+        list: [
+          'Desconfie de prazo e resultado garantidos.',
+          'Desconfie de simpatia vendida como fórmula certa.',
+          'Nunca deixe vela acesa sem supervisão.',
+          'Não envie documentos ou fotos íntimas a quem ensina a simpatia.',
+        ],
+      },
+      {
+        id: 'cuidados-praticos-e-seguranca',
+        heading: 'Cuidados práticos e de segurança em casa',
+        paragraphs: [
+          'Muitas simpatias envolvem vela acesa: mantenha a vela longe de cortinas, papel e tecido, sobre um pires resistente ao calor, e nunca saia de casa ou durma com a vela acesa. Segurança vem antes de qualquer gesto de fé.',
+          'Evite simpatias que pedem ingredientes ingeríveis de origem duvidosa, banhos com produtos desconhecidos ou qualquer prática que coloque a sua saúde em risco. Em caso de dúvida, não faça.',
+          'Também desconfie de páginas que começam ensinando uma simpatia gratuita e terminam exigindo pagamento urgente para “completar” o efeito: esse é um funil de venda comum, não uma tradição.',
+        ],
+      },
+      {
+        id: 'quando-procurar-uma-consulta',
+        heading: 'Quando procurar uma consulta de orientação',
+        paragraphs: [
+          'Se a dúvida continua — o que aconteceu na relação, o que você sente e o que você quer fazer a partir daqui —, uma consulta pode organizar essas perguntas com escuta, podendo incluir búzios e cartas, conforme a condução do atendimento.',
+          'No Espaço Pai Laércio, temas como amarração amorosa, união de casais, reconciliação e limpeza espiritual são assuntos de atendimento divulgados neste site, sempre sem promessa de resultado.',
+          'A diferença para a simpatia caseira é a condução: há conversa antes, condições explicadas e nenhuma obrigação de contratar etapas seguintes. Você decide depois da consulta, com calma.',
+        ],
+      },
+      {
+        id: 'como-e-o-atendimento',
+        heading: 'Como é o atendimento no Espaço Pai Laércio',
+        paragraphs: [
+          'O primeiro contato é pelos canais oficiais: WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276. O presencial acontece no Jardim Social, em Curitiba, na Rua Frei Orlando, 437, com hora marcada; o online atende o Paraná, Santa Catarina, Rio Grande do Sul, Goiás, Distrito Federal e todo o Brasil.',
+          'Antes de agendar, pergunte o valor da consulta, o que ela inclui e como funciona o cancelamento. Tudo deve ficar claro antes de qualquer pagamento, e você não tem obrigação de decidir no mesmo dia.',
+          'Golpes comuns copiam fotos e nomes de espaços espirituais com números diferentes. Confira sempre se o número é o canal oficial divulgado neste site.',
+        ],
+      },
+      {
+        id: 'bairros-e-cidades',
+        heading: 'Para quem mora perto e para quem está longe',
+        paragraphs: [
+          'Quem mora nos bairros de Curitiba, como no Guaíra Velho, no Xaxim Velho, no Campo Comprido Velho e no Bacacheri Velho, pode escolher o presencial no Jardim Social ou o online, conforme a rotina e a privacidade que procura.',
+          'Quem está em outras cidades do Paraná, como em Barracão, em Bela Vista do Paraíso e em Boa Esperança do Iguaçu, pode conversar pelo atendimento online, com hora marcada pelos canais oficiais.',
+          'Também há atendimento online para Santa Catarina, por exemplo em Arroio Trinta, em Atalanta e em Bandeirante, para o Rio Grande do Sul, como em Anta Gorda e em Aratiba, e para Goiás, como em Baliza e em Bonópolis — sem filiais divulgadas nessas cidades.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Simpatia para trazer amor de volta funciona?',
+        'Nenhuma simpatia pode garantir o retorno de uma pessoa, mudar sentimentos ou dar resultado em prazo certo. É um gesto popular de fé, sem condução e sem prova — faça, se fizer sentido para você, com expectativas honestas.',
+      ],
+      [
+        'Qual é a diferença entre simpatia e amarração amorosa?',
+        'A simpatia é um gesto caseiro e popular, sem consulta prévia. A amarração amorosa é um tema de trabalho espiritual conduzido dentro de uma tradição, geralmente após uma consulta — e também não garante resultado.',
+      ],
+      [
+        'Quais cuidados devo ter ao fazer uma simpatia em casa?',
+        'Nunca deixe vela acesa sem supervisão ou perto de tecido e papel, evite ingredientes ingeríveis ou produtos desconhecidos e desconfie de quem cobra para “completar” uma simpatia ensinada como gratuita.',
+      ],
+      [
+        'Quando vale procurar uma consulta em vez de uma simpatia?',
+        'Quando você quer escuta e orientação para organizar a sua situação antes de decidir. A consulta pode incluir búzios e cartas e não obriga você a contratar nenhuma etapa seguinte.',
+      ],
+      [
+        'Como falar com o Espaço Pai Laércio?',
+        'Pelos canais oficiais: WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276. O presencial é no Jardim Social, em Curitiba, na Rua Frei Orlando, 437, com hora marcada, e o online atende todo o Brasil.',
+      ],
+    ],
+  },
 ];
 
 export const BLOG_BASE_URL = 'https://www.amarracaoamorosacuritiba.shop/blog';

@@ -3917,6 +3917,342 @@
       "source": "/blog/simpatia-para-trazer-amor-de-volta-cuidados/"
     },
     {
+      "destination": "/local/pinheirinho-velho/index.html",
+      "source": "/local/pinheirinho-velho"
+    },
+    {
+      "destination": "/local/pinheirinho-velho/index.html",
+      "source": "/local/pinheirinho-velho/"
+    },
+    {
+      "destination": "/local/fazendinha-portao/index.html",
+      "source": "/local/fazendinha-portao"
+    },
+    {
+      "destination": "/local/fazendinha-portao/index.html",
+      "source": "/local/fazendinha-portao/"
+    },
+    {
+      "destination": "/local/boa-ventura-de-sao-roque/index.html",
+      "source": "/local/boa-ventura-de-sao-roque"
+    },
+    {
+      "destination": "/local/boa-ventura-de-sao-roque/index.html",
+      "source": "/local/boa-ventura-de-sao-roque/"
+    },
+    {
+      "destination": "/local/boa-vista-da-aparecida/index.html",
+      "source": "/local/boa-vista-da-aparecida"
+    },
+    {
+      "destination": "/local/boa-vista-da-aparecida/index.html",
+      "source": "/local/boa-vista-da-aparecida/"
+    },
+    {
+      "destination": "/local/bom-jesus-do-sul/index.html",
+      "source": "/local/bom-jesus-do-sul"
+    },
+    {
+      "destination": "/local/bom-jesus-do-sul/index.html",
+      "source": "/local/bom-jesus-do-sul/"
+    },
+    {
+      "destination": "/local/bom-sucesso/index.html",
+      "source": "/local/bom-sucesso"
+    },
+    {
+      "destination": "/local/bom-sucesso/index.html",
+      "source": "/local/bom-sucesso/"
+    },
+    {
+      "destination": "/local/bom-sucesso-do-sul/index.html",
+      "source": "/local/bom-sucesso-do-sul"
+    },
+    {
+      "destination": "/local/bom-sucesso-do-sul/index.html",
+      "source": "/local/bom-sucesso-do-sul/"
+    },
+    {
+      "destination": "/local/borrazopolis/index.html",
+      "source": "/local/borrazopolis"
+    },
+    {
+      "destination": "/local/borrazopolis/index.html",
+      "source": "/local/borrazopolis/"
+    },
+    {
+      "destination": "/local/braganey/index.html",
+      "source": "/local/braganey"
+    },
+    {
+      "destination": "/local/braganey/index.html",
+      "source": "/local/braganey/"
+    },
+    {
+      "destination": "/local/brasilandia-do-sul/index.html",
+      "source": "/local/brasilandia-do-sul"
+    },
+    {
+      "destination": "/local/brasilandia-do-sul/index.html",
+      "source": "/local/brasilandia-do-sul/"
+    },
+    {
+      "destination": "/local/cafeara/index.html",
+      "source": "/local/cafeara"
+    },
+    {
+      "destination": "/local/cafeara/index.html",
+      "source": "/local/cafeara/"
+    },
+    {
+      "destination": "/local/cafelandia/index.html",
+      "source": "/local/cafelandia"
+    },
+    {
+      "destination": "/local/cafelandia/index.html",
+      "source": "/local/cafelandia/"
+    },
+    {
+      "destination": "/local/belmonte/index.html",
+      "source": "/local/belmonte"
+    },
+    {
+      "destination": "/local/belmonte/index.html",
+      "source": "/local/belmonte/"
+    },
+    {
+      "destination": "/local/benedito-novo/index.html",
+      "source": "/local/benedito-novo"
+    },
+    {
+      "destination": "/local/benedito-novo/index.html",
+      "source": "/local/benedito-novo/"
+    },
+    {
+      "destination": "/local/bom-jardim-da-serra/index.html",
+      "source": "/local/bom-jardim-da-serra"
+    },
+    {
+      "destination": "/local/bom-jardim-da-serra/index.html",
+      "source": "/local/bom-jardim-da-serra/"
+    },
+    {
+      "destination": "/local/bom-jesus-do-oeste/index.html",
+      "source": "/local/bom-jesus-do-oeste"
+    },
+    {
+      "destination": "/local/bom-jesus-do-oeste/index.html",
+      "source": "/local/bom-jesus-do-oeste/"
+    },
+    {
+      "destination": "/local/botuvera/index.html",
+      "source": "/local/botuvera"
+    },
+    {
+      "destination": "/local/botuvera/index.html",
+      "source": "/local/botuvera/"
+    },
+    {
+      "destination": "/local/braco-do-trombudo/index.html",
+      "source": "/local/braco-do-trombudo"
+    },
+    {
+      "destination": "/local/braco-do-trombudo/index.html",
+      "source": "/local/braco-do-trombudo/"
+    },
+    {
+      "destination": "/local/brunopolis/index.html",
+      "source": "/local/brunopolis"
+    },
+    {
+      "destination": "/local/brunopolis/index.html",
+      "source": "/local/brunopolis/"
+    },
+    {
+      "destination": "/local/campo-alegre/index.html",
+      "source": "/local/campo-alegre"
+    },
+    {
+      "destination": "/local/campo-alegre/index.html",
+      "source": "/local/campo-alegre/"
+    },
+    {
+      "destination": "/local/caibi/index.html",
+      "source": "/local/caibi"
+    },
+    {
+      "destination": "/local/caibi/index.html",
+      "source": "/local/caibi/"
+    },
+    {
+      "destination": "/local/calmon/index.html",
+      "source": "/local/calmon"
+    },
+    {
+      "destination": "/local/calmon/index.html",
+      "source": "/local/calmon/"
+    },
+    {
+      "destination": "/local/aurea/index.html",
+      "source": "/local/aurea"
+    },
+    {
+      "destination": "/local/aurea/index.html",
+      "source": "/local/aurea/"
+    },
+    {
+      "destination": "/local/barra-do-guarita/index.html",
+      "source": "/local/barra-do-guarita"
+    },
+    {
+      "destination": "/local/barra-do-guarita/index.html",
+      "source": "/local/barra-do-guarita/"
+    },
+    {
+      "destination": "/local/barra-do-quarai/index.html",
+      "source": "/local/barra-do-quarai"
+    },
+    {
+      "destination": "/local/barra-do-quarai/index.html",
+      "source": "/local/barra-do-quarai/"
+    },
+    {
+      "destination": "/local/barra-do-ribeiro/index.html",
+      "source": "/local/barra-do-ribeiro"
+    },
+    {
+      "destination": "/local/barra-do-ribeiro/index.html",
+      "source": "/local/barra-do-ribeiro/"
+    },
+    {
+      "destination": "/local/barra-do-rio-azul/index.html",
+      "source": "/local/barra-do-rio-azul"
+    },
+    {
+      "destination": "/local/barra-do-rio-azul/index.html",
+      "source": "/local/barra-do-rio-azul/"
+    },
+    {
+      "destination": "/local/barra-funda/index.html",
+      "source": "/local/barra-funda"
+    },
+    {
+      "destination": "/local/barra-funda/index.html",
+      "source": "/local/barra-funda/"
+    },
+    {
+      "destination": "/local/barao/index.html",
+      "source": "/local/barao"
+    },
+    {
+      "destination": "/local/barao/index.html",
+      "source": "/local/barao/"
+    },
+    {
+      "destination": "/local/barao-de-cotegipe/index.html",
+      "source": "/local/barao-de-cotegipe"
+    },
+    {
+      "destination": "/local/barao-de-cotegipe/index.html",
+      "source": "/local/barao-de-cotegipe/"
+    },
+    {
+      "destination": "/local/barao-do-triunfo/index.html",
+      "source": "/local/barao-do-triunfo"
+    },
+    {
+      "destination": "/local/barao-do-triunfo/index.html",
+      "source": "/local/barao-do-triunfo/"
+    },
+    {
+      "destination": "/local/bonfinopolis/index.html",
+      "source": "/local/bonfinopolis"
+    },
+    {
+      "destination": "/local/bonfinopolis/index.html",
+      "source": "/local/bonfinopolis/"
+    },
+    {
+      "destination": "/local/brazabrantes/index.html",
+      "source": "/local/brazabrantes"
+    },
+    {
+      "destination": "/local/brazabrantes/index.html",
+      "source": "/local/brazabrantes/"
+    },
+    {
+      "destination": "/local/britania/index.html",
+      "source": "/local/britania"
+    },
+    {
+      "destination": "/local/britania/index.html",
+      "source": "/local/britania/"
+    },
+    {
+      "destination": "/local/buritinopolis/index.html",
+      "source": "/local/buritinopolis"
+    },
+    {
+      "destination": "/local/buritinopolis/index.html",
+      "source": "/local/buritinopolis/"
+    },
+    {
+      "destination": "/local/cachoeira-alta/index.html",
+      "source": "/local/cachoeira-alta"
+    },
+    {
+      "destination": "/local/cachoeira-alta/index.html",
+      "source": "/local/cachoeira-alta/"
+    },
+    {
+      "destination": "/local/cachoeira-de-goias/index.html",
+      "source": "/local/cachoeira-de-goias"
+    },
+    {
+      "destination": "/local/cachoeira-de-goias/index.html",
+      "source": "/local/cachoeira-de-goias/"
+    },
+    {
+      "destination": "/local/cachoeira-dourada/index.html",
+      "source": "/local/cachoeira-dourada"
+    },
+    {
+      "destination": "/local/cachoeira-dourada/index.html",
+      "source": "/local/cachoeira-dourada/"
+    },
+    {
+      "destination": "/local/cacu/index.html",
+      "source": "/local/cacu"
+    },
+    {
+      "destination": "/local/cacu/index.html",
+      "source": "/local/cacu/"
+    },
+    {
+      "destination": "/local/campestre-de-goias/index.html",
+      "source": "/local/campestre-de-goias"
+    },
+    {
+      "destination": "/local/campestre-de-goias/index.html",
+      "source": "/local/campestre-de-goias/"
+    },
+    {
+      "destination": "/blog/mae-de-santo-em-curitiba-como-escolher/index.html",
+      "source": "/blog/mae-de-santo-em-curitiba-como-escolher"
+    },
+    {
+      "destination": "/blog/mae-de-santo-em-curitiba-como-escolher/index.html",
+      "source": "/blog/mae-de-santo-em-curitiba-como-escolher/"
+    },
+    {
+      "destination": "/blog/trabalho-para-o-amor-o-que-e-e-como-funciona/index.html",
+      "source": "/blog/trabalho-para-o-amor-o-que-e-e-como-funciona"
+    },
+    {
+      "destination": "/blog/trabalho-para-o-amor-o-que-e-e-como-funciona/index.html",
+      "source": "/blog/trabalho-para-o-amor-o-que-e-e-como-funciona/"
+    },
+    {
       "destination": "/spa.html",
       "source": "/(.*)"
     }

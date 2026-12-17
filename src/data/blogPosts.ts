@@ -1938,6 +1938,193 @@ export const BLOG_POSTS: BlogPost[] = [
       ],
     ],
   },
+  {
+    slug: 'mae-de-santo-em-curitiba-como-escolher',
+    title: 'Mãe de santo em Curitiba: como escolher com calma e segurança',
+    description:
+      'Procurando mãe de santo em Curitiba? Entenda o papel da mãe e do pai de santo, o que avaliar antes de confiar, os sinais de alerta e como funciona a consulta no Espaço Pai Laércio, no Jardim Social.',
+    datePublished: '2026-12-17',
+    cover: '/assets/blog/capa-mae-de-santo-curitiba.svg',
+    coverAlt: 'Mãe de santo de roupa branca e torço branco conversando com visitante diante de velas acesas e tigela de búzios sobre mesa de madeira — mãe de santo em Curitiba, Espaço Pai Laércio',
+    sections: [
+      {
+        id: 'por-que-a-busca',
+        heading: 'Por que tanta gente procura uma mãe de santo',
+        paragraphs: [
+          'Quem digita mãe de santo em Curitiba geralmente procura uma referência de confiança: alguém com experiência, escuta e tradição para orientar um momento difícil, muitas vezes ligado ao amor, à família ou a uma sensação de caminho fechado.',
+          'Mãe de santo e pai de santo são os sacerdotes das religiões de matriz africana, como o Candomblé e a Umbanda. São eles que conduzem a casa, as consultas e os trabalhos, dentro da tradição que receberam.',
+          'Neste texto, você entende o que avaliar antes de confiar em qualquer casa — seja ela conduzida por uma mãe ou por um pai de santo — e conhece como funciona o atendimento no Espaço Pai Laércio, conduzido pelo Pai Laércio.',
+        ],
+      },
+      {
+        id: 'mae-e-pai-de-santo',
+        heading: 'Mãe de santo e pai de santo: o papel é o mesmo',
+        paragraphs: [
+          'A diferença entre mãe de santo e pai de santo é apenas de quem conduz a casa: a função de orientar, consultar búzios e cartas e cuidar da comunidade é a mesma, e o respeito devido também.',
+          'Por isso, quem procura uma mãe de santo pode ser igualmente bem atendido por um pai de santo — o que importa é a seriedade da casa, a transparência nas condições e a ausência de promessas impossíveis.',
+          'O Espaço Pai Laércio é conduzido pelo Pai Laércio, no Centro Sagrado Coração de Jesus, no Jardim Social, em Curitiba. Não há uma mãe de santo à frente desta casa — e dizer isso com clareza faz parte da honestidade do atendimento.',
+        ],
+      },
+      {
+        id: 'o-que-avaliar',
+        heading: 'O que avaliar antes de escolher',
+        paragraphs: [
+          'Antes de marcar qualquer consulta, confira se a casa tem endereço e canais oficiais identificáveis, se explica as condições antes de qualquer pagamento e se responde às suas perguntas sem pressa nem pressão.',
+          'Pergunte como funciona a primeira consulta, o que ela inclui, se alguma etapa seguinte é opcional e qual é o valor de cada coisa — sempre informado antes, nunca descoberto depois.',
+          'Observe também o tom: casas sérias não vendem medo, não diagnosticam tragédias na primeira mensagem e não prometem resultado, prazo ou retorno garantido.',
+        ],
+        list: [
+          'Endereço e canais oficiais conferíveis.',
+          'Condições e valores explicados antes de pagar.',
+          'Consulta sem pressa, com espaço para as suas perguntas.',
+          'Nenhuma promessa de resultado, prazo ou retorno garantido.',
+          'Liberdade para decidir depois — ou não fazer mais nada.',
+        ],
+      },
+      {
+        id: 'sinais-de-alerta',
+        heading: 'Sinais de alerta para desconfiar',
+        paragraphs: [
+          'Desconfie de quem garante trazer a pessoa amada em poucos dias, cobra valores crescentes sob ameaça de que algo ruim vai acontecer ou pede documentos, fotos íntimas e senhas.',
+          'Outro sinal é o atendimento só por mensagens automáticas, sem endereço, sem nome da casa e sem nenhum canal oficial que você possa conferir.',
+          'Se a conversa gerar mais medo do que clareza, interrompa o contato. Orientação espiritual séria acolhe e organiza — nunca assusta para vender.',
+        ],
+      },
+      {
+        id: 'como-e-a-consulta',
+        heading: 'Como é a consulta no Espaço Pai Laércio',
+        paragraphs: [
+          'O primeiro contato é pelos canais oficiais: WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276. A consulta é uma conversa de escuta sobre a sua situação, podendo incluir búzios e cartas, conforme a condução do atendimento.',
+          'Temas como amarração amorosa, união de casais, reconciliação e limpeza espiritual são assuntos divulgados neste site, sempre sem promessa de resultado e com condições explicadas antes de qualquer pagamento.',
+          'O presencial acontece na Rua Frei Orlando, 437, no Jardim Social, em Curitiba, com hora marcada; o online atende o Paraná, Santa Catarina, Rio Grande do Sul, Goiás, o Distrito Federal e todo o Brasil.',
+        ],
+      },
+      {
+        id: 'decidir-com-calma',
+        heading: 'Decidir com calma é parte do cuidado',
+        paragraphs: [
+          'Você pode fazer só a consulta, pensar com calma e decidir depois se alguma etapa seguinte faz sentido para a sua fé. Nenhuma decisão precisa ser tomada sob pressão, no mesmo dia.',
+          'Se o sofrimento estiver intenso, a orientação espiritual pode caminhar junto com apoio de pessoas de confiança e de profissionais de saúde — um cuidado nunca substitui o outro.',
+          'Quando houve violência, ameaças ou medo na relação, a prioridade é a sua segurança. Procure ajuda especializada e os canais de proteção da sua cidade.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Qual é a diferença entre mãe de santo e pai de santo?',
+        'Nenhuma na função: mãe e pai de santo são sacerdotes das religiões de matriz africana que conduzem a casa, as consultas e os trabalhos dentro da sua tradição. O que muda é apenas quem está à frente de cada casa.',
+      ],
+      [
+        'O Espaço Pai Laércio tem uma mãe de santo?',
+        'Não. A casa é conduzida pelo Pai Laércio, no Centro Sagrado Coração de Jesus, no Jardim Social, em Curitiba. Quem procura uma mãe de santo pode ser atendido por um pai de santo com a mesma seriedade — o importante é a transparência da casa.',
+      ],
+      [
+        'Como escolher uma mãe ou um pai de santo em Curitiba?',
+        'Confira endereço e canais oficiais, peça as condições e os valores antes de qualquer pagamento, observe se há espaço para perguntas sem pressa e desconfie de promessa de resultado, prazo garantido e pressão por medo.',
+      ],
+      [
+        'A consulta garante resolver o meu problema amoroso?',
+        'Não. Nenhuma consulta ou trabalho espiritual pode garantir retorno, prazo ou mudança de sentimento de outra pessoa. A consulta oferece escuta e orientação dentro da fé de cada um, sem promessa de resultado.',
+      ],
+      [
+        'Como marco uma consulta no Espaço Pai Laércio?',
+        'Pelos canais oficiais — WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276 — com hora marcada, presencial na Rua Frei Orlando, 437, no Jardim Social, em Curitiba, ou online para todo o Brasil.',
+      ],
+    ],
+  },
+  {
+    slug: 'trabalho-para-o-amor-o-que-e-e-como-funciona',
+    title: 'Trabalho para o amor: o que é e como funciona a orientação',
+    description:
+      'O que é um trabalho para o amor, como ele é conversado numa consulta séria, o que nenhuma casa pode prometer e como decidir com calma no Espaço Pai Laércio, em Curitiba, presencial e online.',
+    datePublished: '2026-12-17',
+    cover: '/assets/blog/capa-trabalho-para-o-amor.svg',
+    coverAlt: 'Mãos arrumando rosas vermelhas e flores brancas ao redor de vela vermelha acesa e búzios sobre mesa de madeira — trabalho para o amor, Espaço Pai Laércio em Curitiba',
+    sections: [
+      {
+        id: 'o-que-significa',
+        heading: 'O que significa "trabalho para o amor"',
+        paragraphs: [
+          'Trabalho para o amor é o nome popular dado a práticas espirituais voltadas à vida afetiva: reconciliação, união de casais e a chamada amarração amorosa fazem parte desse universo, cada casa dentro da sua tradição.',
+          'Quem procura esse termo geralmente está sofrendo com um afastamento, uma briga ou uma relação que esfriou — e quer entender o que existe, o que pode ser conversado e o que é apenas promessa de internet.',
+          'Neste texto, você entende como uma casa séria conduz esse assunto: primeiro a consulta e a escuta, depois — se fizer sentido para você — a conversa sobre etapas seguintes, sempre opcionais e sem garantia de resultado.',
+        ],
+      },
+      {
+        id: 'comeca-na-consulta',
+        heading: 'Tudo começa na consulta, nunca na promessa',
+        paragraphs: [
+          'Numa casa séria, nenhum trabalho para o amor é vendido na primeira mensagem. Antes, existe a consulta: você conta a sua situação, o que já aconteceu e o que espera, e a orientação organiza as perguntas.',
+          'A consulta pode incluir búzios e cartas, conforme a condução do atendimento. É a partir dessa conversa que se avalia, dentro da tradição da casa, se alguma etapa seguinte faz sentido — e ela pode concluir que não faz.',
+          'Desconfie de quem pula a escuta e vai direto ao preço e ao prazo: trabalho espiritual não é produto de prateleira, e cada situação é uma situação.',
+        ],
+      },
+      {
+        id: 'o-que-nao-pode-ser-prometido',
+        heading: 'O que nenhum trabalho para o amor pode prometer',
+        paragraphs: [
+          'Nenhum trabalho pode garantir que uma pessoa volte, mude o que sente ou se comporte de determinada forma — uma relação envolve a vontade e as escolhas de duas pessoas, e isso não está à venda.',
+          'Também não existe prazo honesto para resultado: quem anuncia retorno em dias contados está vendendo certeza onde só existe fé, tradição e expectativa pessoal.',
+          'Isso não esvazia a busca de quem tem fé. Significa procurá-la como orientação e acolhimento, com expectativas honestas — nunca como compra de um desfecho garantido.',
+        ],
+        list: [
+          'Desconfie de retorno e prazo garantidos.',
+          'Desconfie de trabalho vendido sem consulta prévia.',
+          'Desconfie de valores que sobem sob ameaça ou medo.',
+          'Confira se o número usado é o canal oficial da casa.',
+        ],
+      },
+      {
+        id: 'temas-relacionados',
+        heading: 'Temas que costumam aparecer nessa conversa',
+        paragraphs: [
+          'Na consulta, assuntos como amarração amorosa, união de casais, reconciliação e limpeza espiritual podem aparecer, porque fazem parte dos atendimentos divulgados por esta casa.',
+          'Cada tema tem sentido próprio dentro da tradição: a limpeza espiritual, por exemplo, costuma ser conversada como cuidado com a própria pessoa, e não como ferramenta para controlar outra.',
+          'Se algum tema não fizer sentido para você, diga. Uma orientação séria respeita a sua fé, o seu tempo e a sua decisão — inclusive a de não fazer nada.',
+        ],
+      },
+      {
+        id: 'como-e-o-atendimento',
+        heading: 'Como é o atendimento no Espaço Pai Laércio',
+        paragraphs: [
+          'O primeiro contato é pelos canais oficiais: WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276. Qualquer etapa além da consulta só é conversada depois dela, com valor e condições explicados antes de qualquer pagamento.',
+          'O presencial acontece na Rua Frei Orlando, 437, no Jardim Social, em Curitiba, com hora marcada; o online atende o Paraná, Santa Catarina, Rio Grande do Sul, Goiás, o Distrito Federal e todo o Brasil, com a mesma escuta.',
+          'O tom desta casa é o da transparência: sem promessa de resultado, sem prazo inventado e sem depoimento usado como prova.',
+        ],
+      },
+      {
+        id: 'cuidar-de-voce',
+        heading: 'Cuidar de você também faz parte',
+        paragraphs: [
+          'Se a outra pessoa pediu distância ou bloqueou o contato, respeite o limite. Não use outros perfis, números ou amigos para contornar o pedido; uma reaproximação, quando acontece, depende da vontade das duas pessoas.',
+          'Se o sofrimento está intenso, considere também apoio profissional de saúde ou uma conversa com alguém de confiança. A orientação espiritual pode caminhar junto, mas nunca substitui médico ou psicólogo.',
+          'Quando houve violência, ameaças ou medo na relação, a prioridade é a sua segurança, não reatar. Procure ajuda especializada e os canais de proteção disponíveis na sua cidade.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'O que é um trabalho para o amor?',
+        'É o nome popular das práticas espirituais voltadas à vida afetiva — como reconciliação, união de casais e amarração amorosa — conduzidas por uma casa dentro da sua tradição, sempre a partir de uma consulta prévia.',
+      ],
+      [
+        'Trabalho para o amor garante que a pessoa volte?',
+        'Não. Nenhum trabalho pode garantir retorno, prazo ou mudança de sentimento de outra pessoa. Quem promete isso está vendendo uma certeza que não existe; a consulta oferece escuta e orientação, sem garantia de resultado.',
+      ],
+      [
+        'Preciso fazer uma consulta antes de qualquer trabalho?',
+        'Numa casa séria, sim. A consulta é a conversa de escuta em que a sua situação é entendida — podendo incluir búzios e cartas — e só depois se conversa, se fizer sentido, sobre etapas seguintes, sempre opcionais.',
+      ],
+      [
+        'Quanto custa um trabalho para o amor?',
+        'Este site não publica valores de trabalhos, porque cada situação é avaliada na consulta. A regra é simples: qualquer valor deve ser informado e explicado antes de qualquer pagamento, sem surpresas depois.',
+      ],
+      [
+        'Como começo o atendimento no Espaço Pai Laércio?',
+        'Pelos canais oficiais — WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276 — com hora marcada, presencial na Rua Frei Orlando, 437, no Jardim Social, em Curitiba, ou online para todo o Brasil, sem promessa de resultado.',
+      ],
+    ],
+  },
 ];
 
 export const BLOG_BASE_URL = 'https://www.amarracaoamorosacuritiba.shop/blog';

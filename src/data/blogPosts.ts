@@ -2125,6 +2125,192 @@ export const BLOG_POSTS: BlogPost[] = [
       ],
     ],
   },
+  {
+    slug: 'tarot-online-como-funciona-a-consulta-com-cartas',
+    title: 'Tarot online: como funciona a consulta com cartas à distância',
+    description:
+      'Como funciona uma consulta de tarot online, o que perguntar, o que as cartas não podem garantir e como é o atendimento com cartas no Espaço Pai Laércio, em Curitiba, presencial e online para todo o Brasil.',
+    datePublished: '2026-12-18',
+    cover: '/assets/blog/capa-tarot-online.svg',
+    coverAlt: 'Mãos segurando carta de tarot sobre mesa de madeira com cartas abertas, velas vermelha e branca acesas e búzios ao redor — tarot online, Espaço Pai Laércio em Curitiba',
+    sections: [
+      {
+        id: 'por-que-tarot-online',
+        heading: 'Por que tanta gente procura tarot online',
+        paragraphs: [
+          'Quem digita tarot online geralmente quer uma primeira conversa sem sair de casa: entender um momento do amor, do trabalho ou da família com a ajuda das cartas, no seu tempo e com privacidade.',
+          'A consulta online não é uma versão menor da presencial. É o mesmo atendimento, feito à distância, com a mesma escuta — o que muda é apenas o canal: a conversa acontece por chamada ou mensagem, conforme combinado antes.',
+          'Neste texto, você entende como funciona a consulta com cartas à distância, o que vale perguntar, o que nenhuma leitura pode garantir e como é o atendimento no Espaço Pai Laércio, em Curitiba.',
+        ],
+      },
+      {
+        id: 'como-funciona',
+        heading: 'Como funciona a consulta com cartas à distância',
+        paragraphs: [
+          'O primeiro passo é o contato pelos canais oficiais e o agendamento com hora marcada. Na hora combinada, você conta a sua situação e as suas perguntas, e as cartas são abertas e comentadas durante a conversa.',
+          'Você pode anotar as suas perguntas antes, para não esquecer nada importante. Perguntas claras — sobre o seu momento, as suas escolhas e o que está ao seu alcance — costumam render uma conversa mais útil do que perguntas que pedem uma certeza sobre outra pessoa.',
+          'Ao final, a orientação resume o que foi conversado. Nenhuma etapa seguinte é obrigatória: qualquer conversa sobre outro atendimento só acontece se fizer sentido para você, com condições explicadas antes.',
+        ],
+        list: [
+          'Agendamento prévio pelos canais oficiais, com hora marcada.',
+          'Perguntas anotadas antes ajudam a aproveitar a conversa.',
+          'As cartas são abertas e comentadas durante o atendimento.',
+          'Nenhuma etapa seguinte é obrigatória ou automática.',
+        ],
+      },
+      {
+        id: 'o-que-as-cartas-nao-garantem',
+        heading: 'O que as cartas não podem garantir',
+        paragraphs: [
+          'Uma leitura de cartas não pode garantir que uma pessoa volte, mude o que sente ou tome uma decisão específica — a vontade de outra pessoa não está nas cartas nem à venda.',
+          'Também não existe leitura honesta que entregue data e prazo certos para um acontecimento. Quem anuncia esse tipo de certeza está vendendo uma promessa, não uma consulta.',
+          'As cartas são usadas, dentro da tradição de cada casa, como instrumento de reflexão e orientação: ajudam a organizar perguntas e enxergar a situação por outro ângulo, sem substituir as suas decisões.',
+        ],
+      },
+      {
+        id: 'tarot-buzios-e-consulta',
+        heading: 'Tarot, cartas e búzios: como esses temas aparecem na consulta',
+        paragraphs: [
+          'No Espaço Pai Laércio, a consulta pode incluir búzios e cartas, conforme a condução do atendimento. São instrumentos diferentes, usados dentro da tradição da casa, e a escolha faz parte da condução de quem atende.',
+          'Temas como amarração amorosa, união de casais, reconciliação e limpeza espiritual também podem aparecer na conversa, porque fazem parte dos atendimentos divulgados neste site — sempre sem promessa de resultado.',
+          'Se você procura especificamente uma leitura de cartas, diga isso já no primeiro contato, para que o atendimento seja combinado do jeito que você espera.',
+        ],
+      },
+      {
+        id: 'como-e-o-atendimento',
+        heading: 'Como é o atendimento no Espaço Pai Laércio',
+        paragraphs: [
+          'O primeiro contato é pelos canais oficiais: WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276. A consulta tem hora marcada e acontece com a mesma escuta no presencial e no online.',
+          'O presencial é na Rua Frei Orlando, 437, no Jardim Social, em Curitiba. O online atende o Paraná, Santa Catarina, Rio Grande do Sul, Goiás, o Distrito Federal e todo o Brasil.',
+          'Qualquer valor é informado e explicado antes de qualquer pagamento. Este site não publica preços de consultas nem de trabalhos, porque cada situação é conversada no atendimento.',
+        ],
+      },
+      {
+        id: 'decidir-com-calma',
+        heading: 'Decidir com calma depois da leitura',
+        paragraphs: [
+          'Depois de uma leitura, você não precisa decidir nada na hora. Anote o que fez sentido, pense com calma e converse com pessoas de confiança, se quiser.',
+          'Se o sofrimento estiver intenso, a orientação espiritual pode caminhar junto com apoio profissional de saúde — um cuidado nunca substitui o outro.',
+          'Quando houve violência, ameaças ou medo na relação, a prioridade é a sua segurança. Procure ajuda especializada e os canais de proteção da sua cidade.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Tarot online funciona da mesma forma que o presencial?',
+        'A consulta online tem a mesma escuta e a mesma condução da presencial; o que muda é apenas o canal. As cartas são abertas e comentadas durante a conversa, com hora marcada, pelos canais oficiais da casa.',
+      ],
+      [
+        'O tarot pode dizer se a pessoa vai voltar?',
+        'Não. Nenhuma leitura de cartas pode garantir retorno, prazo ou mudança de sentimento de outra pessoa. As cartas orientam a reflexão sobre a sua situação, sem promessa de resultado.',
+      ],
+      [
+        'O que devo perguntar numa consulta com cartas?',
+        'Perguntas sobre o seu momento, as suas escolhas e o que está ao seu alcance costumam render uma conversa mais útil. Anotar as perguntas antes ajuda a não esquecer nada importante.',
+      ],
+      [
+        'A consulta online inclui búzios e cartas?',
+        'No Espaço Pai Laércio, a consulta pode incluir búzios e cartas, conforme a condução do atendimento. Se você procura uma leitura específica, diga já no primeiro contato.',
+      ],
+      [
+        'Como marco uma consulta de tarot online?',
+        'Pelos canais oficiais — WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276 — com hora marcada, presencial na Rua Frei Orlando, 437, no Jardim Social, em Curitiba, ou online para todo o Brasil.',
+      ],
+    ],
+  },
+  {
+    slug: 'sinais-de-reconciliacao-como-observar-com-calma',
+    title: 'Sinais de reconciliação: como observar com calma, sem falsas certezas',
+    description:
+      'Sinais de reconciliação: o que observar com calma depois de um afastamento, o que não é sinal de nada, como respeitar limites e como a consulta no Espaço Pai Laércio, em Curitiba, pode ajudar a organizar esse momento.',
+    datePublished: '2026-12-18',
+    cover: '/assets/blog/capa-sinais-de-reconciliacao.svg',
+    coverAlt: 'Casal sentado afastado no sofá em sala acolhedora ao entardecer, com vela branca acesa e rosas vermelhas sobre a mesa — sinais de reconciliação, Espaço Pai Laércio em Curitiba',
+    sections: [
+      {
+        id: 'por-que-procuramos-sinais',
+        heading: 'Por que procuramos sinais depois de um afastamento',
+        paragraphs: [
+          'Depois de uma briga ou de um término, é comum reler cada mensagem, cada curtida e cada silêncio em busca de um sinal de que a reconciliação está próxima. Essa busca é humana — mas pode virar uma fonte diária de ansiedade.',
+          'Quem pesquisa sinais de reconciliação geralmente quer uma certeza que ninguém pode dar: a de que a outra pessoa vai voltar. Nenhum sinal, consulta ou trabalho espiritual pode garantir isso.',
+          'Neste texto, a proposta é outra: observar comportamentos concretos com calma, respeitar limites — inclusive o seu — e decidir os próximos passos sem criar falsas certezas.',
+        ],
+      },
+      {
+        id: 'o-que-observar',
+        heading: 'Comportamentos que podem ser observados, sem exagero',
+        paragraphs: [
+          'Um comportamento que merece atenção é a iniciativa respeitosa e constante: a pessoa procura conversa, sustenta o contato ao longo dos dias e demonstra, em atitudes, interesse em resolver o que afastou vocês — não apenas saudade num momento de solidão.',
+          'Outro ponto é a disposição para conversar sobre o problema, e não só sobre a falta que um faz ao outro. Reconciliação envolve reconhecer o que aconteceu e combinar o que muda daqui para frente.',
+          'Mesmo assim, nenhum comportamento isolado é prova de reconciliação. Observe o conjunto, ao longo do tempo, e desconfie de leituras apressadas — suas e de quem vende certeza na internet.',
+        ],
+        list: [
+          'Iniciativa de contato respeitosa e constante, não só em momentos de solidão.',
+          'Disposição real para conversar sobre o problema, e não fugir dele.',
+          'Atitudes coerentes com as palavras, ao longo dos dias.',
+          'Respeito aos seus limites e ao seu tempo de pensar.',
+        ],
+      },
+      {
+        id: 'o-que-nao-e-sinal',
+        heading: 'O que não é sinal de reconciliação',
+        paragraphs: [
+          'Visualizar uma foto, curtir uma publicação ou aparecer online não significa intenção de voltar. Redes sociais mostram presença, não sentimento — e interpretar cada movimento costuma aumentar o sofrimento.',
+          'Sonhos, coincidências e "sinais do universo" também não são confirmações. Eles dizem mais sobre o quanto você está pensando na situação do que sobre a decisão da outra pessoa.',
+          'E atenção ao contrário: silêncio prolongado, bloqueio e pedidos claros de distância são respostas que precisam ser respeitadas, por mais difíceis que sejam de aceitar.',
+        ],
+      },
+      {
+        id: 'respeitar-limites',
+        heading: 'Respeitar limites é parte de qualquer reaproximação',
+        paragraphs: [
+          'Se a outra pessoa pediu distância ou bloqueou o contato, não use outros perfis, números ou amigos para contornar o pedido. Insistência contra a vontade do outro afasta — e pode configurar uma situação de risco para você.',
+          'Uma reaproximação, quando acontece, depende da vontade das duas pessoas. Cuidar de você enquanto isso — rotina, trabalho, pessoas de confiança — não é desistir; é preservar a sua saúde.',
+          'Quando houve violência, ameaças ou medo na relação, reconciliação não deve ser a prioridade: a sua segurança vem primeiro. Procure ajuda especializada e os canais de proteção da sua cidade.',
+        ],
+      },
+      {
+        id: 'como-a-consulta-ajuda',
+        heading: 'Como a consulta pode ajudar a organizar esse momento',
+        paragraphs: [
+          'No Espaço Pai Laércio, a consulta é uma conversa de escuta sobre a sua situação, podendo incluir búzios e cartas, conforme a condução do atendimento. Ela ajuda a organizar perguntas e expectativas — sem transformar esperança em promessa.',
+          'Temas como reconciliação de casais, união de casais, amarração amorosa e limpeza espiritual fazem parte dos atendimentos divulgados neste site, sempre sem garantia de resultado, prazo ou retorno.',
+          'O primeiro contato é pelos canais oficiais: WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276, com hora marcada — presencial na Rua Frei Orlando, 437, no Jardim Social, em Curitiba, ou online para todo o Brasil.',
+        ],
+      },
+      {
+        id: 'proximos-passos',
+        heading: 'Próximos passos, com ou sem reconciliação',
+        paragraphs: [
+          'Com o que você observou, defina um prazo seu — não para a outra pessoa voltar, mas para você reavaliar como está se sentindo e o que quer para a sua vida.',
+          'Se houver conversa, fale do que você precisa e ouça o que o outro tem a dizer, sem aceitar de volta, por carência, uma relação que fazia mal.',
+          'E se a reconciliação não acontecer, isso não apaga o seu valor nem o que você viveu. Apoio de pessoas de confiança e, se o sofrimento persistir, de profissionais de saúde, faz parte do cuidado.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Quais são os sinais de que uma reconciliação pode acontecer?',
+        'Não existe sinal garantido. Comportamentos que podem ser observados com calma são iniciativa respeitosa e constante, disposição para conversar sobre o problema e atitudes coerentes ao longo do tempo — sempre sem transformar observação em certeza.',
+      ],
+      [
+        'Curtida e visualização em rede social são sinais de reconciliação?',
+        'Não. Presença em rede social não demonstra sentimento nem intenção de voltar. Interpretar cada movimento costuma aumentar a ansiedade e o sofrimento.',
+      ],
+      [
+        'Uma consulta pode confirmar se a pessoa vai voltar?',
+        'Não. Nenhuma consulta, leitura de cartas ou trabalho espiritual pode garantir retorno, prazo ou mudança de sentimento de outra pessoa. A consulta oferece escuta e orientação, sem promessa de resultado.',
+      ],
+      [
+        'O que faço se a pessoa pediu distância?',
+        'Respeite o pedido. Não use outros perfis, números ou amigos para contornar um bloqueio ou um pedido de distância. Uma reaproximação só faz sentido com a vontade das duas pessoas.',
+      ],
+      [
+        'Como converso sobre reconciliação no Espaço Pai Laércio?',
+        'Pelos canais oficiais — WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276 — com hora marcada, presencial na Rua Frei Orlando, 437, no Jardim Social, em Curitiba, ou online para todo o Brasil, sem promessa de resultado.',
+      ],
+    ],
+  },
 ];
 
 export const BLOG_BASE_URL = 'https://www.amarracaoamorosacuritiba.shop/blog';

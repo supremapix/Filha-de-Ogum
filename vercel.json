@@ -4253,6 +4253,342 @@
       "source": "/blog/trabalho-para-o-amor-o-que-e-e-como-funciona/"
     },
     {
+      "destination": "/local/cafezal-do-sul/index.html",
+      "source": "/local/cafezal-do-sul"
+    },
+    {
+      "destination": "/local/cafezal-do-sul/index.html",
+      "source": "/local/cafezal-do-sul/"
+    },
+    {
+      "destination": "/local/california/index.html",
+      "source": "/local/california"
+    },
+    {
+      "destination": "/local/california/index.html",
+      "source": "/local/california/"
+    },
+    {
+      "destination": "/local/cambira/index.html",
+      "source": "/local/cambira"
+    },
+    {
+      "destination": "/local/cambira/index.html",
+      "source": "/local/cambira/"
+    },
+    {
+      "destination": "/local/campina-da-lagoa/index.html",
+      "source": "/local/campina-da-lagoa"
+    },
+    {
+      "destination": "/local/campina-da-lagoa/index.html",
+      "source": "/local/campina-da-lagoa/"
+    },
+    {
+      "destination": "/local/campina-do-simao/index.html",
+      "source": "/local/campina-do-simao"
+    },
+    {
+      "destination": "/local/campina-do-simao/index.html",
+      "source": "/local/campina-do-simao/"
+    },
+    {
+      "destination": "/local/campo-bonito/index.html",
+      "source": "/local/campo-bonito"
+    },
+    {
+      "destination": "/local/campo-bonito/index.html",
+      "source": "/local/campo-bonito/"
+    },
+    {
+      "destination": "/local/campo-do-tenente/index.html",
+      "source": "/local/campo-do-tenente"
+    },
+    {
+      "destination": "/local/campo-do-tenente/index.html",
+      "source": "/local/campo-do-tenente/"
+    },
+    {
+      "destination": "/local/candido-de-abreu/index.html",
+      "source": "/local/candido-de-abreu"
+    },
+    {
+      "destination": "/local/candido-de-abreu/index.html",
+      "source": "/local/candido-de-abreu/"
+    },
+    {
+      "destination": "/local/candoi/index.html",
+      "source": "/local/candoi"
+    },
+    {
+      "destination": "/local/candoi/index.html",
+      "source": "/local/candoi/"
+    },
+    {
+      "destination": "/local/cantagalo/index.html",
+      "source": "/local/cantagalo"
+    },
+    {
+      "destination": "/local/cantagalo/index.html",
+      "source": "/local/cantagalo/"
+    },
+    {
+      "destination": "/local/capitao-leonidas-marques/index.html",
+      "source": "/local/capitao-leonidas-marques"
+    },
+    {
+      "destination": "/local/capitao-leonidas-marques/index.html",
+      "source": "/local/capitao-leonidas-marques/"
+    },
+    {
+      "destination": "/local/carlopolis/index.html",
+      "source": "/local/carlopolis"
+    },
+    {
+      "destination": "/local/carlopolis/index.html",
+      "source": "/local/carlopolis/"
+    },
+    {
+      "destination": "/local/centenario-do-sul/index.html",
+      "source": "/local/centenario-do-sul"
+    },
+    {
+      "destination": "/local/centenario-do-sul/index.html",
+      "source": "/local/centenario-do-sul/"
+    },
+    {
+      "destination": "/local/ceu-azul/index.html",
+      "source": "/local/ceu-azul"
+    },
+    {
+      "destination": "/local/ceu-azul/index.html",
+      "source": "/local/ceu-azul/"
+    },
+    {
+      "destination": "/local/cidade-gaucha/index.html",
+      "source": "/local/cidade-gaucha"
+    },
+    {
+      "destination": "/local/cidade-gaucha/index.html",
+      "source": "/local/cidade-gaucha/"
+    },
+    {
+      "destination": "/local/clevelandia/index.html",
+      "source": "/local/clevelandia"
+    },
+    {
+      "destination": "/local/clevelandia/index.html",
+      "source": "/local/clevelandia/"
+    },
+    {
+      "destination": "/local/colorado/index.html",
+      "source": "/local/colorado"
+    },
+    {
+      "destination": "/local/colorado/index.html",
+      "source": "/local/colorado/"
+    },
+    {
+      "destination": "/local/congonhinhas/index.html",
+      "source": "/local/congonhinhas"
+    },
+    {
+      "destination": "/local/congonhinhas/index.html",
+      "source": "/local/congonhinhas/"
+    },
+    {
+      "destination": "/local/conselheiro-mairinck/index.html",
+      "source": "/local/conselheiro-mairinck"
+    },
+    {
+      "destination": "/local/conselheiro-mairinck/index.html",
+      "source": "/local/conselheiro-mairinck/"
+    },
+    {
+      "destination": "/local/corbelia/index.html",
+      "source": "/local/corbelia"
+    },
+    {
+      "destination": "/local/corbelia/index.html",
+      "source": "/local/corbelia/"
+    },
+    {
+      "destination": "/local/coronel-domingos-soares/index.html",
+      "source": "/local/coronel-domingos-soares"
+    },
+    {
+      "destination": "/local/coronel-domingos-soares/index.html",
+      "source": "/local/coronel-domingos-soares/"
+    },
+    {
+      "destination": "/local/coronel-vivida/index.html",
+      "source": "/local/coronel-vivida"
+    },
+    {
+      "destination": "/local/coronel-vivida/index.html",
+      "source": "/local/coronel-vivida/"
+    },
+    {
+      "destination": "/local/corumbatai-do-sul/index.html",
+      "source": "/local/corumbatai-do-sul"
+    },
+    {
+      "destination": "/local/corumbatai-do-sul/index.html",
+      "source": "/local/corumbatai-do-sul/"
+    },
+    {
+      "destination": "/local/cruz-machado/index.html",
+      "source": "/local/cruz-machado"
+    },
+    {
+      "destination": "/local/cruz-machado/index.html",
+      "source": "/local/cruz-machado/"
+    },
+    {
+      "destination": "/local/cruzeiro-do-iguacu/index.html",
+      "source": "/local/cruzeiro-do-iguacu"
+    },
+    {
+      "destination": "/local/cruzeiro-do-iguacu/index.html",
+      "source": "/local/cruzeiro-do-iguacu/"
+    },
+    {
+      "destination": "/local/cruzeiro-do-sul/index.html",
+      "source": "/local/cruzeiro-do-sul"
+    },
+    {
+      "destination": "/local/cruzeiro-do-sul/index.html",
+      "source": "/local/cruzeiro-do-sul/"
+    },
+    {
+      "destination": "/local/cruzmaltina/index.html",
+      "source": "/local/cruzmaltina"
+    },
+    {
+      "destination": "/local/cruzmaltina/index.html",
+      "source": "/local/cruzmaltina/"
+    },
+    {
+      "destination": "/local/curiuva/index.html",
+      "source": "/local/curiuva"
+    },
+    {
+      "destination": "/local/curiuva/index.html",
+      "source": "/local/curiuva/"
+    },
+    {
+      "destination": "/local/diamante-do-norte/index.html",
+      "source": "/local/diamante-do-norte"
+    },
+    {
+      "destination": "/local/diamante-do-norte/index.html",
+      "source": "/local/diamante-do-norte/"
+    },
+    {
+      "destination": "/local/diamante-do-sul/index.html",
+      "source": "/local/diamante-do-sul"
+    },
+    {
+      "destination": "/local/diamante-do-sul/index.html",
+      "source": "/local/diamante-do-sul/"
+    },
+    {
+      "destination": "/local/douradina/index.html",
+      "source": "/local/douradina"
+    },
+    {
+      "destination": "/local/douradina/index.html",
+      "source": "/local/douradina/"
+    },
+    {
+      "destination": "/local/doutor-camargo/index.html",
+      "source": "/local/doutor-camargo"
+    },
+    {
+      "destination": "/local/doutor-camargo/index.html",
+      "source": "/local/doutor-camargo/"
+    },
+    {
+      "destination": "/local/eneas-marques/index.html",
+      "source": "/local/eneas-marques"
+    },
+    {
+      "destination": "/local/eneas-marques/index.html",
+      "source": "/local/eneas-marques/"
+    },
+    {
+      "destination": "/local/engenheiro-beltrao/index.html",
+      "source": "/local/engenheiro-beltrao"
+    },
+    {
+      "destination": "/local/engenheiro-beltrao/index.html",
+      "source": "/local/engenheiro-beltrao/"
+    },
+    {
+      "destination": "/local/entre-rios-do-oeste/index.html",
+      "source": "/local/entre-rios-do-oeste"
+    },
+    {
+      "destination": "/local/entre-rios-do-oeste/index.html",
+      "source": "/local/entre-rios-do-oeste/"
+    },
+    {
+      "destination": "/local/esperanca-nova/index.html",
+      "source": "/local/esperanca-nova"
+    },
+    {
+      "destination": "/local/esperanca-nova/index.html",
+      "source": "/local/esperanca-nova/"
+    },
+    {
+      "destination": "/local/espigao-alto-do-iguacu/index.html",
+      "source": "/local/espigao-alto-do-iguacu"
+    },
+    {
+      "destination": "/local/espigao-alto-do-iguacu/index.html",
+      "source": "/local/espigao-alto-do-iguacu/"
+    },
+    {
+      "destination": "/local/farol/index.html",
+      "source": "/local/farol"
+    },
+    {
+      "destination": "/local/farol/index.html",
+      "source": "/local/farol/"
+    },
+    {
+      "destination": "/local/fenix/index.html",
+      "source": "/local/fenix"
+    },
+    {
+      "destination": "/local/fenix/index.html",
+      "source": "/local/fenix/"
+    },
+    {
+      "destination": "/local/fernandes-pinheiro/index.html",
+      "source": "/local/fernandes-pinheiro"
+    },
+    {
+      "destination": "/local/fernandes-pinheiro/index.html",
+      "source": "/local/fernandes-pinheiro/"
+    },
+    {
+      "destination": "/blog/tarot-online-como-funciona-a-consulta-com-cartas/index.html",
+      "source": "/blog/tarot-online-como-funciona-a-consulta-com-cartas"
+    },
+    {
+      "destination": "/blog/tarot-online-como-funciona-a-consulta-com-cartas/index.html",
+      "source": "/blog/tarot-online-como-funciona-a-consulta-com-cartas/"
+    },
+    {
+      "destination": "/blog/sinais-de-reconciliacao-como-observar-com-calma/index.html",
+      "source": "/blog/sinais-de-reconciliacao-como-observar-com-calma"
+    },
+    {
+      "destination": "/blog/sinais-de-reconciliacao-como-observar-com-calma/index.html",
+      "source": "/blog/sinais-de-reconciliacao-como-observar-com-calma/"
+    },
+    {
       "destination": "/spa.html",
       "source": "/(.*)"
     }

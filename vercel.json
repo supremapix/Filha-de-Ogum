@@ -4589,6 +4589,342 @@
       "source": "/blog/sinais-de-reconciliacao-como-observar-com-calma/"
     },
     {
+      "destination": "/local/figueira/index.html",
+      "source": "/local/figueira"
+    },
+    {
+      "destination": "/local/figueira/index.html",
+      "source": "/local/figueira/"
+    },
+    {
+      "destination": "/local/flor-da-serra-do-sul/index.html",
+      "source": "/local/flor-da-serra-do-sul"
+    },
+    {
+      "destination": "/local/flor-da-serra-do-sul/index.html",
+      "source": "/local/flor-da-serra-do-sul/"
+    },
+    {
+      "destination": "/local/florai/index.html",
+      "source": "/local/florai"
+    },
+    {
+      "destination": "/local/florai/index.html",
+      "source": "/local/florai/"
+    },
+    {
+      "destination": "/local/floresta/index.html",
+      "source": "/local/floresta"
+    },
+    {
+      "destination": "/local/floresta/index.html",
+      "source": "/local/floresta/"
+    },
+    {
+      "destination": "/local/florestopolis/index.html",
+      "source": "/local/florestopolis"
+    },
+    {
+      "destination": "/local/florestopolis/index.html",
+      "source": "/local/florestopolis/"
+    },
+    {
+      "destination": "/local/florida/index.html",
+      "source": "/local/florida"
+    },
+    {
+      "destination": "/local/florida/index.html",
+      "source": "/local/florida/"
+    },
+    {
+      "destination": "/local/formosa-do-oeste/index.html",
+      "source": "/local/formosa-do-oeste"
+    },
+    {
+      "destination": "/local/formosa-do-oeste/index.html",
+      "source": "/local/formosa-do-oeste/"
+    },
+    {
+      "destination": "/local/foz-do-jordao/index.html",
+      "source": "/local/foz-do-jordao"
+    },
+    {
+      "destination": "/local/foz-do-jordao/index.html",
+      "source": "/local/foz-do-jordao/"
+    },
+    {
+      "destination": "/local/francisco-alves/index.html",
+      "source": "/local/francisco-alves"
+    },
+    {
+      "destination": "/local/francisco-alves/index.html",
+      "source": "/local/francisco-alves/"
+    },
+    {
+      "destination": "/local/general-carneiro/index.html",
+      "source": "/local/general-carneiro"
+    },
+    {
+      "destination": "/local/general-carneiro/index.html",
+      "source": "/local/general-carneiro/"
+    },
+    {
+      "destination": "/local/godoy-moreira/index.html",
+      "source": "/local/godoy-moreira"
+    },
+    {
+      "destination": "/local/godoy-moreira/index.html",
+      "source": "/local/godoy-moreira/"
+    },
+    {
+      "destination": "/local/goioere/index.html",
+      "source": "/local/goioere"
+    },
+    {
+      "destination": "/local/goioere/index.html",
+      "source": "/local/goioere/"
+    },
+    {
+      "destination": "/local/goioxim/index.html",
+      "source": "/local/goioxim"
+    },
+    {
+      "destination": "/local/goioxim/index.html",
+      "source": "/local/goioxim/"
+    },
+    {
+      "destination": "/local/grandes-rios/index.html",
+      "source": "/local/grandes-rios"
+    },
+    {
+      "destination": "/local/grandes-rios/index.html",
+      "source": "/local/grandes-rios/"
+    },
+    {
+      "destination": "/local/guairaca/index.html",
+      "source": "/local/guairaca"
+    },
+    {
+      "destination": "/local/guairaca/index.html",
+      "source": "/local/guairaca/"
+    },
+    {
+      "destination": "/local/guamiranga/index.html",
+      "source": "/local/guamiranga"
+    },
+    {
+      "destination": "/local/guamiranga/index.html",
+      "source": "/local/guamiranga/"
+    },
+    {
+      "destination": "/local/guapirama/index.html",
+      "source": "/local/guapirama"
+    },
+    {
+      "destination": "/local/guapirama/index.html",
+      "source": "/local/guapirama/"
+    },
+    {
+      "destination": "/local/guaporema/index.html",
+      "source": "/local/guaporema"
+    },
+    {
+      "destination": "/local/guaporema/index.html",
+      "source": "/local/guaporema/"
+    },
+    {
+      "destination": "/local/guaraci/index.html",
+      "source": "/local/guaraci"
+    },
+    {
+      "destination": "/local/guaraci/index.html",
+      "source": "/local/guaraci/"
+    },
+    {
+      "destination": "/local/guaraquecaba/index.html",
+      "source": "/local/guaraquecaba"
+    },
+    {
+      "destination": "/local/guaraquecaba/index.html",
+      "source": "/local/guaraquecaba/"
+    },
+    {
+      "destination": "/local/honorio-serpa/index.html",
+      "source": "/local/honorio-serpa"
+    },
+    {
+      "destination": "/local/honorio-serpa/index.html",
+      "source": "/local/honorio-serpa/"
+    },
+    {
+      "destination": "/local/ibema/index.html",
+      "source": "/local/ibema"
+    },
+    {
+      "destination": "/local/ibema/index.html",
+      "source": "/local/ibema/"
+    },
+    {
+      "destination": "/local/icaraima/index.html",
+      "source": "/local/icaraima"
+    },
+    {
+      "destination": "/local/icaraima/index.html",
+      "source": "/local/icaraima/"
+    },
+    {
+      "destination": "/local/iguaracu/index.html",
+      "source": "/local/iguaracu"
+    },
+    {
+      "destination": "/local/iguaracu/index.html",
+      "source": "/local/iguaracu/"
+    },
+    {
+      "destination": "/local/iguatu/index.html",
+      "source": "/local/iguatu"
+    },
+    {
+      "destination": "/local/iguatu/index.html",
+      "source": "/local/iguatu/"
+    },
+    {
+      "destination": "/local/imbau/index.html",
+      "source": "/local/imbau"
+    },
+    {
+      "destination": "/local/imbau/index.html",
+      "source": "/local/imbau/"
+    },
+    {
+      "destination": "/local/imbituva/index.html",
+      "source": "/local/imbituva"
+    },
+    {
+      "destination": "/local/imbituva/index.html",
+      "source": "/local/imbituva/"
+    },
+    {
+      "destination": "/local/inacio-martins/index.html",
+      "source": "/local/inacio-martins"
+    },
+    {
+      "destination": "/local/inacio-martins/index.html",
+      "source": "/local/inacio-martins/"
+    },
+    {
+      "destination": "/local/inaja/index.html",
+      "source": "/local/inaja"
+    },
+    {
+      "destination": "/local/inaja/index.html",
+      "source": "/local/inaja/"
+    },
+    {
+      "destination": "/local/indianopolis/index.html",
+      "source": "/local/indianopolis"
+    },
+    {
+      "destination": "/local/indianopolis/index.html",
+      "source": "/local/indianopolis/"
+    },
+    {
+      "destination": "/local/ipiranga/index.html",
+      "source": "/local/ipiranga"
+    },
+    {
+      "destination": "/local/ipiranga/index.html",
+      "source": "/local/ipiranga/"
+    },
+    {
+      "destination": "/local/iracema-do-oeste/index.html",
+      "source": "/local/iracema-do-oeste"
+    },
+    {
+      "destination": "/local/iracema-do-oeste/index.html",
+      "source": "/local/iracema-do-oeste/"
+    },
+    {
+      "destination": "/local/iretama/index.html",
+      "source": "/local/iretama"
+    },
+    {
+      "destination": "/local/iretama/index.html",
+      "source": "/local/iretama/"
+    },
+    {
+      "destination": "/local/itaguaje/index.html",
+      "source": "/local/itaguaje"
+    },
+    {
+      "destination": "/local/itaguaje/index.html",
+      "source": "/local/itaguaje/"
+    },
+    {
+      "destination": "/local/itaipulandia/index.html",
+      "source": "/local/itaipulandia"
+    },
+    {
+      "destination": "/local/itaipulandia/index.html",
+      "source": "/local/itaipulandia/"
+    },
+    {
+      "destination": "/local/itambaraca/index.html",
+      "source": "/local/itambaraca"
+    },
+    {
+      "destination": "/local/itambaraca/index.html",
+      "source": "/local/itambaraca/"
+    },
+    {
+      "destination": "/local/itambe/index.html",
+      "source": "/local/itambe"
+    },
+    {
+      "destination": "/local/itambe/index.html",
+      "source": "/local/itambe/"
+    },
+    {
+      "destination": "/local/ivate/index.html",
+      "source": "/local/ivate"
+    },
+    {
+      "destination": "/local/ivate/index.html",
+      "source": "/local/ivate/"
+    },
+    {
+      "destination": "/local/ivai/index.html",
+      "source": "/local/ivai"
+    },
+    {
+      "destination": "/local/ivai/index.html",
+      "source": "/local/ivai/"
+    },
+    {
+      "destination": "/local/ivaipora/index.html",
+      "source": "/local/ivaipora"
+    },
+    {
+      "destination": "/local/ivaipora/index.html",
+      "source": "/local/ivaipora/"
+    },
+    {
+      "destination": "/blog/consulta-espiritual-em-curitiba-como-funciona/index.html",
+      "source": "/blog/consulta-espiritual-em-curitiba-como-funciona"
+    },
+    {
+      "destination": "/blog/consulta-espiritual-em-curitiba-como-funciona/index.html",
+      "source": "/blog/consulta-espiritual-em-curitiba-como-funciona/"
+    },
+    {
+      "destination": "/blog/amarracao-amorosa-depoimentos-como-avaliar/index.html",
+      "source": "/blog/amarracao-amorosa-depoimentos-como-avaliar"
+    },
+    {
+      "destination": "/blog/amarracao-amorosa-depoimentos-como-avaliar/index.html",
+      "source": "/blog/amarracao-amorosa-depoimentos-como-avaliar/"
+    },
+    {
       "destination": "/spa.html",
       "source": "/(.*)"
     }

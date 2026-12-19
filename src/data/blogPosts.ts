@@ -2310,6 +2310,191 @@ export const BLOG_POSTS: BlogPost[] = [
         'Pelos canais oficiais — WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276 — com hora marcada, presencial na Rua Frei Orlando, 437, no Jardim Social, em Curitiba, ou online para todo o Brasil, sem promessa de resultado.',
       ],
     ],
+  },  {
+    slug: 'consulta-espiritual-em-curitiba-como-funciona',
+    title: 'Consulta espiritual em Curitiba: como funciona o atendimento',
+    description:
+      'Como funciona uma consulta espiritual em Curitiba: o que acontece na conversa, o papel dos búzios e das cartas, o que a consulta não pode garantir e como é o atendimento no Espaço Pai Laércio, no Jardim Social, presencial e online.',
+    datePublished: '2026-12-19',
+    cover: '/assets/blog/capa-consulta-espiritual-curitiba.svg',
+    coverAlt: 'Mesa de consulta com búzios sobre pano branco, velas vermelhas e brancas acesas, ervas, rosas vermelhas e caderno aberto — consulta espiritual em Curitiba, Espaço Pai Laércio',
+    sections: [
+      {
+        id: 'o-que-e-consulta-espiritual',
+        heading: 'O que é uma consulta espiritual',
+        paragraphs: [
+          'Quem pesquisa consulta espiritual em Curitiba geralmente está atravessando um momento difícil — no amor, na família ou na vida pessoal — e quer uma conversa de escuta e orientação antes de decidir os próximos passos.',
+          'A consulta espiritual é esse atendimento: uma conversa com hora marcada em que você conta a sua situação, faz as suas perguntas e recebe orientação dentro da tradição da casa. Não é uma sentença sobre o seu futuro nem uma promessa de resultado.',
+          'Neste texto, você entende como funciona a consulta, o que acontece durante o atendimento, o papel dos búzios e das cartas e como é o atendimento no Espaço Pai Laércio, em Curitiba.',
+        ],
+      },
+      {
+        id: 'como-funciona-na-pratica',
+        heading: 'Como funciona a consulta, na prática',
+        paragraphs: [
+          'O primeiro passo é o contato pelos canais oficiais e o agendamento com hora marcada. No dia combinado, você conta a sua situação com calma e apresenta as perguntas que preparou — anotar antes ajuda a não esquecer nada importante.',
+          'Durante a conversa, a orientação pode incluir búzios e cartas, conforme a condução do atendimento. Os temas são comentados um a um, e você pode perguntar de novo o que não ficou claro.',
+          'Ao final, nada é obrigatório: qualquer conversa sobre outro atendimento — como amarração amorosa, união de casais, reconciliação ou limpeza espiritual — só acontece se fizer sentido para você, com condições explicadas antes.',
+        ],
+        list: [
+          'Agendamento prévio pelos canais oficiais, com hora marcada.',
+          'Você conta a sua situação e apresenta as suas perguntas.',
+          'Búzios e cartas podem fazer parte da orientação, conforme a condução.',
+          'Nenhuma etapa seguinte é obrigatória ou automática.',
+        ],
+      },
+      {
+        id: 'o-que-a-consulta-nao-garante',
+        heading: 'O que uma consulta espiritual não pode garantir',
+        paragraphs: [
+          'Nenhuma consulta honesta pode garantir que uma pessoa volte, mude o que sente ou tome uma decisão específica. A vontade de outra pessoa não está à venda, e quem anuncia essa certeza está vendendo uma promessa, não um atendimento.',
+          'Também não existe consulta séria que entregue data e prazo certos para um acontecimento da sua vida. Desconfie de quem mistura orientação espiritual com garantia de resultado em poucos dias.',
+          'O que a consulta oferece é escuta, reflexão e orientação dentro da tradição da casa — um apoio para você organizar as ideias e decidir com mais clareza, sem substituir as suas próprias escolhas.',
+        ],
+      },
+      {
+        id: 'presencial-ou-online',
+        heading: 'Consulta presencial em Curitiba ou online: o que muda',
+        paragraphs: [
+          'A consulta presencial acontece no endereço da casa, com hora marcada, para quem está em Curitiba e na região metropolitana e prefere a conversa pessoalmente.',
+          'A consulta online atende quem está longe — no Paraná, em Santa Catarina, no Rio Grande do Sul, em Goiás, no Distrito Federal e em todo o Brasil — com a mesma escuta e a mesma condução; o que muda é apenas o canal da conversa.',
+          'Na hora de agendar, diga qual formato você prefere e quais temas quer conversar, para que o atendimento seja combinado do jeito que você espera.',
+        ],
+      },
+      {
+        id: 'como-e-o-atendimento',
+        heading: 'Como é o atendimento no Espaço Pai Laércio',
+        paragraphs: [
+          'O Espaço Pai Laércio — Centro Sagrado Coração de Jesus — fica na Rua Frei Orlando, 437, no Jardim Social, em Curitiba. O primeiro contato é pelos canais oficiais: WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276.',
+          'Os atendimentos divulgados neste site incluem amarração amorosa, união de casais, reconciliação de casais, limpeza espiritual e alta magia, além das consultas com búzios e cartas — sempre sem promessa de resultado, prazo ou retorno.',
+          'Qualquer valor é informado e explicado antes de qualquer pagamento. Este site não publica preços de consultas nem de trabalhos, porque cada situação é conversada no atendimento.',
+        ],
+      },
+      {
+        id: 'antes-de-agendar',
+        heading: 'Antes de agendar: cuidados simples',
+        paragraphs: [
+          'Confira se você está falando com os canais oficiais da casa e desconfie de perfis que usam o nome de casas conhecidas para pedir pagamentos apressados.',
+          'Você não precisa decidir nada sob pressão. Uma casa séria agenda com hora marcada, explica as condições antes e respeita o seu tempo de pensar.',
+          'Se o sofrimento estiver intenso, a orientação espiritual pode caminhar junto com apoio profissional de saúde. E quando houve violência, ameaças ou medo na relação, a prioridade é a sua segurança: procure ajuda especializada e os canais de proteção da sua cidade.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Como funciona uma consulta espiritual em Curitiba?',
+        'É uma conversa com hora marcada em que você conta a sua situação, faz as suas perguntas e recebe orientação, podendo incluir búzios e cartas conforme a condução do atendimento. No Espaço Pai Laércio, o agendamento é pelos canais oficiais — WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276.',
+      ],
+      [
+        'A consulta espiritual pode garantir que a pessoa volte?',
+        'Não. Nenhuma consulta pode garantir retorno, prazo ou mudança de sentimento de outra pessoa. A consulta oferece escuta e orientação, sem promessa de resultado.',
+      ],
+      [
+        'A consulta online tem a mesma condução da presencial?',
+        'Sim. A consulta online tem a mesma escuta e a mesma condução da presencial; o que muda é apenas o canal. Ela atende todo o Brasil, com hora marcada.',
+      ],
+      [
+        'O que devo levar ou preparar para a consulta?',
+        'Anote as suas perguntas antes, para não esquecer nada importante. Perguntas sobre o seu momento e as suas escolhas costumam render uma conversa mais útil do que pedidos de certeza sobre outra pessoa.',
+      ],
+      [
+        'Onde fica o Espaço Pai Laércio em Curitiba?',
+        'Na Rua Frei Orlando, 437, no Jardim Social, em Curitiba. O atendimento é com hora marcada, presencial ou online, pelos canais oficiais da casa.',
+      ],
+    ],
+  },
+  {
+    slug: 'amarracao-amorosa-depoimentos-como-avaliar',
+    title: 'Depoimentos sobre amarração amorosa: como avaliar o que você lê',
+    description:
+      'Por que depoimentos sobre amarração amorosa não provam resultado, como reconhecer relatos inventados e promessas de garantia, e o que observar de verdade antes de escolher um atendimento — orientação do Espaço Pai Laércio, em Curitiba.',
+    datePublished: '2026-12-19',
+    cover: '/assets/blog/capa-amarracao-depoimentos.svg',
+    coverAlt: 'Caderno aberto com anotações ao lado de vela vermelha acesa, rosas vermelhas, búzios e celular sobre mesa de madeira — como avaliar depoimentos sobre amarração amorosa, Espaço Pai Laércio em Curitiba',
+    sections: [
+      {
+        id: 'por-que-buscamos-depoimentos',
+        heading: 'Por que tanta gente procura depoimentos antes de decidir',
+        paragraphs: [
+          'Quem pesquisa depoimentos sobre amarração amorosa está, no fundo, procurando segurança: quer saber se outras pessoas passaram pelo mesmo sofrimento e se o atendimento que está considerando é sério.',
+          'Essa busca é compreensível — mas depoimento, sozinho, é a forma mais fraca de prova que existe na internet. Relatos podem ser inventados, copiados de outros sites ou escritos pela própria pessoa que vende o serviço.',
+          'Neste texto, a proposta é direta: entender por que este site não publica depoimentos como prova, como reconhecer relatos fabricados e o que observar de verdade antes de escolher um atendimento.',
+        ],
+      },
+      {
+        id: 'depoimento-nao-e-prova',
+        heading: 'Depoimento não é prova de resultado',
+        paragraphs: [
+          'Mesmo quando um relato é verdadeiro, ele conta a experiência de uma pessoa, numa situação específica — não garante que o mesmo aconteça com você. Relações dependem da vontade de duas pessoas, e nenhuma vontade alheia pode ser prometida.',
+          'Na prática, a maioria dos depoimentos publicados em sites de trabalhos amorosos não tem nome verificável, data ou qualquer forma de conferência. São textos de venda disfarçados de experiência real.',
+          'É por isso que o Espaço Pai Laércio não usa depoimentos para prometer retorno, prazo ou resultado — e desconfia de quem usa. A orientação da casa é a mesma deste site: escuta e orientação, sem garantia.',
+        ],
+      },
+      {
+        id: 'sinais-de-relato-inventado',
+        heading: 'Sinais de depoimento inventado ou promessa disfarçada',
+        paragraphs: [
+          'Alguns padrões se repetem nos relatos fabricados: todos contam final feliz em poucos dias, todos citam o mesmo prazo, nenhum menciona dúvida, espera ou dificuldade — como se fossem variações do mesmo texto.',
+          'Outro sinal é o depoimento colado à promessa: "voltou em 24 horas", "resultado garantido", "100% de sucesso". Quando o relato serve para vender certeza, ele deixou de ser relato e virou propaganda.',
+          'Também desconfie de páginas que só acumulam elogios e apagam qualquer pergunta crítica, e de perfis que mudam de nome e telefone a cada poucos meses.',
+        ],
+        list: [
+          'Relatos idênticos no enredo, sempre com final feliz em poucos dias.',
+          'Depoimento junto de promessa de prazo, garantia ou taxa de sucesso.',
+          'Nenhum nome, data ou contexto que permita conferir a história.',
+          'Pressa para pagar antes de qualquer conversa ou explicação.',
+        ],
+      },
+      {
+        id: 'o-que-observar-de-verdade',
+        heading: 'O que observar de verdade antes de escolher um atendimento',
+        paragraphs: [
+          'Observe a coerência da casa: endereço real e estável, canais oficiais consistentes, atendimento com hora marcada e explicações claras antes de qualquer pagamento.',
+          'Observe também o que a casa NÃO promete. Quem trabalha com seriedade diz, por escrito, que não há garantia de retorno, de prazo ou de resultado — porque sabe que a vontade de outra pessoa não está à venda.',
+          'E observe como você é tratada na primeira conversa: sem pressão, sem urgência fabricada e sem pedido de pagamento antes de entender a sua situação.',
+        ],
+      },
+      {
+        id: 'como-a-consulta-ajuda',
+        heading: 'Como a consulta ajuda mais do que qualquer depoimento',
+        paragraphs: [
+          'Em vez de decidir por relatos de desconhecidos, converse sobre a sua própria situação. Na consulta no Espaço Pai Laércio, você conta o seu momento e recebe orientação — podendo incluir búzios e cartas — sem que ninguém transforme a sua esperança em promessa.',
+          'Temas como amarração amorosa, união de casais, reconciliação e limpeza espiritual fazem parte dos atendimentos divulgados neste site, sempre sem garantia de resultado, prazo ou retorno.',
+          'O primeiro contato é pelos canais oficiais: WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276, com hora marcada — presencial na Rua Frei Orlando, 437, no Jardim Social, em Curitiba, ou online para todo o Brasil.',
+        ],
+      },
+      {
+        id: 'decidir-com-calma',
+        heading: 'Decidir com calma é a melhor proteção',
+        paragraphs: [
+          'Nenhuma decisão tomada no auge do sofrimento precisa ser imediata. Leia, pergunte, compare o que as casas prometem — e o que elas se recusam a prometer — e só então decida.',
+          'Se alguém condicionar o atendimento a um pagamento apressado, ou ameaçar que "depois será tarde", esse é, por si só, um motivo para recuar.',
+          'E lembre: se o sofrimento estiver intenso, apoio profissional de saúde pode caminhar junto com a orientação espiritual. Quando houve violência, ameaças ou medo na relação, a prioridade é a sua segurança.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Depoimentos provam que a amarração amorosa funciona?',
+        'Não. Depoimentos são relatos que não podem ser conferidos e, mesmo quando verdadeiros, contam a experiência de outra pessoa — não garantem retorno, prazo ou resultado para você. Nenhum atendimento sério promete esse tipo de garantia.',
+      ],
+      [
+        'Por que este site não publica depoimentos de clientes?',
+        'Porque relatos não verificáveis funcionam como propaganda disfarçada e costumam vir acompanhados de promessas que esta casa não faz. O Espaço Pai Laércio prefere explicar como o atendimento funciona e deixar a decisão para a conversa da consulta.',
+      ],
+      [
+        'Como reconheço um depoimento inventado?',
+        'Relatos com o mesmo enredo, final feliz em poucos dias, promessa de prazo ou de garantia, sem nome, data ou contexto conferível, são os sinais mais comuns de texto fabricado para vender.',
+      ],
+      [
+        'O que devo observar antes de escolher um atendimento?',
+        'Endereço e canais oficiais estáveis, agendamento com hora marcada, condições explicadas antes de qualquer pagamento e, principalmente, a ausência de promessa de retorno, prazo ou resultado garantido.',
+      ],
+      [
+        'Como converso com o Espaço Pai Laércio sobre o meu caso?',
+        'Pelos canais oficiais — WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276 — com hora marcada, presencial na Rua Frei Orlando, 437, no Jardim Social, em Curitiba, ou online para todo o Brasil, sem promessa de resultado.',
+      ],
+    ],
   },
 ];
 

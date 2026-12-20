@@ -2495,6 +2495,191 @@ export const BLOG_POSTS: BlogPost[] = [
         'Pelos canais oficiais — WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276 — com hora marcada, presencial na Rua Frei Orlando, 437, no Jardim Social, em Curitiba, ou online para todo o Brasil, sem promessa de resultado.',
       ],
     ],
+  },  {
+    slug: 'consulta-com-buzios-online-como-funciona',
+    title: 'Consulta com búzios online: como funciona o atendimento',
+    description:
+      'Como funciona a consulta com búzios online: o que acontece na conversa, como se preparar, o que os búzios não podem garantir e como é o atendimento no Espaço Pai Laércio, em Curitiba, presencial e online para todo o Brasil.',
+    datePublished: '2026-12-20',
+    cover: '/assets/blog/capa-buzios-online.svg',
+    coverAlt: 'Mesa de consulta com búzios sobre pano branco, velas vermelhas e brancas acesas e celular ao lado — consulta com búzios online, Espaço Pai Laércio',
+    sections: [
+      {
+        id: 'o-que-e-consulta-com-buzios',
+        heading: 'O que é a consulta com búzios',
+        paragraphs: [
+          'Quem pesquisa consulta com búzios online geralmente está longe de Curitiba ou prefere a conversa à distância, mas quer a mesma seriedade do atendimento presencial: escuta, orientação e respostas dentro da tradição da casa.',
+          'A consulta com búzios é um atendimento com hora marcada em que você conta a sua situação, faz as suas perguntas e recebe orientação a partir da leitura dos búzios, conduzida por quem tem experiência na tradição. Não é uma sentença sobre o futuro nem uma promessa de resultado.',
+          'Neste texto, você entende como funciona a versão online da consulta, o que muda e o que não muda em relação à presencial, como se preparar e quais cuidados tomar antes de agendar.',
+        ],
+      },
+      {
+        id: 'como-funciona-online',
+        heading: 'Como funciona a consulta com búzios online, na prática',
+        paragraphs: [
+          'O primeiro passo é o contato pelos canais oficiais da casa e o agendamento com hora marcada. No dia combinado, a conversa acontece por chamada, com o mesmo tempo e a mesma atenção do atendimento presencial.',
+          'Você conta a sua situação com calma e apresenta as perguntas que preparou. A leitura dos búzios é feita durante a conversa, e os temas são comentados um a um — você pode pedir para repetir o que não ficou claro.',
+          'Ao final, nada é obrigatório: qualquer conversa sobre outro atendimento — como amarração amorosa, união de casais, reconciliação ou limpeza espiritual — só acontece se fizer sentido para você, com condições explicadas antes.',
+        ],
+        list: [
+          'Agendamento prévio pelos canais oficiais, com hora marcada.',
+          'Conversa por chamada, com a mesma condução da consulta presencial.',
+          'Leitura dos búzios durante o atendimento, tema por tema.',
+          'Nenhuma etapa seguinte é obrigatória ou automática.',
+        ],
+      },
+      {
+        id: 'o-que-nao-muda-online',
+        heading: 'O que não muda na consulta online',
+        paragraphs: [
+          'A escuta é a mesma: você fala da sua situação sem pressa, faz as suas perguntas e recebe orientação dentro da tradição da casa. O canal muda; o cuidado, não.',
+          'Também não muda o que a consulta pode oferecer. Os búzios orientam sobre o seu momento e as suas escolhas — não entregam certezas sobre o que outra pessoa sente ou vai fazer.',
+          'Quem está em outro estado ou outro país recebe o mesmo atendimento de quem está em Curitiba: a distância não transforma a consulta em algo menor, nem autoriza promessas maiores.',
+        ],
+      },
+      {
+        id: 'como-se-preparar',
+        heading: 'Como se preparar para a consulta online',
+        paragraphs: [
+          'Escolha um lugar tranquilo, onde você possa falar sem interrupções e sem ser ouvida por quem não precisa saber da conversa. Privacidade ajuda você a falar com franqueza.',
+          'Anote as suas perguntas antes. Perguntas sobre o seu momento, os seus caminhos e as suas decisões rendem uma conversa mais útil do que pedidos de certeza sobre outra pessoa.',
+          'Teste a conexão e o aparelho um pouco antes do horário. Se algo falhar, avise pelos canais oficiais para remarcar — uma casa séria remaneja sem transformar isso em pressão.',
+        ],
+      },
+      {
+        id: 'o-que-os-buzios-nao-garantem',
+        heading: 'O que os búzios não podem garantir',
+        paragraphs: [
+          'Nenhuma leitura honesta pode garantir que uma pessoa volte, mude o que sente ou tome uma decisão específica. A vontade de outra pessoa não está à venda, e quem anuncia essa certeza está vendendo uma promessa, não um atendimento.',
+          'Também não existe consulta séria que entregue data e prazo certos para um acontecimento da sua vida. Desconfie de quem mistura búzios com garantia de resultado em poucos dias — principalmente online, onde golpistas se escondem atrás de perfis falsos.',
+          'O que a consulta oferece é escuta, reflexão e orientação — um apoio para você organizar as ideias e decidir com mais clareza, sem substituir as suas próprias escolhas.',
+        ],
+      },
+      {
+        id: 'antes-de-agendar',
+        heading: 'Antes de agendar: cuidados simples',
+        paragraphs: [
+          'Confira se você está falando com os canais oficiais da casa e desconfie de perfis que usam o nome de casas conhecidas para pedir pagamentos apressados. No Espaço Pai Laércio, o contato é pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276.',
+          'Você não precisa decidir nada sob pressão. Uma casa séria agenda com hora marcada, explica as condições antes e respeita o seu tempo de pensar.',
+          'Se o sofrimento estiver intenso, a orientação espiritual pode caminhar junto com apoio profissional de saúde. E quando houve violência, ameaças ou medo na relação, a prioridade é a sua segurança: procure ajuda especializada e os canais de proteção da sua cidade.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Como funciona a consulta com búzios online?',
+        'É uma conversa com hora marcada, por chamada, em que você conta a sua situação, faz as suas perguntas e recebe orientação a partir da leitura dos búzios. No Espaço Pai Laércio, o agendamento é pelos canais oficiais — WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276.',
+      ],
+      [
+        'A consulta com búzios online é diferente da presencial?',
+        'A condução é a mesma: mesma escuta, mesma leitura e mesmo tempo de conversa. O que muda é apenas o canal — a online atende quem está longe de Curitiba, em qualquer lugar do Brasil e do exterior.',
+      ],
+      [
+        'Os búzios podem garantir que a pessoa volte?',
+        'Não. Nenhuma leitura pode garantir retorno, prazo ou mudança de sentimento de outra pessoa. A consulta oferece escuta e orientação, sem promessa de resultado.',
+      ],
+      [
+        'Como me preparo para a consulta online?',
+        'Escolha um lugar tranquilo e privado, anote as suas perguntas antes e teste a conexão. Perguntas sobre o seu momento e as suas escolhas rendem uma conversa mais útil do que pedidos de certeza sobre outra pessoa.',
+      ],
+      [
+        'Onde fica o Espaço Pai Laércio?',
+        'Na Rua Frei Orlando, 437, no Jardim Social, em Curitiba. O atendimento é com hora marcada, presencial ou online, pelos canais oficiais da casa.',
+      ],
+    ],
+  },
+  {
+    slug: 'uniao-de-casais-online-como-funciona',
+    title: 'União de casais online: como funciona o atendimento à distância',
+    description:
+      'Como funciona a união de casais online: para quem é, o que acontece na conversa inicial, o que o atendimento não pode garantir e como é o atendimento no Espaço Pai Laércio, em Curitiba, presencial e online.',
+    datePublished: '2026-12-20',
+    cover: '/assets/blog/capa-uniao-online.svg',
+    coverAlt: 'Mãos segurando vela vermelha acesa sobre mesa com rosas vermelhas, búzios e caderno — união de casais online, Espaço Pai Laércio',
+    sections: [
+      {
+        id: 'o-que-e-uniao-de-casais',
+        heading: 'O que é a união de casais',
+        paragraphs: [
+          'Quem pesquisa união de casais online geralmente vive um relacionamento desgastado, uma distância que esfriou a relação ou uma separação recente — e quer entender, com calma, o que a orientação espiritual pode oferecer no seu caso.',
+          'A união de casais é um atendimento voltado ao relacionamento: uma conversa de escuta e orientação sobre o momento do casal, conduzida dentro da tradição da casa. Não é uma garantia de que a outra pessoa mude, volte ou sinta o que você espera.',
+          'Neste texto, você entende como funciona a versão online desse atendimento, o que acontece na conversa inicial e quais cuidados tomar antes de decidir qualquer coisa.',
+        ],
+      },
+      {
+        id: 'como-funciona-online',
+        heading: 'Como funciona a união de casais online, na prática',
+        paragraphs: [
+          'Tudo começa com uma consulta com hora marcada, pelos canais oficiais da casa. Nessa conversa, você conta a história do relacionamento, o que mudou e o que você busca — sem pressa e sem julgamento.',
+          'A partir dessa escuta, a orientação indica se faz sentido falar de união de casais no seu caso e como o atendimento é conduzido à distância. As condições são explicadas antes, e nenhuma etapa é obrigatória ou automática.',
+          'O atendimento online segue a mesma condução do presencial. Quem está em outra cidade, outro estado ou outro país recebe a mesma atenção de quem vem ao endereço da casa em Curitiba.',
+        ],
+        list: [
+          'Conversa inicial com hora marcada, pelos canais oficiais.',
+          'Você conta a história e o momento atual do relacionamento.',
+          'A orientação indica se a união de casais faz sentido no seu caso.',
+          'Condições explicadas antes; nenhuma etapa é obrigatória.',
+        ],
+      },
+      {
+        id: 'para-quem-faz-sentido',
+        heading: 'Para quem esse atendimento pode fazer sentido',
+        paragraphs: [
+          'Pode fazer sentido para quem vive um afastamento progressivo, brigas repetidas ou uma distância geográfica que esfriou a relação — e quer orientação antes de tomar decisões no impulso.',
+          'Também procura esse atendimento quem passou por uma separação e quer entender o próprio momento com calma, em vez de agir movido só pela saudade ou pela mágoa.',
+          'Não faz sentido quando existe violência, ameaça ou medo na relação. Nesses casos, a prioridade é a sua segurança: procure ajuda especializada e os canais de proteção da sua cidade antes de qualquer decisão sobre o relacionamento.',
+        ],
+      },
+      {
+        id: 'o-que-nao-pode-garantir',
+        heading: 'O que a união de casais não pode garantir',
+        paragraphs: [
+          'Nenhum atendimento honesto pode garantir que uma pessoa volte, mude o que sente ou permaneça em um relacionamento. Relacionamento envolve duas vontades, e a vontade de outra pessoa não está à venda.',
+          'Desconfie de quem anuncia união garantida em poucos dias, principalmente online. Quem trabalha com seriedade explica o que o atendimento é — escuta, orientação e condução dentro da tradição — sem vender certeza sobre o coração de outra pessoa.',
+          'O que você pode esperar é uma conversa clara sobre o seu momento e caminhos possíveis para as suas escolhas, com ou sem a outra pessoa.',
+        ],
+      },
+      {
+        id: 'diferenca-uniao-e-amarracao',
+        heading: 'União de casais e amarração amorosa: não são a mesma coisa',
+        paragraphs: [
+          'A união de casais parte de um relacionamento que existe ou existiu e busca orientação sobre o vínculo e o momento do casal. A amarração amorosa é outro atendimento, com outra condução e outra conversa inicial.',
+          'Na prática, quem decide qual caminho faz sentido é a consulta: é nela que a sua situação é ouvida e a orientação é dada. Chegar com o atendimento já escolhido, sem conversa, costuma gerar frustração.',
+          'Se você está em dúvida entre os dois, o passo certo é o mesmo: agendar a conversa inicial e contar a sua história com franqueza.',
+        ],
+      },
+      {
+        id: 'antes-de-decidir',
+        heading: 'Antes de decidir: cuidados simples',
+        paragraphs: [
+          'Confira se você está falando com os canais oficiais da casa e desconfie de perfis que usam o nome de casas conhecidas para pedir pagamentos apressados. No Espaço Pai Laércio, o contato é pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276.',
+          'Você não precisa decidir nada sob pressão. Uma casa séria agenda com hora marcada, explica as condições antes e respeita o seu tempo de pensar.',
+          'Se o sofrimento estiver intenso, a orientação espiritual pode caminhar junto com apoio profissional de saúde. Cuidar de você vem antes de qualquer decisão sobre o relacionamento.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Como funciona a união de casais online?',
+        'Começa com uma consulta com hora marcada, por chamada, em que você conta a história e o momento do relacionamento. A orientação indica se a união de casais faz sentido no seu caso e como o atendimento é conduzido à distância. O agendamento é pelos canais oficiais — WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276.',
+      ],
+      [
+        'A união de casais pode garantir que a pessoa volte?',
+        'Não. Nenhum atendimento pode garantir retorno, prazo ou mudança de sentimento de outra pessoa. O que a casa oferece é escuta e orientação, sem promessa de resultado.',
+      ],
+      [
+        'Qual a diferença entre união de casais e amarração amorosa?',
+        'São atendimentos diferentes, com conduções diferentes. A união de casais parte de um relacionamento que existe ou existiu; a amarração amorosa é outro caminho. A consulta inicial é onde a sua situação é ouvida e a orientação é dada.',
+      ],
+      [
+        'O atendimento online tem a mesma condução do presencial?',
+        'Sim. A conversa inicial e a condução são as mesmas; o que muda é apenas o canal. O atendimento online alcança todo o Brasil e o exterior, sempre com hora marcada.',
+      ],
+      [
+        'Onde fica o Espaço Pai Laércio?',
+        'Na Rua Frei Orlando, 437, no Jardim Social, em Curitiba. O atendimento é com hora marcada, presencial ou online, pelos canais oficiais da casa.',
+      ],
+    ],
   },
 ];
 

@@ -4925,6 +4925,342 @@
       "source": "/blog/amarracao-amorosa-depoimentos-como-avaliar/"
     },
     {
+      "destination": "/local/ivatuba/index.html",
+      "source": "/local/ivatuba"
+    },
+    {
+      "destination": "/local/ivatuba/index.html",
+      "source": "/local/ivatuba/"
+    },
+    {
+      "destination": "/local/jaboti/index.html",
+      "source": "/local/jaboti"
+    },
+    {
+      "destination": "/local/jaboti/index.html",
+      "source": "/local/jaboti/"
+    },
+    {
+      "destination": "/local/jaguapita/index.html",
+      "source": "/local/jaguapita"
+    },
+    {
+      "destination": "/local/jaguapita/index.html",
+      "source": "/local/jaguapita/"
+    },
+    {
+      "destination": "/local/jandaia-do-sul/index.html",
+      "source": "/local/jandaia-do-sul"
+    },
+    {
+      "destination": "/local/jandaia-do-sul/index.html",
+      "source": "/local/jandaia-do-sul/"
+    },
+    {
+      "destination": "/local/janiopolis/index.html",
+      "source": "/local/janiopolis"
+    },
+    {
+      "destination": "/local/janiopolis/index.html",
+      "source": "/local/janiopolis/"
+    },
+    {
+      "destination": "/local/japira/index.html",
+      "source": "/local/japira"
+    },
+    {
+      "destination": "/local/japira/index.html",
+      "source": "/local/japira/"
+    },
+    {
+      "destination": "/local/japura/index.html",
+      "source": "/local/japura"
+    },
+    {
+      "destination": "/local/japura/index.html",
+      "source": "/local/japura/"
+    },
+    {
+      "destination": "/local/jardim-alegre/index.html",
+      "source": "/local/jardim-alegre"
+    },
+    {
+      "destination": "/local/jardim-alegre/index.html",
+      "source": "/local/jardim-alegre/"
+    },
+    {
+      "destination": "/local/jardim-olinda/index.html",
+      "source": "/local/jardim-olinda"
+    },
+    {
+      "destination": "/local/jardim-olinda/index.html",
+      "source": "/local/jardim-olinda/"
+    },
+    {
+      "destination": "/local/jataizinho/index.html",
+      "source": "/local/jataizinho"
+    },
+    {
+      "destination": "/local/jataizinho/index.html",
+      "source": "/local/jataizinho/"
+    },
+    {
+      "destination": "/local/jesuitas/index.html",
+      "source": "/local/jesuitas"
+    },
+    {
+      "destination": "/local/jesuitas/index.html",
+      "source": "/local/jesuitas/"
+    },
+    {
+      "destination": "/local/joaquim-tavora/index.html",
+      "source": "/local/joaquim-tavora"
+    },
+    {
+      "destination": "/local/joaquim-tavora/index.html",
+      "source": "/local/joaquim-tavora/"
+    },
+    {
+      "destination": "/local/jundiai-do-sul/index.html",
+      "source": "/local/jundiai-do-sul"
+    },
+    {
+      "destination": "/local/jundiai-do-sul/index.html",
+      "source": "/local/jundiai-do-sul/"
+    },
+    {
+      "destination": "/local/juranda/index.html",
+      "source": "/local/juranda"
+    },
+    {
+      "destination": "/local/juranda/index.html",
+      "source": "/local/juranda/"
+    },
+    {
+      "destination": "/local/jussara/index.html",
+      "source": "/local/jussara"
+    },
+    {
+      "destination": "/local/jussara/index.html",
+      "source": "/local/jussara/"
+    },
+    {
+      "destination": "/local/kalore/index.html",
+      "source": "/local/kalore"
+    },
+    {
+      "destination": "/local/kalore/index.html",
+      "source": "/local/kalore/"
+    },
+    {
+      "destination": "/local/laranjal/index.html",
+      "source": "/local/laranjal"
+    },
+    {
+      "destination": "/local/laranjal/index.html",
+      "source": "/local/laranjal/"
+    },
+    {
+      "destination": "/local/leopolis/index.html",
+      "source": "/local/leopolis"
+    },
+    {
+      "destination": "/local/leopolis/index.html",
+      "source": "/local/leopolis/"
+    },
+    {
+      "destination": "/local/lidianopolis/index.html",
+      "source": "/local/lidianopolis"
+    },
+    {
+      "destination": "/local/lidianopolis/index.html",
+      "source": "/local/lidianopolis/"
+    },
+    {
+      "destination": "/local/lindoeste/index.html",
+      "source": "/local/lindoeste"
+    },
+    {
+      "destination": "/local/lindoeste/index.html",
+      "source": "/local/lindoeste/"
+    },
+    {
+      "destination": "/local/lobato/index.html",
+      "source": "/local/lobato"
+    },
+    {
+      "destination": "/local/lobato/index.html",
+      "source": "/local/lobato/"
+    },
+    {
+      "destination": "/local/luiziana/index.html",
+      "source": "/local/luiziana"
+    },
+    {
+      "destination": "/local/luiziana/index.html",
+      "source": "/local/luiziana/"
+    },
+    {
+      "destination": "/local/lunardelli/index.html",
+      "source": "/local/lunardelli"
+    },
+    {
+      "destination": "/local/lunardelli/index.html",
+      "source": "/local/lunardelli/"
+    },
+    {
+      "destination": "/local/lupionopolis/index.html",
+      "source": "/local/lupionopolis"
+    },
+    {
+      "destination": "/local/lupionopolis/index.html",
+      "source": "/local/lupionopolis/"
+    },
+    {
+      "destination": "/local/mallet/index.html",
+      "source": "/local/mallet"
+    },
+    {
+      "destination": "/local/mallet/index.html",
+      "source": "/local/mallet/"
+    },
+    {
+      "destination": "/local/mambore/index.html",
+      "source": "/local/mambore"
+    },
+    {
+      "destination": "/local/mambore/index.html",
+      "source": "/local/mambore/"
+    },
+    {
+      "destination": "/local/mandaguacu/index.html",
+      "source": "/local/mandaguacu"
+    },
+    {
+      "destination": "/local/mandaguacu/index.html",
+      "source": "/local/mandaguacu/"
+    },
+    {
+      "destination": "/local/mandaguari/index.html",
+      "source": "/local/mandaguari"
+    },
+    {
+      "destination": "/local/mandaguari/index.html",
+      "source": "/local/mandaguari/"
+    },
+    {
+      "destination": "/local/manfrinopolis/index.html",
+      "source": "/local/manfrinopolis"
+    },
+    {
+      "destination": "/local/manfrinopolis/index.html",
+      "source": "/local/manfrinopolis/"
+    },
+    {
+      "destination": "/local/mangueirinha/index.html",
+      "source": "/local/mangueirinha"
+    },
+    {
+      "destination": "/local/mangueirinha/index.html",
+      "source": "/local/mangueirinha/"
+    },
+    {
+      "destination": "/local/manoel-ribas/index.html",
+      "source": "/local/manoel-ribas"
+    },
+    {
+      "destination": "/local/manoel-ribas/index.html",
+      "source": "/local/manoel-ribas/"
+    },
+    {
+      "destination": "/local/maria-helena/index.html",
+      "source": "/local/maria-helena"
+    },
+    {
+      "destination": "/local/maria-helena/index.html",
+      "source": "/local/maria-helena/"
+    },
+    {
+      "destination": "/local/marialva/index.html",
+      "source": "/local/marialva"
+    },
+    {
+      "destination": "/local/marialva/index.html",
+      "source": "/local/marialva/"
+    },
+    {
+      "destination": "/local/marilandia-do-sul/index.html",
+      "source": "/local/marilandia-do-sul"
+    },
+    {
+      "destination": "/local/marilandia-do-sul/index.html",
+      "source": "/local/marilandia-do-sul/"
+    },
+    {
+      "destination": "/local/marilena/index.html",
+      "source": "/local/marilena"
+    },
+    {
+      "destination": "/local/marilena/index.html",
+      "source": "/local/marilena/"
+    },
+    {
+      "destination": "/local/mariluz/index.html",
+      "source": "/local/mariluz"
+    },
+    {
+      "destination": "/local/mariluz/index.html",
+      "source": "/local/mariluz/"
+    },
+    {
+      "destination": "/local/mariopolis/index.html",
+      "source": "/local/mariopolis"
+    },
+    {
+      "destination": "/local/mariopolis/index.html",
+      "source": "/local/mariopolis/"
+    },
+    {
+      "destination": "/local/maripa/index.html",
+      "source": "/local/maripa"
+    },
+    {
+      "destination": "/local/maripa/index.html",
+      "source": "/local/maripa/"
+    },
+    {
+      "destination": "/local/marmeleiro/index.html",
+      "source": "/local/marmeleiro"
+    },
+    {
+      "destination": "/local/marmeleiro/index.html",
+      "source": "/local/marmeleiro/"
+    },
+    {
+      "destination": "/local/marquinho/index.html",
+      "source": "/local/marquinho"
+    },
+    {
+      "destination": "/local/marquinho/index.html",
+      "source": "/local/marquinho/"
+    },
+    {
+      "destination": "/blog/consulta-com-buzios-online-como-funciona/index.html",
+      "source": "/blog/consulta-com-buzios-online-como-funciona"
+    },
+    {
+      "destination": "/blog/consulta-com-buzios-online-como-funciona/index.html",
+      "source": "/blog/consulta-com-buzios-online-como-funciona/"
+    },
+    {
+      "destination": "/blog/uniao-de-casais-online-como-funciona/index.html",
+      "source": "/blog/uniao-de-casais-online-como-funciona"
+    },
+    {
+      "destination": "/blog/uniao-de-casais-online-como-funciona/index.html",
+      "source": "/blog/uniao-de-casais-online-como-funciona/"
+    },
+    {
       "destination": "/spa.html",
       "source": "/(.*)"
     }

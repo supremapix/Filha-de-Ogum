@@ -2680,6 +2680,191 @@ export const BLOG_POSTS: BlogPost[] = [
         'Na Rua Frei Orlando, 437, no Jardim Social, em Curitiba. O atendimento é com hora marcada, presencial ou online, pelos canais oficiais da casa.',
       ],
     ],
+  },  {
+    slug: 'jogo-de-buzios-em-curitiba-como-funciona',
+    title: 'Jogo de búzios em Curitiba: como funciona a consulta presencial',
+    description:
+      'Como funciona o jogo de búzios em Curitiba: o que acontece na consulta presencial, como se preparar, o que os búzios não podem garantir e como é o atendimento no Espaço Pai Laércio, no Jardim Social, com hora marcada.',
+    datePublished: '2026-12-21',
+    cover: '/assets/blog/capa-buzios-presencial.svg',
+    coverAlt: 'Mesa de consulta com búzios sobre pano branco, velas vermelhas e brancas acesas e mãos da consultora ao lado — jogo de búzios em Curitiba, Espaço Pai Laércio',
+    sections: [
+      {
+        id: 'o-que-e-jogo-de-buzios',
+        heading: 'O que é o jogo de búzios',
+        paragraphs: [
+          'Quem pesquisa jogo de búzios em Curitiba geralmente quer uma conversa presencial, olho no olho, para entender melhor o próprio momento — no amor, na família ou nas decisões que estão pesando.',
+          'O jogo de búzios é a leitura feita a partir da queda dos búzios sobre a mesa, conduzida por quem tem experiência na tradição. A partir dessa leitura, você recebe orientação sobre os temas que trouxe. Não é uma sentença sobre o futuro nem uma promessa de resultado.',
+          'Neste texto, você entende como funciona a consulta presencial na casa, como se preparar, o que esperar da conversa e quais cuidados tomar antes de agendar.',
+        ],
+      },
+      {
+        id: 'como-funciona-presencial',
+        heading: 'Como funciona a consulta presencial, na prática',
+        paragraphs: [
+          'O atendimento é com hora marcada. Você chega ao endereço da casa, no Jardim Social, em Curitiba, e é recebida em um ambiente reservado, onde pode falar da sua situação sem pressa e sem ser ouvida por outras pessoas.',
+          'Você conta o que está vivendo e apresenta as suas perguntas. A leitura dos búzios é feita na sua frente, durante a conversa, e os temas são comentados um a um — você pode pedir para repetir o que não ficou claro.',
+          'Ao final, nada é obrigatório: qualquer conversa sobre outro atendimento — como amarração amorosa, união de casais, reconciliação ou limpeza espiritual — só acontece se fizer sentido para você, com condições explicadas antes.',
+        ],
+        list: [
+          'Agendamento prévio pelos canais oficiais, com hora marcada.',
+          'Conversa reservada, no endereço da casa, no Jardim Social.',
+          'Leitura dos búzios feita na sua frente, tema por tema.',
+          'Nenhuma etapa seguinte é obrigatória ou automática.',
+        ],
+      },
+      {
+        id: 'como-se-preparar-presencial',
+        heading: 'Como se preparar para a consulta presencial',
+        paragraphs: [
+          'Anote as suas perguntas antes de sair de casa. Perguntas sobre o seu momento, os seus caminhos e as suas decisões rendem uma conversa mais útil do que pedidos de certeza sobre o que outra pessoa sente ou vai fazer.',
+          'Chegue com alguns minutos de antecedência e com tempo livre depois: uma boa conversa não combina com pressa. Se algo mudar, avise pelos canais oficiais para remarcar — uma casa séria remaneja sem transformar isso em pressão.',
+          'Você não precisa levar nada além das suas perguntas. Se a casa pedir algum item específico para o seu caso, isso é explicado durante a própria consulta, com calma.',
+        ],
+      },
+      {
+        id: 'presencial-ou-online',
+        heading: 'Presencial ou online: qual escolher',
+        paragraphs: [
+          'Para quem está em Curitiba ou na região metropolitana, a consulta presencial tem o valor do encontro: a mesa, os búzios na sua frente e a conversa sem tela no meio. Muita gente prefere esse formato na primeira vez.',
+          'Para quem está longe, a consulta online segue a mesma condução — mesma escuta, mesma leitura e mesmo tempo de conversa. O canal muda; o cuidado, não.',
+          'Nos dois formatos, vale a mesma regra: a consulta orienta sobre o seu momento e as suas escolhas. Ela não entrega certezas sobre a vontade de outra pessoa.',
+        ],
+      },
+      {
+        id: 'o-que-os-buzios-nao-garantem',
+        heading: 'O que os búzios não podem garantir',
+        paragraphs: [
+          'Nenhuma leitura honesta pode garantir que uma pessoa volte, mude o que sente ou tome uma decisão específica. A vontade de outra pessoa não está à venda, e quem anuncia essa certeza está vendendo uma promessa, não um atendimento.',
+          'Também não existe consulta séria que entregue data e prazo certos para um acontecimento da sua vida. Desconfie de quem mistura jogo de búzios com garantia de resultado em poucos dias.',
+          'O que a consulta oferece é escuta, reflexão e orientação — um apoio para você organizar as ideias e decidir com mais clareza, sem substituir as suas próprias escolhas.',
+        ],
+      },
+      {
+        id: 'antes-de-agendar-presencial',
+        heading: 'Antes de agendar: cuidados simples',
+        paragraphs: [
+          'Confira se você está falando com os canais oficiais da casa e desconfie de perfis que usam o nome de casas conhecidas para pedir pagamentos apressados. No Espaço Pai Laércio, o contato é pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276.',
+          'Você não precisa decidir nada sob pressão. Uma casa séria agenda com hora marcada, explica as condições antes e respeita o seu tempo de pensar.',
+          'Se o sofrimento estiver intenso, a orientação espiritual pode caminhar junto com apoio profissional de saúde. E quando houve violência, ameaças ou medo na relação, a prioridade é a sua segurança: procure ajuda especializada e os canais de proteção da sua cidade.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Como funciona o jogo de búzios em Curitiba?',
+        'É uma consulta presencial com hora marcada: você conta a sua situação, faz as suas perguntas e recebe orientação a partir da leitura dos búzios, feita na sua frente. No Espaço Pai Laércio, o agendamento é pelos canais oficiais — WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276.',
+      ],
+      [
+        'Preciso levar alguma coisa para a consulta?',
+        'Não. Basta trazer as suas perguntas — de preferência anotadas. Se algum item fizer sentido para o seu caso, isso é explicado durante a própria consulta, com calma.',
+      ],
+      [
+        'Os búzios podem garantir que a pessoa volte?',
+        'Não. Nenhuma leitura pode garantir retorno, prazo ou mudança de sentimento de outra pessoa. A consulta oferece escuta e orientação, sem promessa de resultado.',
+      ],
+      [
+        'A consulta presencial é diferente da online?',
+        'A condução é a mesma: mesma escuta, mesma leitura e mesmo tempo de conversa. A presencial acontece no endereço da casa, no Jardim Social; a online atende quem está longe de Curitiba.',
+      ],
+      [
+        'Onde fica o Espaço Pai Laércio?',
+        'Na Rua Frei Orlando, 437, no Jardim Social, em Curitiba. O atendimento é com hora marcada, presencial ou online, pelos canais oficiais da casa.',
+      ],
+    ],
+  },
+  {
+    slug: 'reconciliacao-amorosa-como-funciona-o-atendimento',
+    title: 'Reconciliação amorosa: como funciona o atendimento',
+    description:
+      'Como funciona o atendimento de reconciliação amorosa: para quem faz sentido, o que acontece na conversa inicial, o que ele não pode garantir e como é o atendimento no Espaço Pai Laércio, em Curitiba, presencial e online.',
+    datePublished: '2026-12-21',
+    cover: '/assets/blog/capa-reconciliacao.svg',
+    coverAlt: 'Casal sentado no sofá de mãos dadas, vela branca acesa e rosas vermelhas sobre a mesa — reconciliação amorosa, Espaço Pai Laércio',
+    sections: [
+      {
+        id: 'o-que-e-reconciliacao',
+        heading: 'O que é a reconciliação amorosa',
+        paragraphs: [
+          'Quem pesquisa reconciliação amorosa geralmente passou por uma separação recente, um afastamento que não se resolveu ou uma relação que terminou com assuntos em aberto — e quer entender, com calma, o que a orientação espiritual pode oferecer no seu caso.',
+          'A reconciliação amorosa é um atendimento voltado a quem viveu um vínculo e busca orientação sobre esse momento: a história, o que se rompeu e o que ainda faz sentido para você. Não é uma garantia de que a outra pessoa volte, mude ou sinta o que você espera.',
+          'Neste texto, você entende como funciona esse atendimento, o que acontece na conversa inicial e quais cuidados tomar antes de decidir qualquer coisa.',
+        ],
+      },
+      {
+        id: 'como-funciona-reconciliacao',
+        heading: 'Como funciona o atendimento, na prática',
+        paragraphs: [
+          'Tudo começa com uma consulta com hora marcada, pelos canais oficiais da casa. Nessa conversa, você conta a história do relacionamento, como foi a separação e o que você busca — sem pressa e sem julgamento.',
+          'A partir dessa escuta, a orientação indica se faz sentido falar de reconciliação no seu caso e como o atendimento é conduzido, presencialmente em Curitiba ou online para quem está longe. As condições são explicadas antes, e nenhuma etapa é obrigatória ou automática.',
+          'Em muitos casos, a conversa inicial mostra que o primeiro cuidado é com você: organizar o que sente, entender o próprio momento e só depois decidir sobre qualquer caminho ligado à outra pessoa.',
+        ],
+        list: [
+          'Conversa inicial com hora marcada, pelos canais oficiais.',
+          'Você conta a história do relacionamento e da separação.',
+          'A orientação indica se a reconciliação faz sentido no seu caso.',
+          'Condições explicadas antes; nenhuma etapa é obrigatória.',
+        ],
+      },
+      {
+        id: 'para-quem-faz-sentido-reconciliacao',
+        heading: 'Para quem esse atendimento pode fazer sentido',
+        paragraphs: [
+          'Pode fazer sentido para quem vive uma separação recente com assuntos em aberto, um afastamento sem conversa final ou um vínculo que terminou no impulso — e quer orientação antes de agir movido só pela saudade ou pela mágoa.',
+          'Também procura esse atendimento quem quer entender se ainda existe caminho para o diálogo, com os pés no chão sobre o que depende da outra pessoa.',
+          'Não faz sentido quando existe violência, ameaça ou medo na relação. Nesses casos, a prioridade é a sua segurança: procure ajuda especializada e os canais de proteção da sua cidade antes de qualquer decisão sobre o relacionamento.',
+        ],
+      },
+      {
+        id: 'o-que-nao-pode-garantir-reconciliacao',
+        heading: 'O que a reconciliação não pode garantir',
+        paragraphs: [
+          'Nenhum atendimento honesto pode garantir que uma pessoa volte, retome o relacionamento ou mude o que sente. Reconciliação envolve duas vontades, e a vontade de outra pessoa não está à venda.',
+          'Desconfie de quem anuncia reconciliação garantida em poucos dias. Quem trabalha com seriedade explica o que o atendimento é — escuta, orientação e condução dentro da tradição — sem vender certeza sobre o coração de outra pessoa.',
+          'O que você pode esperar é uma conversa clara sobre o seu momento, sobre o que ainda é possível do seu lado e sobre caminhos para as suas escolhas, com ou sem a outra pessoa.',
+        ],
+      },
+      {
+        id: 'reconciliacao-uniao-amarracao',
+        heading: 'Reconciliação, união de casais e amarração: não são a mesma coisa',
+        paragraphs: [
+          'A reconciliação parte de um vínculo que se rompeu e busca orientação sobre esse rompimento. A união de casais é voltada a um relacionamento que existe ou está desgastado. A amarração amorosa é outro atendimento, com outra condução e outra conversa inicial.',
+          'Na prática, quem decide qual caminho faz sentido é a consulta: é nela que a sua situação é ouvida e a orientação é dada. Chegar com o atendimento já escolhido, sem conversa, costuma gerar frustração.',
+          'Se você está em dúvida entre os caminhos, o passo certo é o mesmo: agendar a conversa inicial e contar a sua história com franqueza.',
+        ],
+      },
+      {
+        id: 'antes-de-decidir-reconciliacao',
+        heading: 'Antes de decidir: cuidados simples',
+        paragraphs: [
+          'Confira se você está falando com os canais oficiais da casa e desconfie de perfis que usam o nome de casas conhecidas para pedir pagamentos apressados. No Espaço Pai Laércio, o contato é pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276.',
+          'Você não precisa decidir nada sob pressão. Uma casa séria agenda com hora marcada, explica as condições antes e respeita o seu tempo de pensar.',
+          'Se o sofrimento estiver intenso, a orientação espiritual pode caminhar junto com apoio profissional de saúde. Cuidar de você vem antes de qualquer decisão sobre o relacionamento.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Como funciona a reconciliação amorosa?',
+        'Começa com uma consulta com hora marcada, em que você conta a história do relacionamento e da separação. A orientação indica se a reconciliação faz sentido no seu caso e como o atendimento é conduzido. O agendamento é pelos canais oficiais — WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276.',
+      ],
+      [
+        'A reconciliação pode garantir que a pessoa volte?',
+        'Não. Nenhum atendimento pode garantir retorno, prazo ou mudança de sentimento de outra pessoa. O que a casa oferece é escuta e orientação, sem promessa de resultado.',
+      ],
+      [
+        'Qual a diferença entre reconciliação e união de casais?',
+        'A reconciliação parte de um vínculo que se rompeu; a união de casais é voltada a um relacionamento que existe ou está desgastado. São conduções diferentes, e a consulta inicial é onde a sua situação é ouvida e a orientação é dada.',
+      ],
+      [
+        'O atendimento pode ser online?',
+        'Sim. A conversa inicial e a condução são as mesmas do presencial; o que muda é apenas o canal. O atendimento online alcança todo o Brasil e o exterior, sempre com hora marcada.',
+      ],
+      [
+        'Onde fica o Espaço Pai Laércio?',
+        'Na Rua Frei Orlando, 437, no Jardim Social, em Curitiba. O atendimento é com hora marcada, presencial ou online, pelos canais oficiais da casa.',
+      ],
+    ],
   },
 ];
 

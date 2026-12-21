@@ -5261,6 +5261,358 @@
       "source": "/blog/uniao-de-casais-online-como-funciona/"
     },
     {
+      "destination": "/local/marumbi/index.html",
+      "source": "/local/marumbi"
+    },
+    {
+      "destination": "/local/marumbi/index.html",
+      "source": "/local/marumbi/"
+    },
+    {
+      "destination": "/local/matelandia/index.html",
+      "source": "/local/matelandia"
+    },
+    {
+      "destination": "/local/matelandia/index.html",
+      "source": "/local/matelandia/"
+    },
+    {
+      "destination": "/local/mato-rico/index.html",
+      "source": "/local/mato-rico"
+    },
+    {
+      "destination": "/local/mato-rico/index.html",
+      "source": "/local/mato-rico/"
+    },
+    {
+      "destination": "/local/maua-da-serra/index.html",
+      "source": "/local/maua-da-serra"
+    },
+    {
+      "destination": "/local/maua-da-serra/index.html",
+      "source": "/local/maua-da-serra/"
+    },
+    {
+      "destination": "/local/mercedes/index.html",
+      "source": "/local/mercedes"
+    },
+    {
+      "destination": "/local/mercedes/index.html",
+      "source": "/local/mercedes/"
+    },
+    {
+      "destination": "/local/mirador/index.html",
+      "source": "/local/mirador"
+    },
+    {
+      "destination": "/local/mirador/index.html",
+      "source": "/local/mirador/"
+    },
+    {
+      "destination": "/local/miraselva/index.html",
+      "source": "/local/miraselva"
+    },
+    {
+      "destination": "/local/miraselva/index.html",
+      "source": "/local/miraselva/"
+    },
+    {
+      "destination": "/local/missal/index.html",
+      "source": "/local/missal"
+    },
+    {
+      "destination": "/local/missal/index.html",
+      "source": "/local/missal/"
+    },
+    {
+      "destination": "/local/moreira-sales/index.html",
+      "source": "/local/moreira-sales"
+    },
+    {
+      "destination": "/local/moreira-sales/index.html",
+      "source": "/local/moreira-sales/"
+    },
+    {
+      "destination": "/local/morretes/index.html",
+      "source": "/local/morretes"
+    },
+    {
+      "destination": "/local/morretes/index.html",
+      "source": "/local/morretes/"
+    },
+    {
+      "destination": "/local/munhoz-de-mello/index.html",
+      "source": "/local/munhoz-de-mello"
+    },
+    {
+      "destination": "/local/munhoz-de-mello/index.html",
+      "source": "/local/munhoz-de-mello/"
+    },
+    {
+      "destination": "/local/nossa-senhora-das-gracas/index.html",
+      "source": "/local/nossa-senhora-das-gracas"
+    },
+    {
+      "destination": "/local/nossa-senhora-das-gracas/index.html",
+      "source": "/local/nossa-senhora-das-gracas/"
+    },
+    {
+      "destination": "/local/nova-alianca-do-ivai/index.html",
+      "source": "/local/nova-alianca-do-ivai"
+    },
+    {
+      "destination": "/local/nova-alianca-do-ivai/index.html",
+      "source": "/local/nova-alianca-do-ivai/"
+    },
+    {
+      "destination": "/local/nova-america-da-colina/index.html",
+      "source": "/local/nova-america-da-colina"
+    },
+    {
+      "destination": "/local/nova-america-da-colina/index.html",
+      "source": "/local/nova-america-da-colina/"
+    },
+    {
+      "destination": "/local/nova-aurora/index.html",
+      "source": "/local/nova-aurora"
+    },
+    {
+      "destination": "/local/nova-aurora/index.html",
+      "source": "/local/nova-aurora/"
+    },
+    {
+      "destination": "/local/nova-cantu/index.html",
+      "source": "/local/nova-cantu"
+    },
+    {
+      "destination": "/local/nova-cantu/index.html",
+      "source": "/local/nova-cantu/"
+    },
+    {
+      "destination": "/local/nova-esperanca-do-sudoeste/index.html",
+      "source": "/local/nova-esperanca-do-sudoeste"
+    },
+    {
+      "destination": "/local/nova-esperanca-do-sudoeste/index.html",
+      "source": "/local/nova-esperanca-do-sudoeste/"
+    },
+    {
+      "destination": "/local/nova-fatima/index.html",
+      "source": "/local/nova-fatima"
+    },
+    {
+      "destination": "/local/nova-fatima/index.html",
+      "source": "/local/nova-fatima/"
+    },
+    {
+      "destination": "/local/nova-laranjeiras/index.html",
+      "source": "/local/nova-laranjeiras"
+    },
+    {
+      "destination": "/local/nova-laranjeiras/index.html",
+      "source": "/local/nova-laranjeiras/"
+    },
+    {
+      "destination": "/local/nova-londrina/index.html",
+      "source": "/local/nova-londrina"
+    },
+    {
+      "destination": "/local/nova-londrina/index.html",
+      "source": "/local/nova-londrina/"
+    },
+    {
+      "destination": "/local/nova-olimpia/index.html",
+      "source": "/local/nova-olimpia"
+    },
+    {
+      "destination": "/local/nova-olimpia/index.html",
+      "source": "/local/nova-olimpia/"
+    },
+    {
+      "destination": "/local/nova-prata-do-iguacu/index.html",
+      "source": "/local/nova-prata-do-iguacu"
+    },
+    {
+      "destination": "/local/nova-prata-do-iguacu/index.html",
+      "source": "/local/nova-prata-do-iguacu/"
+    },
+    {
+      "destination": "/local/nova-santa-barbara/index.html",
+      "source": "/local/nova-santa-barbara"
+    },
+    {
+      "destination": "/local/nova-santa-barbara/index.html",
+      "source": "/local/nova-santa-barbara/"
+    },
+    {
+      "destination": "/local/nova-santa-rosa/index.html",
+      "source": "/local/nova-santa-rosa"
+    },
+    {
+      "destination": "/local/nova-santa-rosa/index.html",
+      "source": "/local/nova-santa-rosa/"
+    },
+    {
+      "destination": "/local/nova-tebas/index.html",
+      "source": "/local/nova-tebas"
+    },
+    {
+      "destination": "/local/nova-tebas/index.html",
+      "source": "/local/nova-tebas/"
+    },
+    {
+      "destination": "/local/novo-itacolomi/index.html",
+      "source": "/local/novo-itacolomi"
+    },
+    {
+      "destination": "/local/novo-itacolomi/index.html",
+      "source": "/local/novo-itacolomi/"
+    },
+    {
+      "destination": "/local/ortigueira/index.html",
+      "source": "/local/ortigueira"
+    },
+    {
+      "destination": "/local/ortigueira/index.html",
+      "source": "/local/ortigueira/"
+    },
+    {
+      "destination": "/local/ourizona/index.html",
+      "source": "/local/ourizona"
+    },
+    {
+      "destination": "/local/ourizona/index.html",
+      "source": "/local/ourizona/"
+    },
+    {
+      "destination": "/local/ouro-verde-do-oeste/index.html",
+      "source": "/local/ouro-verde-do-oeste"
+    },
+    {
+      "destination": "/local/ouro-verde-do-oeste/index.html",
+      "source": "/local/ouro-verde-do-oeste/"
+    },
+    {
+      "destination": "/local/paicandu/index.html",
+      "source": "/local/paicandu"
+    },
+    {
+      "destination": "/local/paicandu/index.html",
+      "source": "/local/paicandu/"
+    },
+    {
+      "destination": "/local/palmital/index.html",
+      "source": "/local/palmital"
+    },
+    {
+      "destination": "/local/palmital/index.html",
+      "source": "/local/palmital/"
+    },
+    {
+      "destination": "/local/palotina/index.html",
+      "source": "/local/palotina"
+    },
+    {
+      "destination": "/local/palotina/index.html",
+      "source": "/local/palotina/"
+    },
+    {
+      "destination": "/local/paraiso-do-norte/index.html",
+      "source": "/local/paraiso-do-norte"
+    },
+    {
+      "destination": "/local/paraiso-do-norte/index.html",
+      "source": "/local/paraiso-do-norte/"
+    },
+    {
+      "destination": "/local/paranacity/index.html",
+      "source": "/local/paranacity"
+    },
+    {
+      "destination": "/local/paranacity/index.html",
+      "source": "/local/paranacity/"
+    },
+    {
+      "destination": "/local/paranapoema/index.html",
+      "source": "/local/paranapoema"
+    },
+    {
+      "destination": "/local/paranapoema/index.html",
+      "source": "/local/paranapoema/"
+    },
+    {
+      "destination": "/local/pato-bragado/index.html",
+      "source": "/local/pato-bragado"
+    },
+    {
+      "destination": "/local/pato-bragado/index.html",
+      "source": "/local/pato-bragado/"
+    },
+    {
+      "destination": "/local/paula-freitas/index.html",
+      "source": "/local/paula-freitas"
+    },
+    {
+      "destination": "/local/paula-freitas/index.html",
+      "source": "/local/paula-freitas/"
+    },
+    {
+      "destination": "/local/paulo-frontin/index.html",
+      "source": "/local/paulo-frontin"
+    },
+    {
+      "destination": "/local/paulo-frontin/index.html",
+      "source": "/local/paulo-frontin/"
+    },
+    {
+      "destination": "/local/peabiru/index.html",
+      "source": "/local/peabiru"
+    },
+    {
+      "destination": "/local/peabiru/index.html",
+      "source": "/local/peabiru/"
+    },
+    {
+      "destination": "/local/perobal/index.html",
+      "source": "/local/perobal"
+    },
+    {
+      "destination": "/local/perobal/index.html",
+      "source": "/local/perobal/"
+    },
+    {
+      "destination": "/local/perola/index.html",
+      "source": "/local/perola"
+    },
+    {
+      "destination": "/local/perola/index.html",
+      "source": "/local/perola/"
+    },
+    {
+      "destination": "/local/perola-d'oeste/index.html",
+      "source": "/local/perola-d'oeste"
+    },
+    {
+      "destination": "/local/perola-d'oeste/index.html",
+      "source": "/local/perola-d'oeste/"
+    },
+    {
+      "destination": "/blog/jogo-de-buzios-em-curitiba-como-funciona/index.html",
+      "source": "/blog/jogo-de-buzios-em-curitiba-como-funciona"
+    },
+    {
+      "destination": "/blog/jogo-de-buzios-em-curitiba-como-funciona/index.html",
+      "source": "/blog/jogo-de-buzios-em-curitiba-como-funciona/"
+    },
+    {
+      "destination": "/blog/reconciliacao-amorosa-como-funciona-o-atendimento/index.html",
+      "source": "/blog/reconciliacao-amorosa-como-funciona-o-atendimento"
+    },
+    {
+      "destination": "/blog/reconciliacao-amorosa-como-funciona-o-atendimento/index.html",
+      "source": "/blog/reconciliacao-amorosa-como-funciona-o-atendimento/"
+    },
+    {
       "destination": "/spa.html",
       "source": "/(.*)"
     }

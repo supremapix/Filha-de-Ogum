@@ -2865,7 +2865,193 @@ export const BLOG_POSTS: BlogPost[] = [
         'Na Rua Frei Orlando, 437, no Jardim Social, em Curitiba. O atendimento é com hora marcada, presencial ou online, pelos canais oficiais da casa.',
       ],
     ],
+  },  {
+    slug: 'limpeza-espiritual-online-como-funciona',
+    title: 'Limpeza espiritual online: como funciona o atendimento',
+    description:
+      'Como funciona a limpeza espiritual online: para quem faz sentido, o que acontece na conversa inicial, como se preparar em casa, o que ela não pode garantir e como é o atendimento no Espaço Pai Laércio, em Curitiba, presencial e online.',
+    datePublished: '2026-12-22',
+    cover: '/assets/blog/capa-limpeza-online.svg',
+    coverAlt: 'Mesa com velas branca e vermelha acesas, tigela de sal grosso, ervas verdes e copo de água — limpeza espiritual online, Espaço Pai Laércio',
+    sections: [
+      {
+        id: 'o-que-e-limpeza-espiritual',
+        heading: 'O que é a limpeza espiritual',
+        paragraphs: [
+          'Quem pesquisa limpeza espiritual online geralmente está passando por uma fase pesada: cansaço que não passa, sensação de travamento, brigas repetidas ou um relacionamento que esfriou sem explicação clara. A limpeza espiritual é um atendimento de orientação e cuidado espiritual voltado a esse momento.',
+          'Ela não é um diagnóstico médico, não substitui tratamento de saúde e não é uma promessa de que tudo vai se resolver. É uma conversa estruturada, com leitura da sua situação e orientação sobre os próximos passos, dentro da tradição da casa.',
+          'Neste texto, você entende como funciona o atendimento online, como se preparar em casa, o que esperar da conversa e quais cuidados tomar antes de agendar.',
+        ],
+      },
+      {
+        id: 'como-funciona-online',
+        heading: 'Como funciona o atendimento online, na prática',
+        paragraphs: [
+          'O atendimento online acontece com hora marcada, por chamada, com a mesma condução do presencial: você conta o que está vivendo, apresenta as suas perguntas e recebe a orientação a partir da leitura feita durante a conversa.',
+          'A diferença é só o lugar: você participa de onde estiver, o que atende quem mora fora de Curitiba ou tem a rotina apertada. A casa atende online pessoas do Paraná, de Santa Catarina, do Rio Grande do Sul, de Goiás e do Distrito Federal, além do presencial em Curitiba.',
+          'Ao final, nada é obrigatório: qualquer conversa sobre outro atendimento — como amarração amorosa, união de casais ou reconciliação — só acontece se fizer sentido para você, com condições explicadas antes.',
+        ],
+        list: [
+          'Agendamento prévio pelos canais oficiais, com hora marcada.',
+          'Chamada reservada, com tempo para contar a sua situação sem pressa.',
+          'Leitura e orientação feitas durante a conversa, tema por tema.',
+          'Nenhuma etapa seguinte é obrigatória ou automática.',
+        ],
+      },
+      {
+        id: 'como-se-preparar-em-casa',
+        heading: 'Como se preparar em casa para o atendimento online',
+        paragraphs: [
+          'Escolha um lugar tranquilo, onde você possa falar sem ser ouvida. Fone de ouvido ajuda na privacidade e na qualidade da chamada. Tenha por perto papel e caneta para anotar o que for importante.',
+          'Anote antes as suas perguntas. Perguntas sobre o seu momento, os seus caminhos e as suas decisões rendem uma conversa mais útil do que pedidos de certeza sobre o que outra pessoa sente ou vai fazer.',
+          'Se a casa orientar algum cuidado simples para o seu caso — como um banho de ervas ou um momento de recolhimento — isso é explicado durante a própria conversa, com calma, e nunca como condição imposta às pressas.',
+        ],
+      },
+      {
+        id: 'para-quem-faz-sentido',
+        heading: 'Para quem a limpeza espiritual costuma fazer sentido',
+        paragraphs: [
+          'Ela costuma ser procurada por quem sente a vida travada sem um motivo claro, por quem saiu de um relacionamento difícil e quer reorganizar a própria energia, ou por quem vai começar uma fase nova e quer fazer isso com mais clareza.',
+          'Também é comum a procura depois de períodos de muito desgaste: mudanças, perdas, conflitos familiares ou de trabalho. Nesses casos, a conversa ajuda a separar o que é espiritual do que é prático — e muita coisa se resolve no prático, com decisão e tempo.',
+          'Se o que você vive envolve sintomas físicos ou sofrimento emocional intenso, o caminho inclui acompanhamento profissional de saúde. A orientação espiritual pode caminhar junto, nunca no lugar dele.',
+        ],
+      },
+      {
+        id: 'o-que-nao-pode-garantir',
+        heading: 'O que a limpeza espiritual não pode garantir',
+        paragraphs: [
+          'Nenhum atendimento espiritual pode garantir resultado, prazo ou mudança no sentimento e nas escolhas de outra pessoa. Desconfie de quem promete efeito imediato, retorno garantido ou solução definitiva — casa séria não trabalha com esse tipo de promessa.',
+          'O que a limpeza oferece é escuta, leitura do seu momento e orientação sobre como conduzir a sua parte. O restante depende das pessoas envolvidas, das escolhas de cada um e do tempo.',
+          'Você também não precisa aceitar pacotes, urgências inventadas ou pagamentos apressados para "não perder o efeito". Pressão para decidir na hora é sinal de alerta, não de seriedade.',
+        ],
+      },
+      {
+        id: 'antes-de-agendar-online',
+        heading: 'Antes de agendar: cuidados simples',
+        paragraphs: [
+          'Confira se você está falando com os canais oficiais da casa e desconfie de perfis que usam o nome de casas conhecidas para pedir pagamentos apressados. No Espaço Pai Laércio, o contato é pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276.',
+          'Você não precisa decidir nada sob pressão. Uma casa séria agenda com hora marcada, explica as condições antes e respeita o seu tempo de pensar.',
+          'Quando houve violência, ameaças ou medo na relação, a prioridade é a sua segurança: procure ajuda especializada e os canais de proteção da sua cidade.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Como funciona a limpeza espiritual online?',
+        'É um atendimento com hora marcada, por chamada: você conta a sua situação, faz as suas perguntas e recebe orientação a partir da leitura feita durante a conversa. No Espaço Pai Laércio, o agendamento é pelos canais oficiais — WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276.',
+      ],
+      [
+        'Preciso preparar alguma coisa em casa?',
+        'Só um lugar tranquilo, fone de ouvido e as suas perguntas anotadas. Se algum cuidado fizer sentido para o seu caso, isso é explicado durante a própria conversa, com calma.',
+      ],
+      [
+        'A limpeza espiritual pode garantir que minha vida destrave?',
+        'Não. Nenhum atendimento pode garantir resultado, prazo ou mudança nas escolhas de outra pessoa. A limpeza oferece escuta e orientação, sem promessa de resultado.',
+      ],
+      [
+        'O atendimento online é diferente do presencial?',
+        'A condução é a mesma: mesma escuta, mesma leitura e mesmo tempo de conversa. O presencial acontece no endereço da casa, no Jardim Social, em Curitiba; o online atende quem está longe.',
+      ],
+      [
+        'Onde fica o Espaço Pai Laércio?',
+        'Na Rua Frei Orlando, 437, no Jardim Social, em Curitiba. O atendimento é com hora marcada, presencial ou online, pelos canais oficiais da casa.',
+      ],
+    ],
   },
+  {
+    slug: 'reconciliacao-de-casais-online-como-funciona',
+    title: 'Reconciliação de casais online: como funciona o atendimento',
+    description:
+      'Como funciona a reconciliação de casais online: para quem faz sentido, o que acontece na conversa inicial, como se preparar, o que ela não pode garantir e como é o atendimento no Espaço Pai Laércio, em Curitiba, presencial e online.',
+    datePublished: '2026-12-22',
+    cover: '/assets/blog/capa-reconciliacao-online.svg',
+    coverAlt: 'Mãos com caderno e caneta sobre mesa de madeira, celular em chamada de vídeo, vela vermelha, rosas e búzios — reconciliação de casais online, Espaço Pai Laércio',
+    sections: [
+      {
+        id: 'o-que-e-reconciliacao-online',
+        heading: 'O que é a reconciliação de casais no atendimento online',
+        paragraphs: [
+          'Quem pesquisa reconciliação de casais online geralmente está longe da outra pessoa ou da cidade onde costumava buscar ajuda — e quer entender, com calma, se ainda existe caminho para o relacionamento.',
+          'A reconciliação, na orientação espiritual, é um atendimento para olhar a história do casal: o que aproximou, o que afastou, o que cada um carrega. Ela não apaga o que aconteceu nem decide pela outra pessoa.',
+          'Neste texto, você entende como funciona o atendimento online, como se preparar, o que esperar da conversa e quais cuidados tomar antes de agendar.',
+        ],
+      },
+      {
+        id: 'como-funciona-online',
+        heading: 'Como funciona o atendimento online, na prática',
+        paragraphs: [
+          'O atendimento é com hora marcada, por chamada, com a mesma condução do presencial. Você conta a história do relacionamento, explica o momento atual e apresenta as suas perguntas. A leitura é feita durante a conversa e os temas são comentados um a um.',
+          'Você pode participar de onde estiver: a casa atende online pessoas do Paraná, de Santa Catarina, do Rio Grande do Sul, de Goiás e do Distrito Federal, além do atendimento presencial em Curitiba.',
+          'Ao final, nada é obrigatório: qualquer conversa sobre outro atendimento — como amarração amorosa, união de casais ou limpeza espiritual — só acontece se fizer sentido para você, com condições explicadas antes.',
+        ],
+        list: [
+          'Agendamento prévio pelos canais oficiais, com hora marcada.',
+          'Chamada reservada, com tempo para contar a história sem pressa.',
+          'Leitura e orientação feitas durante a conversa, tema por tema.',
+          'Nenhuma etapa seguinte é obrigatória ou automática.',
+        ],
+      },
+      {
+        id: 'como-se-preparar-reconciliacao',
+        heading: 'Como se preparar para a conversa',
+        paragraphs: [
+          'Antes da chamada, organize a sua história: quando o relacionamento começou, o que mudou, quando houve o afastamento e o que você espera hoje. Isso ajuda a conversa a ir ao ponto, sem rodeios.',
+          'Anote as suas perguntas e escolha um lugar tranquilo, onde possa falar sem ser ouvida. Perguntas sobre o seu momento e as suas decisões rendem mais do que pedidos de certeza sobre o que a outra pessoa sente ou vai fazer.',
+          'Vá com disposição para ouvir também o que é difícil: uma orientação séria nem sempre confirma o que a gente quer ouvir, e é justamente aí que ela ajuda.',
+        ],
+      },
+      {
+        id: 'para-quem-faz-sentido',
+        heading: 'Para quem a reconciliação costuma fazer sentido',
+        paragraphs: [
+          'Ela costuma ser procurada por quem se separou há pouco tempo e ainda tem vínculo, por quem vive um afastamento dentro do próprio relacionamento ou por quem quer entender se vale a pena tentar de novo — e em que condições.',
+          'Também faz sentido para quem precisa encerrar um ciclo com clareza. Nem toda conversa de reconciliação termina em tentativa de volta: às vezes, o ganho é entender o que aconteceu e seguir em paz.',
+          'Se houve violência, ameaças ou medo na relação, reconciliação não é o caminho: a prioridade é a sua segurança, com ajuda especializada e os canais de proteção da sua cidade.',
+        ],
+      },
+      {
+        id: 'o-que-nao-pode-garantir',
+        heading: 'O que a reconciliação não pode garantir',
+        paragraphs: [
+          'Nenhum atendimento espiritual pode garantir que a outra pessoa volte, mude de sentimento ou faça uma escolha específica — nem em prazo curto, nem em prazo nenhum. Desconfie de quem promete retorno garantido.',
+          'O que a reconciliação oferece é leitura do momento, escuta e orientação sobre a sua parte: o que você pode fazer, o que não depende de você e o que precisa de tempo.',
+          'Você também não precisa aceitar urgências inventadas ou pagamentos apressados. Pressão para decidir na hora é sinal de alerta, não de seriedade.',
+        ],
+      },
+      {
+        id: 'antes-de-agendar-reconciliacao',
+        heading: 'Antes de agendar: cuidados simples',
+        paragraphs: [
+          'Confira se você está falando com os canais oficiais da casa e desconfie de perfis que usam o nome de casas conhecidas para pedir pagamentos apressados. No Espaço Pai Laércio, o contato é pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276.',
+          'Você não precisa decidir nada sob pressão. Uma casa séria agenda com hora marcada, explica as condições antes e respeita o seu tempo de pensar.',
+          'Se o sofrimento estiver intenso, a orientação espiritual pode caminhar junto com apoio profissional de saúde. Cuidar de você vem antes de qualquer decisão sobre o relacionamento.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Como funciona a reconciliação de casais online?',
+        'É um atendimento com hora marcada, por chamada: você conta a história do relacionamento, faz as suas perguntas e recebe orientação a partir da leitura feita durante a conversa. No Espaço Pai Laércio, o agendamento é pelos canais oficiais — WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276.',
+      ],
+      [
+        'A reconciliação garante que a pessoa volte?',
+        'Não. Nenhum atendimento pode garantir retorno, prazo ou mudança de sentimento de outra pessoa. A reconciliação oferece escuta e orientação, sem promessa de resultado.',
+      ],
+      [
+        'Preciso que a outra pessoa participe da conversa?',
+        'Não. O atendimento é com você: é a sua história, o seu momento e as suas decisões que são olhados na conversa.',
+      ],
+      [
+        'O atendimento online é diferente do presencial?',
+        'A condução é a mesma: mesma escuta, mesma leitura e mesmo tempo de conversa. O presencial acontece no endereço da casa, no Jardim Social, em Curitiba; o online atende quem está longe.',
+      ],
+      [
+        'Onde fica o Espaço Pai Laércio?',
+        'Na Rua Frei Orlando, 437, no Jardim Social, em Curitiba. O atendimento é com hora marcada, presencial ou online, pelos canais oficiais da casa.',
+      ],
+    ],
+  },
+
 ];
 
 export const BLOG_BASE_URL = 'https://www.amarracaoamorosacuritiba.shop/blog';

@@ -12,6 +12,8 @@ import { HUBS } from '../data/hubs';
 const RMC_IDS = new Set(['adrianopolis','agudos-do-sul','almirante-tamandare','araucaria','balsa-nova','bocaiuva-do-sul','campina-grande-do-sul','campo-do-tenente','campo-largo','campo-magro','cerro-azul','colombo','contenda','curitiba','doutor-ulysses','fazenda-rio-grande','itaperucu','lapa','mandirituba','pien','pinhais','piraquara','quatro-barras','quitandinha','rio-branco-do-sul','rio-negro','sao-jose-dos-pinhais','tijucas-do-sul','tunas-do-parana']);
 const STATE_NAMES: Record<string, string> = { PR: 'Paraná', SC: 'Santa Catarina', RS: 'Rio Grande do Sul', GO: 'Goiás', DF: 'Distrito Federal', SP: 'São Paulo', BA: 'Bahia', TO: 'Tocantins', RJ: 'Rio de Janeiro' };
 const siteUrl = 'https://www.amarracaoamorosacuritiba.shop';
+const STATE_IN: Record<string, string> = { PR: 'no', SC: 'em', RS: 'no', GO: 'em', DF: 'no', SP: 'em', BA: 'na', TO: 'no', RJ: 'no' };
+const STATE_OF: Record<string, string> = { PR: 'do', SC: 'de', RS: 'do', GO: 'de', DF: 'do', SP: 'de', BA: 'da', TO: 'do', RJ: 'do' };
 
 
 const LocationPage: React.FC = () => {
@@ -32,11 +34,14 @@ const LocationPage: React.FC = () => {
       ? 'O atendimento presencial fica em Curitiba, no Jardim Social, com hora marcada. Moradores de todos os bairros também podem fazer a consulta online.'
       : RMC_IDS.has(location.id)
         ? `${location.name} faz parte da Região Metropolitana de Curitiba. Quem está ${prep} ${location.name} pode ir até o Jardim Social com hora marcada ou fazer a consulta online.`
-        : `${location.name} fica ${location.state === 'DF' ? 'no' : 'em'} ${stateName}. Para quem está ${prep} ${location.name}, o caminho mais prático costuma ser a consulta online. O atendimento presencial é em Curitiba.`;
+        : `${location.name} fica ${STATE_IN[location.state || 'PR']} ${stateName}. Para quem está ${prep} ${location.name}, o caminho mais prático costuma ser a consulta online. O atendimento presencial é em Curitiba.`;
   const index = ALL_LOCATIONS.findIndex(loc => loc.id === location.id);
   const sameGroup = ALL_LOCATIONS.filter(loc => loc.type === location.type && loc.state === location.state && loc.id !== location.id && !loc.id.includes('('));
   const groupIndex = Math.max(0, sameGroup.findIndex(loc => ALL_LOCATIONS.indexOf(loc) > index));
-  const nearby = Array.from(new Set([...sameGroup.slice(groupIndex, groupIndex + 4), ...sameGroup.slice(Math.max(0, groupIndex - 4), groupIndex)])).slice(0, 8);
+  const isRmc = location.type === 'cidade' && RMC_IDS.has(location.id);
+  const rmcNearby = ALL_LOCATIONS.filter(loc => loc.type === 'cidade' && loc.state === 'PR' && RMC_IDS.has(loc.id) && loc.id !== location.id && loc.id !== 'curitiba').slice(0, 10);
+  const nearbyBase = Array.from(new Set([...sameGroup.slice(groupIndex, groupIndex + 4), ...sameGroup.slice(Math.max(0, groupIndex - 4), groupIndex)])).slice(0, 8);
+  const nearby = isRmc ? rmcNearby : nearbyBase;
   const pageUrl = `${siteUrl}/local/${location.id}`;
   const localSchema = {
     '@context': 'https://schema.org',
@@ -148,7 +153,7 @@ const LocationPage: React.FC = () => {
             {HUBS.map(hub => <li key={hub.slug}><Link className="inline-flex min-h-11 items-center text-red-800 underline" to={`/${hub.slug}`}>{hub.navLabel} {prep} {location.name}</Link></li>)}
           </ul>
           {nearby.length > 0 && <>
-            <h3 className="text-xl font-bold text-stone-800 mt-10 mb-3">{location.type === 'bairro' ? 'Outros bairros de Curitiba' : `Outras cidades ${location.state === 'DF' ? 'do' : 'de'} ${stateName}`}</h3>
+            <h3 className="text-xl font-bold text-stone-800 mt-10 mb-3">{location.type === 'bairro' ? 'Outros bairros de Curitiba' : isRmc ? 'Outras cidades da Região Metropolitana de Curitiba' : `Outras cidades ${STATE_OF[location.state || 'PR']} ${stateName}`}</h3>
             <ul className="flex flex-wrap gap-2">
               {nearby.map(loc => <li key={loc.id}><Link className="inline-flex min-h-11 items-center rounded-lg px-3 py-2 text-red-800 underline" to={`/local/${loc.id}`}>{loc.type === 'bairro' ? `Amarração amorosa no ${loc.name}` : `Amarração amorosa em ${loc.name}`}</Link></li>)}
             </ul>

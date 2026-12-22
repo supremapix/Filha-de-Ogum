@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import { EnhancedSEO } from '../components/EnhancedSEO';
+import { HUBS } from '../data/hubs';
 
 const url = 'https://www.amarracaoamorosacuritiba.shop/amarracao-amorosa';
 const title = 'Amarração amorosa em Curitiba: o que saber e como decidir';
@@ -47,6 +48,10 @@ export default function AmarracaoHub() {
       </ul>
       <p>Moradores de Curitiba e da região metropolitana podem usar os mesmos canais para confirmar as opções disponíveis. A orientação espiritual não substitui ajuda psicológica, médica ou especializada quando necessária.</p>
       <p><Link className="inline-flex min-h-11 items-center text-red-800 underline" to="/local/curitiba">Ver informações do atendimento em Curitiba</Link></p>
+    </section>
+    <section className="links-intro my-8" aria-labelledby="temas-amarracao">
+      <h2 id="temas-amarracao">Outras buscas sobre amor e orientação espiritual</h2>
+      <ul className="my-4 grid gap-2 sm:grid-cols-2">{HUBS.map(hub => <li key={hub.slug}><Link className="inline-flex min-h-11 items-center text-red-800 underline" to={'/'+hub.slug}>{hub.title}</Link></li>)}</ul>
     </section>
     <section id="perguntas-guia" className="mx-auto mb-8 max-w-[950px] scroll-mt-28" aria-labelledby="faq-amarracao">
       <h2 id="faq-amarracao" className="text-2xl font-bold mb-4">Perguntas frequentes</h2>

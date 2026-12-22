@@ -7,8 +7,9 @@ import { ReflectionQuiz } from './ReflectionQuiz';
 import { OfficialVideo } from './OfficialVideo';
 import { ShareActions } from './ShareActions';
 import { ContactCard } from './ContactCard';
+import { HUBS } from '../data/hubs';
 
-const navigation = [ ['/', 'Início'], ['/#servicos', 'Serviços'], ['/amarracao-amorosa', 'Guia amoroso'], ['/blog', 'Blog'], ['/#locais', 'Onde atendemos'], ['/#perguntas', 'Dúvidas'], ['/#contato', 'Contato'], ['/links', 'Canais oficiais'] ];
+const navigation = [ ['/', 'Início'], ['/servicos', 'Serviços'], ['/amarracao-amorosa', 'Guia amoroso'], ['/blog', 'Blog'], ['/#locais', 'Onde atendemos'], ['/#perguntas', 'Dúvidas'], ['/#contato', 'Contato'], ['/links', 'Canais oficiais'] ];
 export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [menuOpen, setMenuOpen] = useState(false);
   const menuButton = useRef<HTMLButtonElement>(null);
@@ -70,7 +71,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
             <p><MapPin aria-hidden="true" size={22} /> Rua Frei Orlando, 437<br />Jardim Social, Curitiba — PR</p>
             <p>Atendimento com hora marcada.<br />Confirme a disponibilidade pelo WhatsApp.</p>
             <nav aria-label="Navegação do rodapé">
-              <Link to="/#servicos">Ver serviços</Link>
+              <Link to="/servicos">Temas e serviços</Link>
               <Link to="/amarracao-amorosa">Guia de amarração amorosa</Link>
               <Link to="/blog">Blog</Link>
               <Link to="/#perguntas">Perguntas frequentes</Link>
@@ -80,6 +81,13 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
             </nav>
           </section>
         </div>
+        <nav aria-label="Temas mais procurados" className="footer-topics">
+          <h2>Temas mais procurados</h2>
+          <ul>
+            <li><Link to="/amarracao-amorosa">Amarração amorosa em Curitiba</Link></li>
+            {HUBS.map(hub => <li key={hub.slug}><Link to={`/${hub.slug}`}>{hub.navLabel}</Link></li>)}
+          </ul>
+        </nav>
         <div className="footer-bottom"><p>© 2026 Centro Sagrado Coração de Jesus · Pai Laércio.</p></div>
         <div className="suprema-credit"><div className="suprema-credit-pill"><span>Desenvolvido com <Heart aria-hidden="true" size={18} /> por</span><a href="https://supremasite.com.br" aria-label="Suprema Sites Express — desenvolvimento de sites"><strong>Suprema Sites Express</strong><img src="https://img.supremamidia.com/suprema-img.png" width="649" height="185" alt="Suprema Mídia" loading="lazy" /></a></div></div>
       </footer>

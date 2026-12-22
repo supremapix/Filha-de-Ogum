@@ -5,6 +5,7 @@ import { MapPin, Star, ShieldCheck, Zap, MessageCircle, ArrowRight } from 'lucid
 import { motion } from 'motion/react';
 import { FAQAccordion } from '../components/FAQAccordion';
 import { EnhancedSEO } from '../components/EnhancedSEO';
+import { HUBS } from '../data/hubs';
 
 import { ReflectionCard } from '../components/ReflectionCard';
 import { ServiceIllustrations } from '../components/ServiceIllustrations';
@@ -24,8 +25,8 @@ const Home: React.FC = () => {
   return (
     <div className="pb-20">
       <EnhancedSEO 
-        title="Amarração Amorosa em Curitiba, PR, SC, RS, GO e DF - Espaço Pai Laércio"
-        description="Especialista em Amarração Amorosa, Reconciliação de Casais e Alta Magia no Paraná, Santa Catarina, Rio Grande do Sul, Goiás e DF. Atendimento online e presencial em Curitiba."
+        title="Amarração Amorosa em Curitiba e online | Traga seu amor de volta - Espaço Pai Laércio"
+        description="Amarração amorosa em Curitiba com Pai Laércio: consulta sobre amor de volta, reconciliação, búzios e cartas no Jardim Social ou online para PR, SC, RS, GO, DF e todo o Brasil. Sem promessa de resultado."
         canonical="https://www.amarracaoamorosacuritiba.shop"
         state="PR"
       />
@@ -34,7 +35,7 @@ const Home: React.FC = () => {
         <div className="hero-inner">
           <div className="hero-copy">
             <p className="hero-eyebrow">Pai Laércio · Centro Sagrado Coração de Jesus</p>
-            <h1 id="hero-title">Fé, escuta e orientação <span>para o seu momento.</span></h1>
+            <h1 id="hero-title">Amarração amorosa em Curitiba <span>com fé, escuta e orientação.</span></h1>
             <p className="hero-description">Conheça o atendimento espiritual de Pai Laércio. Um espaço para conversar sobre suas dúvidas, compreender os serviços e decidir com calma.</p>
             <ul className="hero-service-list"><li>Consultas com búzios e cartas</li><li>Limpeza espiritual e trabalhos de amor</li></ul>
             <div className="hero-actions">
@@ -64,9 +65,22 @@ const Home: React.FC = () => {
             viewport={{ once: true }}
             className="text-3xl md:text-4xl font-black text-stone-900 uppercase tracking-tighter"
           >
-            Especialista em Amarração Amorosa e Reconciliação de Casais em <span className="text-red-600">Todo o Brasil</span>
+            Amarração amorosa e reconciliação de casais: Curitiba e <span className="text-red-600">online para todo o Brasil</span>
           </motion.h2>
           <div className="w-24 h-1 bg-red-600 mx-auto mt-4"></div>
+        </div>
+      </section>
+
+      {/* Temas mais procurados (leva 22/12/2026) */}
+      <section className="py-12 bg-white" aria-labelledby="temas-home">
+        <div className="max-w-7xl mx-auto px-4">
+          <h2 id="temas-home" className="text-2xl md:text-3xl font-bold text-stone-900 mb-3">Temas mais procurados</h2>
+          <p className="text-stone-600 mb-6 max-w-3xl">Respostas diretas para as buscas mais comuns de quem procura orientação espiritual para o amor em Curitiba e online.</p>
+          <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+            <li><Link className="block rounded-xl border border-stone-200 bg-stone-50 p-4 font-bold text-red-800 underline" to="/amarracao-amorosa">Amarração amorosa em Curitiba</Link></li>
+            {HUBS.map(hub => <li key={hub.slug}><Link className="block rounded-xl border border-stone-200 bg-stone-50 p-4 font-bold text-red-800 underline" to={`/${hub.slug}`}>{hub.navLabel}</Link></li>)}
+          </ul>
+          <p className="mt-4"><Link className="text-red-800 underline" to="/servicos">Ver todos os temas e serviços</Link></p>
         </div>
       </section>
 
@@ -95,13 +109,13 @@ const Home: React.FC = () => {
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-8">
           <div className="p-8 bg-stone-900 text-white rounded-3xl border border-stone-800">
-            <p className="text-lg leading-relaxed italic">
-              "Trabalho espiritual focado em fortalecer vínculos afetivos e aproximar duas pessoas com orientação especializada. Atendimento discreto e personalizado para quem busca reconciliação amorosa com Pai Laércio no Paraná e em todo o Brasil."
+            <p className="text-lg leading-relaxed">
+              Orientação espiritual para quem passa por um término, uma crise ou pensa em reconciliação. Atendimento com hora marcada, presencial no Jardim Social ou online, com valores combinados antes e sem promessa de resultado.
             </p>
           </div>
           <div className="p-8 bg-red-900 text-white rounded-3xl border border-red-800">
-            <p className="text-lg leading-relaxed italic">
-              "Método espiritual voltado para harmonização de relacionamentos e restauração de laços sentimentais. Ideal para quem deseja recuperar o amor com orientação espiritual no Espaço Pai Laércio."
+            <p className="text-lg leading-relaxed">
+              Na consulta, Pai Laércio escuta a sua história e, conforme a condução, usa búzios e cartas para organizar as perguntas. Se algum trabalho espiritual for indicado, ele é explicado antes, e você decide se quer seguir.
             </p>
           </div>
         </div>

@@ -5,6 +5,94 @@
       "source": "/"
     },
     {
+      "destination": "/servicos/index.html",
+      "source": "/servicos"
+    },
+    {
+      "destination": "/servicos/index.html",
+      "source": "/servicos/"
+    },
+    {
+      "destination": "/traga-seu-amor-de-volta/index.html",
+      "source": "/traga-seu-amor-de-volta"
+    },
+    {
+      "destination": "/traga-seu-amor-de-volta/index.html",
+      "source": "/traga-seu-amor-de-volta/"
+    },
+    {
+      "destination": "/feiticaria-do-amor/index.html",
+      "source": "/feiticaria-do-amor"
+    },
+    {
+      "destination": "/feiticaria-do-amor/index.html",
+      "source": "/feiticaria-do-amor/"
+    },
+    {
+      "destination": "/quero-meu-amor-de-volta/index.html",
+      "source": "/quero-meu-amor-de-volta"
+    },
+    {
+      "destination": "/quero-meu-amor-de-volta/index.html",
+      "source": "/quero-meu-amor-de-volta/"
+    },
+    {
+      "destination": "/trazer-a-pessoa-amada-de-volta/index.html",
+      "source": "/trazer-a-pessoa-amada-de-volta"
+    },
+    {
+      "destination": "/trazer-a-pessoa-amada-de-volta/index.html",
+      "source": "/trazer-a-pessoa-amada-de-volta/"
+    },
+    {
+      "destination": "/amarracao-amorosa-definitiva/index.html",
+      "source": "/amarracao-amorosa-definitiva"
+    },
+    {
+      "destination": "/amarracao-amorosa-definitiva/index.html",
+      "source": "/amarracao-amorosa-definitiva/"
+    },
+    {
+      "destination": "/magia-do-amor/index.html",
+      "source": "/magia-do-amor"
+    },
+    {
+      "destination": "/magia-do-amor/index.html",
+      "source": "/magia-do-amor/"
+    },
+    {
+      "destination": "/macumba-para-o-amor/index.html",
+      "source": "/macumba-para-o-amor"
+    },
+    {
+      "destination": "/macumba-para-o-amor/index.html",
+      "source": "/macumba-para-o-amor/"
+    },
+    {
+      "destination": "/adocamento-amoroso/index.html",
+      "source": "/adocamento-amoroso"
+    },
+    {
+      "destination": "/adocamento-amoroso/index.html",
+      "source": "/adocamento-amoroso/"
+    },
+    {
+      "destination": "/amarracao-amorosa-com-foto/index.html",
+      "source": "/amarracao-amorosa-com-foto"
+    },
+    {
+      "destination": "/amarracao-amorosa-com-foto/index.html",
+      "source": "/amarracao-amorosa-com-foto/"
+    },
+    {
+      "destination": "/cartomante-do-amor-curitiba/index.html",
+      "source": "/cartomante-do-amor-curitiba"
+    },
+    {
+      "destination": "/cartomante-do-amor-curitiba/index.html",
+      "source": "/cartomante-do-amor-curitiba/"
+    },
+    {
       "destination": "/links/index.html",
       "source": "/links"
     },

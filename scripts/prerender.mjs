@@ -20,4 +20,13 @@ try {
     fs.writeFileSync(`${directory}/index.html`, html);
     console.log(`Prerendered ${route}: visible content and metadata in HTML`);
   }
+  // Hubs de busca e página de temas (leva 22/12/2026). Lista separada para não conflitar com as levas diárias.
+  const HUB_ROUTES = ["/servicos", "/traga-seu-amor-de-volta", "/feiticaria-do-amor", "/quero-meu-amor-de-volta", "/trazer-a-pessoa-amada-de-volta", "/amarracao-amorosa-definitiva", "/magia-do-amor", "/macumba-para-o-amor", "/adocamento-amoroso", "/amarracao-amorosa-com-foto", "/cartomante-do-amor-curitiba"];
+  for (const route of HUB_ROUTES) {
+    const rendered = renderPage(route);
+    const html = template.replace('<!-- SEO_PLACEHOLDER -->', rendered.head).replace('<div id="root"></div>', () => `<div id="root">${rendered.body}</div>`);
+    fs.mkdirSync(`dist${route}`, { recursive: true });
+    fs.writeFileSync(`dist${route}/index.html`, html);
+    console.log(`Prerendered ${route}: visible content and metadata in HTML`);
+  }
 } finally { fs.rmSync(temporary, { recursive: true, force: true }); }

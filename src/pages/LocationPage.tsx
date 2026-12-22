@@ -5,6 +5,13 @@ import { EnhancedSEO } from '../components/EnhancedSEO';
 import { Heart, Star, Shield, MessageCircle, Phone } from 'lucide-react';
 import { motion } from 'motion/react';
 import { FAQAccordion } from '../components/FAQAccordion';
+import { Helmet } from 'react-helmet-async';
+import { HUBS } from '../data/hubs';
+
+// Região Metropolitana de Curitiba (29 municípios, lei complementar estadual).
+const RMC_IDS = new Set(['adrianopolis','agudos-do-sul','almirante-tamandare','araucaria','balsa-nova','bocaiuva-do-sul','campina-grande-do-sul','campo-do-tenente','campo-largo','campo-magro','cerro-azul','colombo','contenda','curitiba','doutor-ulysses','fazenda-rio-grande','itaperucu','lapa','mandirituba','pien','pinhais','piraquara','quatro-barras','quitandinha','rio-branco-do-sul','rio-negro','sao-jose-dos-pinhais','tijucas-do-sul','tunas-do-parana']);
+const STATE_NAMES: Record<string, string> = { PR: 'Paraná', SC: 'Santa Catarina', RS: 'Rio Grande do Sul', GO: 'Goiás', DF: 'Distrito Federal', SP: 'São Paulo', BA: 'Bahia', TO: 'Tocantins', RJ: 'Rio de Janeiro' };
+const siteUrl = 'https://www.amarracaoamorosacuritiba.shop';
 
 
 const LocationPage: React.FC = () => {
@@ -17,6 +24,42 @@ const LocationPage: React.FC = () => {
   if (!location) {
     return <Navigate to="/" />;
   }
+
+  const stateName = STATE_NAMES[location.state || 'PR'] || 'Paraná';
+  const regionText = location.type === 'bairro'
+    ? `${location.name} é um bairro de Curitiba, a mesma cidade do atendimento presencial no Jardim Social. Quem mora ${prep} ${location.name} pode marcar a consulta presencial ou fazer o atendimento online.`
+    : location.id === 'curitiba'
+      ? 'O atendimento presencial fica em Curitiba, no Jardim Social, com hora marcada. Moradores de todos os bairros também podem fazer a consulta online.'
+      : RMC_IDS.has(location.id)
+        ? `${location.name} faz parte da Região Metropolitana de Curitiba. Quem está ${prep} ${location.name} pode ir até o Jardim Social com hora marcada ou fazer a consulta online.`
+        : `${location.name} fica ${location.state === 'DF' ? 'no' : 'em'} ${stateName}. Para quem está ${prep} ${location.name}, o caminho mais prático costuma ser a consulta online. O atendimento presencial é em Curitiba.`;
+  const index = ALL_LOCATIONS.findIndex(loc => loc.id === location.id);
+  const sameGroup = ALL_LOCATIONS.filter(loc => loc.type === location.type && loc.state === location.state && loc.id !== location.id && !loc.id.includes('('));
+  const groupIndex = Math.max(0, sameGroup.findIndex(loc => ALL_LOCATIONS.indexOf(loc) > index));
+  const nearby = Array.from(new Set([...sameGroup.slice(groupIndex, groupIndex + 4), ...sameGroup.slice(Math.max(0, groupIndex - 4), groupIndex)])).slice(0, 8);
+  const pageUrl = `${siteUrl}/local/${location.id}`;
+  const localSchema = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Service',
+        '@id': `${pageUrl}#service`,
+        name: `Amarração amorosa e consulta espiritual ${prep} ${location.name}`,
+        serviceType: 'Consulta espiritual, amarração amorosa e orientação para o amor',
+        provider: { '@id': `${siteUrl}/#organization` },
+        areaServed: { '@type': location.type === 'bairro' ? 'Place' : 'City', name: location.type === 'bairro' ? `${location.name}, Curitiba - PR` : `${location.name} - ${location.state}` },
+        availableChannel: { '@type': 'ServiceChannel', name: location.type === 'bairro' || RMC_IDS.has(location.id) ? 'Presencial em Curitiba ou online' : 'Online', servicePhone: { '@type': 'ContactPoint', telephone: '+55-41-98467-9910', contactType: 'WhatsApp' } },
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Início', item: `${siteUrl}/` },
+          { '@type': 'ListItem', position: 2, name: 'Onde atendemos', item: `${siteUrl}/sitemap` },
+          { '@type': 'ListItem', position: 3, name: `Amarração Amorosa ${prep} ${location.name}`, item: pageUrl },
+        ],
+      },
+    ],
+  };
 
   const seoTexts = [
     { title: `Orientação espiritual para quem está ${prep} ${location.name}`, content: `O Espaço Pai Laércio oferece atendimento online para pessoas ${prep} ${location.name}. O atendimento presencial é realizado em Curitiba, na Rua Frei Orlando, 437, Jardim Social. Entre em contato para saber como funciona a consulta e esclarecer suas dúvidas.` },
@@ -33,12 +76,13 @@ const LocationPage: React.FC = () => {
   return (
     <div className="pb-20">
       <EnhancedSEO 
-        title={`Amarração Amorosa ${prep} ${location.name} - Espaço Pai Laércio`}
-        description={`Orientação espiritual para pessoas ${prep} ${location.name}: consulta online, custos, privacidade e dúvidas sobre reconciliação. Sede presencial em Curitiba, sem filial local anunciada.`}
+        title={`Amarração Amorosa ${prep} ${location.name} | Amor de volta e consulta - Espaço Pai Laércio`}
+        description={`Amarração amorosa ${prep} ${location.name}: consulta com Pai Laércio sobre amor de volta, reconciliação e feitiçaria do amor, sem promessa de resultado. Presencial em Curitiba ou online.`}
         canonical={`https://www.amarracaoamorosacuritiba.shop/local/${location.id}`}
         locationName={location.name}
         state={location.state}
       />
+      <Helmet><script type="application/ld+json">{JSON.stringify(localSchema)}</script></Helmet>
 
       {/* Hero — mesmo padrão visual da index (home-hero/impact-hero) */}
       <section className="home-hero impact-hero" aria-labelledby="local-title">
@@ -91,6 +135,24 @@ const LocationPage: React.FC = () => {
               </motion.article>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* Temas e região (leva 22/12/2026) */}
+      <section className="py-12 bg-white border-y border-stone-200" aria-labelledby="temas-local">
+        <div className="max-w-[1120px] mx-auto px-4">
+          <h2 id="temas-local" className="text-3xl font-bold text-stone-800 mb-4">Temas mais procurados {prep} {location.name}</h2>
+          <p className="text-stone-600 leading-relaxed mb-6 max-w-3xl">{regionText} Veja as respostas para as buscas mais comuns sobre amor e orientação espiritual:</p>
+          <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
+            <li><Link className="inline-flex min-h-11 items-center text-red-800 underline" to="/amarracao-amorosa">Amarração amorosa {prep} {location.name}</Link></li>
+            {HUBS.map(hub => <li key={hub.slug}><Link className="inline-flex min-h-11 items-center text-red-800 underline" to={`/${hub.slug}`}>{hub.navLabel} {prep} {location.name}</Link></li>)}
+          </ul>
+          {nearby.length > 0 && <>
+            <h3 className="text-xl font-bold text-stone-800 mt-10 mb-3">{location.type === 'bairro' ? 'Outros bairros de Curitiba' : `Outras cidades ${location.state === 'DF' ? 'do' : 'de'} ${stateName}`}</h3>
+            <ul className="flex flex-wrap gap-2">
+              {nearby.map(loc => <li key={loc.id}><Link className="inline-flex min-h-11 items-center rounded-lg px-3 py-2 text-red-800 underline" to={`/local/${loc.id}`}>{loc.type === 'bairro' ? `Amarração amorosa no ${loc.name}` : `Amarração amorosa em ${loc.name}`}</Link></li>)}
+            </ul>
+          </>}
         </div>
       </section>
 

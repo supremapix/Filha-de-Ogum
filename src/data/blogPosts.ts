@@ -3236,6 +3236,191 @@ export const BLOG_POSTS: BlogPost[] = [
         'Na Rua Frei Orlando, 437, no Jardim Social, em Curitiba. O atendimento é com hora marcada, presencial ou online, pelos canais oficiais da casa.',
       ],
     ],
+  },  {
+    slug: 'consulta-com-cartas-online-como-funciona',
+    title: 'Consulta com cartas online: como funciona o atendimento',
+    description:
+      'Como funciona a consulta com cartas online: o que acontece na chamada, como se preparar, quais perguntas rendem mais, o que a leitura não pode garantir e como é o atendimento no Espaço Pai Laércio, em Curitiba, presencial e online.',
+    datePublished: '2026-12-23',
+    cover: '/assets/blog/capa-cartas-online.svg',
+    coverAlt: 'Mesa de madeira com cartas de tarô espalhadas, celular em chamada de vídeo, vela acesa, búzios e caderno aberto — consulta com cartas online, Espaço Pai Laércio',
+    sections: [
+      {
+        id: 'o-que-e-consulta-com-cartas-online',
+        heading: 'O que é a consulta com cartas no atendimento online',
+        paragraphs: [
+          'Quem pesquisa consulta com cartas online geralmente quer orientação sem sair de casa: por distância, por rotina ou por preferir conversar de um lugar onde se sente à vontade.',
+          'Na consulta, as cartas são usadas como leitura do momento: ajudam a olhar a situação por outros ângulos, organizar o que está confuso e pensar os próximos passos. Elas não decidem por você nem substituem as suas escolhas.',
+          'Neste texto, você entende como funciona o atendimento online, como se preparar, que tipo de pergunta rende mais e quais cuidados tomar antes de agendar.',
+        ],
+      },
+      {
+        id: 'como-funciona-a-chamada',
+        heading: 'Como funciona a chamada, na prática',
+        paragraphs: [
+          'O atendimento é com hora marcada, por chamada, com a mesma condução do presencial. Você apresenta o tema que quer olhar — amor, família, trabalho ou um momento de decisão — e as cartas são tiradas e comentadas durante a conversa, uma a uma.',
+          'Você pode participar de onde estiver: a casa atende online pessoas do Paraná, de Santa Catarina, do Rio Grande do Sul, de Goiás e do Distrito Federal, além do atendimento presencial em Curitiba.',
+          'Ao final, nada é obrigatório: qualquer conversa sobre outro atendimento — como amarração amorosa, união de casais ou limpeza espiritual — só acontece se fizer sentido para você, com condições explicadas antes.',
+        ],
+        list: [
+          'Agendamento prévio pelos canais oficiais, com hora marcada.',
+          'Chamada reservada, com tempo para apresentar o tema sem pressa.',
+          'Cartas tiradas e comentadas durante a conversa, tema por tema.',
+          'Nenhuma etapa seguinte é obrigatória ou automática.',
+        ],
+      },
+      {
+        id: 'como-se-preparar-cartas-online',
+        heading: 'Como se preparar para a consulta',
+        paragraphs: [
+          'Antes da chamada, pense no tema principal que você quer olhar e anote as suas perguntas. Uma consulta rende mais quando você sabe o que quer entender, em vez de esperar que a leitura adivinhe.',
+          'Escolha um lugar tranquilo, onde possa falar sem ser ouvida, e deixe papel e caneta por perto para anotar o que fizer sentido.',
+          'Perguntas sobre o seu momento e as suas decisões — o que depende de você, o que precisa de tempo, o que observar — rendem mais do que pedidos de certeza sobre o que outra pessoa sente ou vai fazer.',
+        ],
+      },
+      {
+        id: 'para-quem-faz-sentido-cartas',
+        heading: 'Para quem a consulta com cartas costuma fazer sentido',
+        paragraphs: [
+          'Ela costuma ser procurada por quem está diante de uma decisão e quer outro olhar sobre a situação, por quem vive um momento confuso no relacionamento ou por quem quer entender melhor o próprio momento antes de agir.',
+          'Também faz sentido como primeiro contato com a casa: é uma conversa de escuta e orientação, sem compromisso com nenhum outro atendimento.',
+          'Se o sofrimento estiver intenso, a orientação espiritual pode caminhar junto com apoio profissional de saúde. Cuidar de você vem antes de qualquer decisão.',
+        ],
+      },
+      {
+        id: 'o-que-as-cartas-nao-garantem',
+        heading: 'O que a leitura de cartas não pode garantir',
+        paragraphs: [
+          'Nenhuma leitura de cartas pode garantir o futuro, dizer com certeza o que outra pessoa sente ou prometer que algo vai acontecer em um prazo. Desconfie de quem vende certeza.',
+          'O que a consulta oferece é leitura do momento, escuta e orientação sobre a sua parte: o que você pode fazer, o que não depende de você e o que precisa de tempo.',
+          'Você também não precisa aceitar urgências inventadas ou pagamentos apressados. Pressão para decidir na hora é sinal de alerta, não de seriedade.',
+        ],
+      },
+      {
+        id: 'antes-de-agendar-cartas-online',
+        heading: 'Antes de agendar: cuidados simples',
+        paragraphs: [
+          'Confira se você está falando com os canais oficiais da casa e desconfie de perfis que usam o nome de casas conhecidas para pedir pagamentos apressados. No Espaço Pai Laércio, o contato é pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276.',
+          'Você não precisa decidir nada sob pressão. Uma casa séria agenda com hora marcada, explica as condições antes e respeita o seu tempo de pensar.',
+          'Guarde as anotações da conversa e releia depois de alguns dias: muita orientação faz mais sentido com a cabeça fria.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Como funciona a consulta com cartas online?',
+        'É um atendimento com hora marcada, por chamada: você apresenta o tema que quer olhar, as cartas são tiradas e comentadas durante a conversa e você recebe orientação a partir da leitura. No Espaço Pai Laércio, o agendamento é pelos canais oficiais — WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276.',
+      ],
+      [
+        'As cartas mostram o futuro com certeza?',
+        'Não. A leitura olha o momento e as tendências da situação, mas não garante futuro, prazo nem o que outra pessoa sente ou vai fazer. Quem promete certeza está vendendo ilusão.',
+      ],
+      [
+        'Preciso preparar alguma pergunta antes?',
+        'Ajuda muito. Anote o tema principal e as perguntas que você quer fazer: a consulta rende mais quando você sabe o que quer entender.',
+      ],
+      [
+        'O atendimento online é diferente do presencial?',
+        'A condução é a mesma: mesma escuta, mesma leitura e mesmo tempo de conversa. O presencial acontece no endereço da casa, no Jardim Social, em Curitiba; o online atende quem está longe.',
+      ],
+      [
+        'Onde fica o Espaço Pai Laércio?',
+        'Na Rua Frei Orlando, 437, no Jardim Social, em Curitiba. O atendimento é com hora marcada, presencial ou online, pelos canais oficiais da casa.',
+      ],
+    ],
+  },
+  {
+    slug: 'amarracao-amorosa-em-curitiba-guia-completo-do-atendimento',
+    title: 'Amarração amorosa em Curitiba: guia completo do atendimento',
+    description:
+      'Guia completo da amarração amorosa em Curitiba: o que é, como funciona o atendimento presencial e online, como se preparar, o que ela não pode garantir, cuidados antes de contratar e como é o atendimento no Espaço Pai Laércio, no Jardim Social.',
+    datePublished: '2026-12-23',
+    cover: '/assets/blog/capa-curitiba-guia.svg',
+    coverAlt: 'Altar com velas vermelhas acesas, rosas vermelhas, búzios e ervas, com foto emoldurada do Jardim Botânico de Curitiba ao fundo — amarração amorosa em Curitiba, Espaço Pai Laércio',
+    sections: [
+      {
+        id: 'o-que-e-amarracao-curitiba',
+        heading: 'O que é a amarração amorosa, sem rodeios',
+        paragraphs: [
+          'A amarração amorosa é um atendimento espiritual procurado por quem quer cuidar de um vínculo afetivo: reaproximar, fortalecer ou entender um relacionamento que importa.',
+          'Em Curitiba, a procura costuma vir de quem já tentou conversar, já esperou e quer uma orientação antes de decidir os próximos passos. A amarração não substitui conversa, respeito nem as decisões de cada pessoa.',
+          'Neste guia, você entende como funciona o atendimento presencial e online, como se preparar, o que a amarração não pode garantir e quais cuidados tomar antes de contratar qualquer casa.',
+        ],
+      },
+      {
+        id: 'como-funciona-atendimento-curitiba',
+        heading: 'Como funciona o atendimento em Curitiba',
+        paragraphs: [
+          'Tudo começa com uma conversa inicial, com hora marcada: você conta a história do relacionamento, explica o momento atual e apresenta as suas perguntas. A partir dessa escuta, é indicada a orientação que faz sentido para o seu caso — que pode ou não incluir um trabalho de amarração.',
+          'O atendimento presencial acontece no endereço da casa, no Jardim Social, em Curitiba. Quem está longe pode fazer a mesma conversa online: a casa atende pessoas do Paraná, de Santa Catarina, do Rio Grande do Sul, de Goiás e do Distrito Federal.',
+          'Nenhuma etapa é obrigatória ou automática: condições, o que será feito e o que não será feito são explicados antes, para você decidir com calma.',
+        ],
+        list: [
+          'Conversa inicial com hora marcada, presencial ou online.',
+          'Escuta da história e leitura do momento do casal.',
+          'Indicação honesta do que faz sentido — inclusive quando é não fazer nada.',
+          'Condições explicadas antes de qualquer decisão sua.',
+        ],
+      },
+      {
+        id: 'como-se-preparar-guia',
+        heading: 'Como se preparar para a primeira conversa',
+        paragraphs: [
+          'Organize a sua história antes: quando o relacionamento começou, o que mudou, quando houve o afastamento e o que você espera hoje. Isso ajuda a conversa a ir ao ponto, sem rodeios.',
+          'Anote as suas perguntas e vá com disposição para ouvir também o que é difícil: uma orientação séria nem sempre confirma o que a gente quer ouvir, e é justamente aí que ela ajuda.',
+          'Evite decidir no impulso dos dias mais difíceis. Um atendimento sério continua disponível depois que você pensar — quem tem pressa de fechar é quem quer o seu pagamento, não o seu bem.',
+        ],
+      },
+      {
+        id: 'para-quem-faz-sentido-guia',
+        heading: 'Para quem a amarração costuma fazer sentido',
+        paragraphs: [
+          'Ela costuma ser procurada por quem se separou há pouco tempo e ainda tem vínculo, por quem vive um afastamento dentro do próprio relacionamento ou por quem quer fortalecer uma união que sente ameaçada.',
+          'Também faz sentido para quem quer, antes de tudo, entender o momento: nem toda conversa termina em trabalho espiritual — às vezes, o ganho é clareza para decidir.',
+          'Se houve violência, ameaças ou medo na relação, amarração não é o caminho: a prioridade é a sua segurança, com ajuda especializada e os canais de proteção da sua cidade.',
+        ],
+      },
+      {
+        id: 'o-que-nao-pode-garantir-guia',
+        heading: 'O que a amarração amorosa não pode garantir',
+        paragraphs: [
+          'Nenhum atendimento espiritual pode garantir que a outra pessoa volte, mude de sentimento ou faça uma escolha específica — nem em prazo curto, nem em prazo nenhum. Desconfie de quem promete retorno garantido, resultado em dias ou certeza absoluta.',
+          'O que o atendimento oferece é escuta, leitura do momento e orientação sobre a sua parte: o que você pode fazer, o que não depende de você e o que precisa de tempo.',
+          'Também não aceite urgências inventadas, valores que mudam a cada conversa ou pagamentos apressados para perfis desconhecidos. Pressão é sinal de alerta, não de seriedade.',
+        ],
+      },
+      {
+        id: 'antes-de-contratar-curitiba',
+        heading: 'Antes de contratar em Curitiba: cuidados simples',
+        paragraphs: [
+          'Confira se você está falando com os canais oficiais da casa e desconfie de perfis que usam o nome de casas conhecidas. No Espaço Pai Laércio, o contato é pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276, e o endereço é a Rua Frei Orlando, 437, no Jardim Social, em Curitiba.',
+          'Pergunte antes: o que será feito, o que não será feito, quais as condições e o que acontece se você desistir. Casa séria responde sem enrolar.',
+          'Se o sofrimento estiver intenso, a orientação espiritual pode caminhar junto com apoio profissional de saúde. Cuidar de você vem antes de qualquer decisão sobre o relacionamento.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Como funciona a amarração amorosa em Curitiba?',
+        'Começa com uma conversa inicial com hora marcada, presencial no Jardim Social ou online: você conta a história do relacionamento, recebe a leitura do momento e a indicação do que faz sentido para o seu caso, com condições explicadas antes. O agendamento é pelos canais oficiais do Espaço Pai Laércio — WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276.',
+      ],
+      [
+        'A amarração amorosa garante que a pessoa volte?',
+        'Não. Nenhum atendimento pode garantir retorno, prazo ou mudança de sentimento de outra pessoa. Quem promete resultado garantido está vendendo ilusão.',
+      ],
+      [
+        'Posso fazer o atendimento online morando fora de Curitiba?',
+        'Sim. A conversa inicial e a orientação acontecem por chamada, com a mesma condução do presencial, para quem está no Paraná, em Santa Catarina, no Rio Grande do Sul, em Goiás e no Distrito Federal.',
+      ],
+      [
+        'Preciso decidir na primeira conversa?',
+        'Não. Você ouve a orientação, entende as condições e decide com calma. Pressão para fechar na hora é sinal de alerta.',
+      ],
+      [
+        'Onde fica o Espaço Pai Laércio?',
+        'Na Rua Frei Orlando, 437, no Jardim Social, em Curitiba. O atendimento é com hora marcada, presencial ou online, pelos canais oficiais da casa.',
+      ],
+    ],
   },
 ];
 

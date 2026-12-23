@@ -6373,6 +6373,22 @@
       "source": "/blog/amarracao-amorosa-para-casais-como-funciona/"
     },
     {
+      "destination": "/blog/consulta-com-cartas-online-como-funciona/index.html",
+      "source": "/blog/consulta-com-cartas-online-como-funciona"
+    },
+    {
+      "destination": "/blog/consulta-com-cartas-online-como-funciona/index.html",
+      "source": "/blog/consulta-com-cartas-online-como-funciona/"
+    },
+    {
+      "destination": "/blog/amarracao-amorosa-em-curitiba-guia-completo-do-atendimento/index.html",
+      "source": "/blog/amarracao-amorosa-em-curitiba-guia-completo-do-atendimento"
+    },
+    {
+      "destination": "/blog/amarracao-amorosa-em-curitiba-guia-completo-do-atendimento/index.html",
+      "source": "/blog/amarracao-amorosa-em-curitiba-guia-completo-do-atendimento/"
+    },
+    {
       "destination": "/spa.html",
       "source": "/(.*)"
     }

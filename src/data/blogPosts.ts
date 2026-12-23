@@ -3051,7 +3051,192 @@ export const BLOG_POSTS: BlogPost[] = [
       ],
     ],
   },
-
+  {
+    slug: 'consulta-espiritual-presencial-em-curitiba-como-funciona',
+    title: 'Consulta espiritual presencial em Curitiba: como funciona o atendimento',
+    description:
+      'Como funciona a consulta espiritual presencial em Curitiba: o que acontece no atendimento com hora marcada no Jardim Social, como se preparar, o que a consulta não pode garantir e como agendar no Espaço Pai Laércio.',
+    datePublished: '2026-12-23',
+    cover: '/assets/blog/capa-consulta-presencial.svg',
+    coverAlt: 'Consulta espiritual presencial em mesa com búzios, cartas e velas vermelha e branca acesas — Espaço Pai Laércio, em Curitiba',
+    sections: [
+      {
+        id: 'o-que-e-consulta-presencial',
+        heading: 'O que é a consulta espiritual presencial',
+        paragraphs: [
+          'Quem pesquisa consulta espiritual presencial em Curitiba geralmente quer conversar pessoalmente, sem tela no meio, sobre um momento difícil — no amor, na família ou nas decisões que estão pesando.',
+          'A consulta presencial é esse encontro com hora marcada na casa, no Jardim Social: você conta a sua situação, faz as suas perguntas e recebe orientação a partir da leitura feita durante a conversa, dentro da tradição da casa. Não é uma sentença sobre o futuro nem uma promessa de resultado.',
+          'Neste texto, você entende como funciona o atendimento presencial, como se preparar, o que esperar da conversa e quais cuidados tomar antes de agendar.',
+        ],
+      },
+      {
+        id: 'como-funciona-presencial',
+        heading: 'Como funciona o atendimento presencial, na prática',
+        paragraphs: [
+          'O atendimento é com hora marcada. Você chega ao endereço da casa, na Rua Frei Orlando, 437, no Jardim Social, e é recebida em um ambiente reservado, onde pode falar da sua situação sem pressa e sem ser ouvida por outras pessoas.',
+          'Você conta o que está vivendo e apresenta as suas perguntas. A leitura — com búzios ou cartas, conforme a condução da casa — é feita na sua frente, e os temas são comentados um a um. Você pode pedir para repetir o que não ficou claro.',
+          'Ao final, nada é obrigatório: qualquer conversa sobre outro atendimento — como amarração amorosa, união de casais, reconciliação ou limpeza espiritual — só acontece se fizer sentido para você, com condições explicadas antes.',
+        ],
+        list: [
+          'Agendamento prévio pelos canais oficiais, com hora marcada.',
+          'Conversa reservada, no endereço da casa, no Jardim Social.',
+          'Leitura feita na sua frente, tema por tema, sem pressa.',
+          'Nenhuma etapa seguinte é obrigatória ou automática.',
+        ],
+      },
+      {
+        id: 'como-se-preparar-consulta',
+        heading: 'Como se preparar para a consulta presencial',
+        paragraphs: [
+          'Anote as suas perguntas antes de sair de casa. Perguntas sobre o seu momento, os seus caminhos e as suas decisões rendem uma conversa mais útil do que pedidos de certeza sobre o que outra pessoa sente ou vai fazer.',
+          'Chegue com alguns minutos de antecedência e com tempo livre depois: uma boa conversa não combina com pressa. Se algo mudar, avise pelos canais oficiais para remarcar — uma casa séria remaneja sem transformar isso em pressão.',
+          'Você não precisa levar nada além das suas perguntas. Se a casa pedir algum item específico para o seu caso, isso é explicado durante a própria consulta, com calma.',
+        ],
+      },
+      {
+        id: 'presencial-ou-online-diferenca',
+        heading: 'Presencial ou online: qual formato escolher',
+        paragraphs: [
+          'Para quem está em Curitiba ou na região metropolitana, a consulta presencial tem o valor do encontro: a mesa, a leitura na sua frente e a conversa sem tela no meio. Muita gente prefere esse formato na primeira vez.',
+          'Para quem está longe, a consulta online segue a mesma condução — mesma escuta, mesma leitura e mesmo tempo de conversa. O canal muda; o cuidado, não.',
+          'Nos dois formatos, vale a mesma regra: a consulta orienta sobre o seu momento e as suas escolhas. Ela não entrega certezas sobre a vontade de outra pessoa.',
+        ],
+      },
+      {
+        id: 'o-que-consulta-nao-garante',
+        heading: 'O que a consulta não pode garantir',
+        paragraphs: [
+          'Nenhuma consulta honesta pode garantir que uma pessoa volte, mude o que sente ou tome uma decisão específica. A vontade de outra pessoa não está à venda, e quem anuncia essa certeza está vendendo uma promessa, não um atendimento.',
+          'Também não existe consulta séria que entregue data e prazo certos para um acontecimento da sua vida. Desconfie de quem mistura orientação espiritual com garantia de resultado em poucos dias.',
+          'O que a consulta oferece é escuta, reflexão e orientação — um apoio para você organizar as ideias e decidir com mais clareza, sem substituir as suas próprias escolhas.',
+        ],
+      },
+      {
+        id: 'antes-de-agendar-consulta',
+        heading: 'Antes de agendar: cuidados simples',
+        paragraphs: [
+          'Confira se você está falando com os canais oficiais da casa e desconfie de perfis que usam o nome de casas conhecidas para pedir pagamentos apressados. No Espaço Pai Laércio, o contato é pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276.',
+          'Você não precisa decidir nada sob pressão. Uma casa séria agenda com hora marcada, explica as condições antes e respeita o seu tempo de pensar.',
+          'Se o sofrimento estiver intenso, a orientação espiritual pode caminhar junto com apoio profissional de saúde. E quando houve violência, ameaças ou medo na relação, a prioridade é a sua segurança: procure ajuda especializada e os canais de proteção da sua cidade.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Como funciona a consulta espiritual presencial em Curitiba?',
+        'É um atendimento com hora marcada no endereço da casa, no Jardim Social: você conta a sua situação, faz as suas perguntas e recebe orientação a partir da leitura feita na sua frente. No Espaço Pai Laércio, o agendamento é pelos canais oficiais — WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276.',
+      ],
+      [
+        'Preciso levar alguma coisa para a consulta presencial?',
+        'Não. Basta trazer as suas perguntas — de preferência anotadas. Se algum item fizer sentido para o seu caso, isso é explicado durante a própria consulta, com calma.',
+      ],
+      [
+        'A consulta pode garantir que a pessoa volte?',
+        'Não. Nenhuma consulta pode garantir retorno, prazo ou mudança de sentimento de outra pessoa. A consulta oferece escuta e orientação, sem promessa de resultado.',
+      ],
+      [
+        'A consulta presencial é diferente da online?',
+        'A condução é a mesma: mesma escuta, mesma leitura e mesmo tempo de conversa. A presencial acontece no endereço da casa, no Jardim Social; a online atende quem está longe de Curitiba.',
+      ],
+      [
+        'Onde fica o Espaço Pai Laércio?',
+        'Na Rua Frei Orlando, 437, no Jardim Social, em Curitiba. O atendimento é com hora marcada, presencial ou online, pelos canais oficiais da casa.',
+      ],
+    ],
+  },
+  {
+    slug: 'amarracao-amorosa-para-casais-como-funciona',
+    title: 'Amarração amorosa para casais: como funciona o atendimento',
+    description:
+      'Como funciona o atendimento de amarração amorosa pensado para casais: para quem faz sentido, o que acontece na conversa inicial, o que ele não pode garantir e como é o atendimento no Espaço Pai Laércio, em Curitiba, presencial e online.',
+    datePublished: '2026-12-23',
+    cover: '/assets/blog/capa-amarracao-casais.svg',
+    coverAlt: 'Casal sentado no sofá de mãos dadas, vela branca acesa e rosas vermelhas sobre a mesa — amarração amorosa para casais, Espaço Pai Laércio',
+    sections: [
+      {
+        id: 'o-que-e-amarracao-para-casais',
+        heading: 'O que é a amarração amorosa pensada para casais',
+        paragraphs: [
+          'Quem pesquisa amarração amorosa para casais geralmente vive um relacionamento que esfriou, uma crise que se arrasta ou um afastamento dentro da própria relação — e quer entender, com calma, o que a orientação espiritual pode oferecer no seu caso.',
+          'É um atendimento voltado a quem tem ou teve um vínculo e busca orientação sobre esse momento: a história do casal, o que se desgastou e o que ainda faz sentido para você. Não é uma garantia de que a outra pessoa mude, sinta ou decida o que você espera.',
+          'Neste texto, você entende como funciona esse atendimento, o que acontece na conversa inicial e quais cuidados tomar antes de decidir qualquer coisa.',
+        ],
+      },
+      {
+        id: 'como-funciona-atendimento-casais',
+        heading: 'Como funciona o atendimento, na prática',
+        paragraphs: [
+          'Tudo começa com uma consulta com hora marcada, pelos canais oficiais da casa. Nessa conversa, você conta a história do relacionamento, o que mudou entre vocês e o que você busca — sem pressa e sem julgamento. Não é preciso que o casal venha junto para a conversa inicial.',
+          'A partir dessa escuta, a orientação indica se faz sentido falar de amarração no seu caso e como o atendimento é conduzido, presencialmente em Curitiba ou online para quem está longe. As condições são explicadas antes, e nenhuma etapa é obrigatória ou automática.',
+          'Em muitos casos, a conversa inicial mostra que o primeiro cuidado é com a relação como ela está hoje: comunicação, respeito e o que cada um ainda quer construir — antes de qualquer caminho espiritual.',
+        ],
+        list: [
+          'Conversa inicial com hora marcada, pelos canais oficiais.',
+          'Você conta a história do relacionamento e da crise atual.',
+          'A orientação indica se o atendimento faz sentido no seu caso.',
+          'Condições explicadas antes; nenhuma etapa é obrigatória.',
+        ],
+      },
+      {
+        id: 'para-quem-faz-sentido-casais',
+        heading: 'Para quem esse atendimento pode fazer sentido',
+        paragraphs: [
+          'Pode fazer sentido para quem vive um relacionamento desgastado, um afastamento que cresce a cada dia ou uma crise depois de anos juntos — e quer orientação antes de agir movido só pela mágoa ou pelo medo de perder.',
+          'Também procura esse atendimento quem quer entender se ainda existe caminho para o diálogo, com os pés no chão sobre o que depende da outra pessoa.',
+          'Não faz sentido quando existe violência, ameaça ou medo na relação. Nesses casos, a prioridade é a sua segurança: procure ajuda especializada e os canais de proteção da sua cidade antes de qualquer decisão sobre o relacionamento.',
+        ],
+      },
+      {
+        id: 'o-que-nao-pode-garantir-casais',
+        heading: 'O que o atendimento não pode garantir',
+        paragraphs: [
+          'Nenhum atendimento honesto pode garantir que uma pessoa mude o que sente, retome o interesse ou permaneça no relacionamento. Um casal envolve duas vontades, e a vontade de outra pessoa não está à venda.',
+          'Desconfie de quem anuncia resultado garantido em poucos dias. Quem trabalha com seriedade explica o que o atendimento é — escuta, orientação e condução dentro da tradição — sem vender certeza sobre o coração de outra pessoa.',
+          'O que você pode esperar é uma conversa clara sobre o seu momento, sobre o que ainda é possível do seu lado e sobre caminhos para as suas escolhas, com ou sem a outra pessoa.',
+        ],
+      },
+      {
+        id: 'amarracao-uniao-reconciliacao-casais',
+        heading: 'Amarração, união de casais e reconciliação: não são a mesma coisa',
+        paragraphs: [
+          'A amarração amorosa é um atendimento com condução própria, voltado ao vínculo entre duas pessoas. A união de casais é voltada a um relacionamento que existe ou está desgastado. A reconciliação parte de um vínculo que já se rompeu.',
+          'Na prática, quem decide qual caminho faz sentido é a consulta: é nela que a sua situação é ouvida e a orientação é dada. Chegar com o atendimento já escolhido, sem conversa, costuma gerar frustração.',
+          'Se você está em dúvida entre os caminhos, o passo certo é o mesmo: agendar a conversa inicial e contar a sua história com franqueza.',
+        ],
+      },
+      {
+        id: 'antes-de-decidir-casais',
+        heading: 'Antes de decidir: cuidados simples',
+        paragraphs: [
+          'Confira se você está falando com os canais oficiais da casa e desconfie de perfis que usam o nome de casas conhecidas para pedir pagamentos apressados. No Espaço Pai Laércio, o contato é pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276.',
+          'Você não precisa decidir nada sob pressão. Uma casa séria agenda com hora marcada, explica as condições antes e respeita o seu tempo de pensar.',
+          'Se o sofrimento estiver intenso, a orientação espiritual pode caminhar junto com apoio profissional de saúde. Cuidar de você vem antes de qualquer decisão sobre o relacionamento.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Como funciona a amarração amorosa para casais?',
+        'Começa com uma consulta com hora marcada, em que você conta a história do relacionamento e da crise atual. A orientação indica se o atendimento faz sentido no seu caso e como ele é conduzido. O agendamento é pelos canais oficiais — WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276.',
+      ],
+      [
+        'O casal precisa ir junto à consulta inicial?',
+        'Não. A conversa inicial pode ser feita por uma das pessoas, com hora marcada. É nela que a situação é ouvida e a orientação é dada.',
+      ],
+      [
+        'O atendimento pode garantir que o relacionamento continue?',
+        'Não. Nenhum atendimento pode garantir permanência, prazo ou mudança de sentimento de outra pessoa. O que a casa oferece é escuta e orientação, sem promessa de resultado.',
+      ],
+      [
+        'Qual a diferença entre amarração e união de casais?',
+        'São conduções diferentes: a união de casais é voltada a um relacionamento que existe ou está desgastado, e a amarração tem outra conversa inicial. A consulta é onde a sua situação é ouvida e a orientação é dada.',
+      ],
+      [
+        'Onde fica o Espaço Pai Laércio?',
+        'Na Rua Frei Orlando, 437, no Jardim Social, em Curitiba. O atendimento é com hora marcada, presencial ou online, pelos canais oficiais da casa.',
+      ],
+    ],
+  },
 ];
 
 export const BLOG_BASE_URL = 'https://www.amarracaoamorosacuritiba.shop/blog';

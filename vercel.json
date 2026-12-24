@@ -6445,6 +6445,342 @@
       "source": "/blog/como-desfazer-uma-amarracao-amorosa/"
     },
     {
+      "destination": "/local/sertanopolis/index.html",
+      "source": "/local/sertanopolis"
+    },
+    {
+      "destination": "/local/sertanopolis/index.html",
+      "source": "/local/sertanopolis/"
+    },
+    {
+      "destination": "/local/siqueira-campos/index.html",
+      "source": "/local/siqueira-campos"
+    },
+    {
+      "destination": "/local/siqueira-campos/index.html",
+      "source": "/local/siqueira-campos/"
+    },
+    {
+      "destination": "/local/sulina/index.html",
+      "source": "/local/sulina"
+    },
+    {
+      "destination": "/local/sulina/index.html",
+      "source": "/local/sulina/"
+    },
+    {
+      "destination": "/local/tamarana/index.html",
+      "source": "/local/tamarana"
+    },
+    {
+      "destination": "/local/tamarana/index.html",
+      "source": "/local/tamarana/"
+    },
+    {
+      "destination": "/local/tamboara/index.html",
+      "source": "/local/tamboara"
+    },
+    {
+      "destination": "/local/tamboara/index.html",
+      "source": "/local/tamboara/"
+    },
+    {
+      "destination": "/local/tapejara/index.html",
+      "source": "/local/tapejara"
+    },
+    {
+      "destination": "/local/tapejara/index.html",
+      "source": "/local/tapejara/"
+    },
+    {
+      "destination": "/local/tapira/index.html",
+      "source": "/local/tapira"
+    },
+    {
+      "destination": "/local/tapira/index.html",
+      "source": "/local/tapira/"
+    },
+    {
+      "destination": "/local/teixeira-soares/index.html",
+      "source": "/local/teixeira-soares"
+    },
+    {
+      "destination": "/local/teixeira-soares/index.html",
+      "source": "/local/teixeira-soares/"
+    },
+    {
+      "destination": "/local/terra-boa/index.html",
+      "source": "/local/terra-boa"
+    },
+    {
+      "destination": "/local/terra-boa/index.html",
+      "source": "/local/terra-boa/"
+    },
+    {
+      "destination": "/local/terra-rica/index.html",
+      "source": "/local/terra-rica"
+    },
+    {
+      "destination": "/local/terra-rica/index.html",
+      "source": "/local/terra-rica/"
+    },
+    {
+      "destination": "/local/terra-roxa/index.html",
+      "source": "/local/terra-roxa"
+    },
+    {
+      "destination": "/local/terra-roxa/index.html",
+      "source": "/local/terra-roxa/"
+    },
+    {
+      "destination": "/local/tibagi/index.html",
+      "source": "/local/tibagi"
+    },
+    {
+      "destination": "/local/tibagi/index.html",
+      "source": "/local/tibagi/"
+    },
+    {
+      "destination": "/local/tomazina/index.html",
+      "source": "/local/tomazina"
+    },
+    {
+      "destination": "/local/tomazina/index.html",
+      "source": "/local/tomazina/"
+    },
+    {
+      "destination": "/local/tres-barras-do-parana/index.html",
+      "source": "/local/tres-barras-do-parana"
+    },
+    {
+      "destination": "/local/tres-barras-do-parana/index.html",
+      "source": "/local/tres-barras-do-parana/"
+    },
+    {
+      "destination": "/local/tuneiras-do-oeste/index.html",
+      "source": "/local/tuneiras-do-oeste"
+    },
+    {
+      "destination": "/local/tuneiras-do-oeste/index.html",
+      "source": "/local/tuneiras-do-oeste/"
+    },
+    {
+      "destination": "/local/tupassi/index.html",
+      "source": "/local/tupassi"
+    },
+    {
+      "destination": "/local/tupassi/index.html",
+      "source": "/local/tupassi/"
+    },
+    {
+      "destination": "/local/turvo/index.html",
+      "source": "/local/turvo"
+    },
+    {
+      "destination": "/local/turvo/index.html",
+      "source": "/local/turvo/"
+    },
+    {
+      "destination": "/local/ubirata/index.html",
+      "source": "/local/ubirata"
+    },
+    {
+      "destination": "/local/ubirata/index.html",
+      "source": "/local/ubirata/"
+    },
+    {
+      "destination": "/local/uniflor/index.html",
+      "source": "/local/uniflor"
+    },
+    {
+      "destination": "/local/uniflor/index.html",
+      "source": "/local/uniflor/"
+    },
+    {
+      "destination": "/local/urai/index.html",
+      "source": "/local/urai"
+    },
+    {
+      "destination": "/local/urai/index.html",
+      "source": "/local/urai/"
+    },
+    {
+      "destination": "/local/ventania/index.html",
+      "source": "/local/ventania"
+    },
+    {
+      "destination": "/local/ventania/index.html",
+      "source": "/local/ventania/"
+    },
+    {
+      "destination": "/local/vera-cruz-do-oeste/index.html",
+      "source": "/local/vera-cruz-do-oeste"
+    },
+    {
+      "destination": "/local/vera-cruz-do-oeste/index.html",
+      "source": "/local/vera-cruz-do-oeste/"
+    },
+    {
+      "destination": "/local/vere/index.html",
+      "source": "/local/vere"
+    },
+    {
+      "destination": "/local/vere/index.html",
+      "source": "/local/vere/"
+    },
+    {
+      "destination": "/local/virmond/index.html",
+      "source": "/local/virmond"
+    },
+    {
+      "destination": "/local/virmond/index.html",
+      "source": "/local/virmond/"
+    },
+    {
+      "destination": "/local/vitorino/index.html",
+      "source": "/local/vitorino"
+    },
+    {
+      "destination": "/local/vitorino/index.html",
+      "source": "/local/vitorino/"
+    },
+    {
+      "destination": "/local/xambre/index.html",
+      "source": "/local/xambre"
+    },
+    {
+      "destination": "/local/xambre/index.html",
+      "source": "/local/xambre/"
+    },
+    {
+      "destination": "/local/albano-schmidt/index.html",
+      "source": "/local/albano-schmidt"
+    },
+    {
+      "destination": "/local/albano-schmidt/index.html",
+      "source": "/local/albano-schmidt/"
+    },
+    {
+      "destination": "/local/angelical/index.html",
+      "source": "/local/angelical"
+    },
+    {
+      "destination": "/local/angelical/index.html",
+      "source": "/local/angelical/"
+    },
+    {
+      "destination": "/local/bambui/index.html",
+      "source": "/local/bambui"
+    },
+    {
+      "destination": "/local/bambui/index.html",
+      "source": "/local/bambui/"
+    },
+    {
+      "destination": "/local/barra-bonita/index.html",
+      "source": "/local/barra-bonita"
+    },
+    {
+      "destination": "/local/barra-bonita/index.html",
+      "source": "/local/barra-bonita/"
+    },
+    {
+      "destination": "/local/batalha/index.html",
+      "source": "/local/batalha"
+    },
+    {
+      "destination": "/local/batalha/index.html",
+      "source": "/local/batalha/"
+    },
+    {
+      "destination": "/local/bayerlandia/index.html",
+      "source": "/local/bayerlandia"
+    },
+    {
+      "destination": "/local/bayerlandia/index.html",
+      "source": "/local/bayerlandia/"
+    },
+    {
+      "destination": "/local/benjamin-constant/index.html",
+      "source": "/local/benjamin-constant"
+    },
+    {
+      "destination": "/local/benjamin-constant/index.html",
+      "source": "/local/benjamin-constant/"
+    },
+    {
+      "destination": "/local/bom-jesus/index.html",
+      "source": "/local/bom-jesus"
+    },
+    {
+      "destination": "/local/bom-jesus/index.html",
+      "source": "/local/bom-jesus/"
+    },
+    {
+      "destination": "/local/campo-belo-do-sul/index.html",
+      "source": "/local/campo-belo-do-sul"
+    },
+    {
+      "destination": "/local/campo-belo-do-sul/index.html",
+      "source": "/local/campo-belo-do-sul/"
+    },
+    {
+      "destination": "/local/campo-ere/index.html",
+      "source": "/local/campo-ere"
+    },
+    {
+      "destination": "/local/campo-ere/index.html",
+      "source": "/local/campo-ere/"
+    },
+    {
+      "destination": "/local/canelinha/index.html",
+      "source": "/local/canelinha"
+    },
+    {
+      "destination": "/local/canelinha/index.html",
+      "source": "/local/canelinha/"
+    },
+    {
+      "destination": "/local/capao-alto/index.html",
+      "source": "/local/capao-alto"
+    },
+    {
+      "destination": "/local/capao-alto/index.html",
+      "source": "/local/capao-alto/"
+    },
+    {
+      "destination": "/local/catanduvas/index.html",
+      "source": "/local/catanduvas"
+    },
+    {
+      "destination": "/local/catanduvas/index.html",
+      "source": "/local/catanduvas/"
+    },
+    {
+      "destination": "/local/caxambu-do-sul/index.html",
+      "source": "/local/caxambu-do-sul"
+    },
+    {
+      "destination": "/local/caxambu-do-sul/index.html",
+      "source": "/local/caxambu-do-sul/"
+    },
+    {
+      "destination": "/blog/amarracao-amorosa-com-foto-como-funciona/index.html",
+      "source": "/blog/amarracao-amorosa-com-foto-como-funciona"
+    },
+    {
+      "destination": "/blog/amarracao-amorosa-com-foto-como-funciona/index.html",
+      "source": "/blog/amarracao-amorosa-com-foto-como-funciona/"
+    },
+    {
+      "destination": "/blog/limpeza-espiritual-para-o-amor-como-funciona/index.html",
+      "source": "/blog/limpeza-espiritual-para-o-amor-como-funciona"
+    },
+    {
+      "destination": "/blog/limpeza-espiritual-para-o-amor-como-funciona/index.html",
+      "source": "/blog/limpeza-espiritual-para-o-amor-como-funciona/"
+    },
+    {
       "destination": "/spa.html",
       "source": "/(.*)"
     }

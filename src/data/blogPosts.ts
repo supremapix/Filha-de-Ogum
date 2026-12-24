@@ -4170,6 +4170,191 @@ export const BLOG_POSTS: BlogPost[] = [
         'Pelos canais oficiais: WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276. A casa fica na Rua Frei Orlando, 437, no Jardim Social, em Curitiba, e também atende online, com hora marcada.',
       ],
     ],
+  },  {
+    slug: 'amarracao-amorosa-com-foto-como-funciona',
+    title: 'Amarração amorosa com foto: como funciona o atendimento quando pedem uma foto',
+    description:
+      'Por que pedem uma foto no atendimento de amarração amorosa, o que a foto representa na tradição da casa, como funciona a conversa quando ela é solicitada, cuidados com privacidade e sinais de golpe — no Espaço Pai Laércio, em Curitiba, presencial e online.',
+    datePublished: '2026-12-24',
+    cover: '/assets/blog/capa-amarracao-com-foto.svg',
+    coverAlt: 'Foto impressa de casal sobre mesa de consulta com vela vermelha acesa, rosas vermelhas e búzios — Espaço Pai Laércio, em Curitiba',
+    sections: [
+      {
+        id: 'por-que-pedem-foto',
+        heading: 'Por que pedem uma foto no atendimento',
+        paragraphs: [
+          'Quem procura amarração amorosa costuma ouvir, em algum momento da conversa, o pedido de uma foto — sua, da outra pessoa ou do casal. É natural estranhar: para que uma foto, e o que fazem com ela?',
+          'Neste texto, você entende o que a foto representa na tradição da casa, como funciona o atendimento quando ela é pedida, o que é razoável aceitar e quais pedidos devem acender o alerta. Se você quer a visão geral do tema, a casa mantém também uma página dedicada à amarração amorosa com foto; aqui, o foco é o atendimento em si.',
+          'A regra de ouro vale desde já: foto nenhuma, sozinha, faz atendimento sério — e nenhum atendimento sério depende de você mandar foto para um número desconhecido, sem conversa antes.',
+        ],
+      },
+      {
+        id: 'o-que-foto-representa',
+        heading: 'O que a foto representa na tradição da casa',
+        paragraphs: [
+          'Na tradição de muitas casas, a foto é uma referência da pessoa: um registro do rosto e do momento, usado como ponto de identificação dentro da condução do atendimento, ao lado do nome completo e da história que você conta na consulta.',
+          'Ela não é um controle sobre a pessoa fotografada, não substitui a conversa e não dispensa a leitura. É a consulta — com búzios ou cartas, conforme a condução da casa — que orienta se algum atendimento faz sentido no seu caso e como ele seria conduzido.',
+          'Por isso, na casa, a foto só entra em cena depois da conversa inicial, quando você já sabe com quem está falando, onde a casa fica e quais são as condições explicadas. Foto pedida antes de qualquer escuta é sinal de pressa — e pressa, aqui, é mau sinal.',
+        ],
+      },
+      {
+        id: 'como-funciona-quando-pedem-foto',
+        heading: 'Como funciona o atendimento quando pedem foto, na prática',
+        paragraphs: [
+          'Tudo começa com a consulta com hora marcada, presencial no Jardim Social ou online para quem está longe. Você conta a sua história, apresenta as suas perguntas e ouve a orientação a partir da leitura feita durante a conversa.',
+          'Se, a partir dessa escuta, fizer sentido falar de amarração amorosa no seu caso, a casa explica como o atendimento é conduzido — e é nesse contexto que uma foto pode ser solicitada, com a finalidade explicada a você antes, sem mistério e sem custo surpresa atrelado ao envio.',
+          'Você decide com calma. Nada é obrigatório, nenhuma etapa é automática e você pode interromper a conversa a qualquer momento, sem precisar justificar.',
+        ],
+        list: [
+          'Conversa inicial com hora marcada, pelos canais oficiais da casa.',
+          'A foto, quando pedida, é solicitada depois da escuta — nunca antes dela.',
+          'A finalidade do pedido é explicada a você, com calma.',
+          'Nenhuma etapa seguinte é obrigatória ou automática.',
+        ],
+      },
+      {
+        id: 'privacidade-e-cuidados-foto',
+        heading: 'Privacidade: cuidados com a sua foto e com a da outra pessoa',
+        paragraphs: [
+          'Foto é dado pessoal. Antes de enviar qualquer imagem, confira se você está falando com os canais oficiais da casa: no Espaço Pai Laércio, o contato é pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276, e o endereço é Rua Frei Orlando, 437, no Jardim Social, em Curitiba.',
+          'Evite mandar fotos por perfis de rede social sem identificação, números que mudam a cada semana ou intermediários que dizem "representar" a casa. Casa séria tem endereço, telefone fixo e atende com hora marcada.',
+          'Também vale um cuidado simples: você não precisa enviar fotos íntimas, documentos ou imagens de outras pessoas além do que foi combinado na conversa. Se o pedido fugir do que foi explicado, pare e pergunte — uma casa séria responde sem se ofender.',
+        ],
+      },
+      {
+        id: 'sinais-de-golpe-foto',
+        heading: 'Sinais de golpe envolvendo pedido de foto',
+        paragraphs: [
+          'O golpe mais comum começa justamente com uma foto: um perfil desconhecido pede a imagem "para ver o seu caso", some com ela e volta cobrando valores crescentes com ameaças e promessas de prazo. Foto, nesse roteiro, é só a isca.',
+          'Desconfie de quem pede foto e pagamento na mesma primeira mensagem, de quem garante retorno em dias contados e de quem usa a sua imagem ou a sua história para pressionar novas cobranças. Ameaça não é tradição: é crime, e pode ser denunciada.',
+          'Outro sinal claro é a recusa em se identificar: sem endereço, sem telefone fixo, sem hora marcada e sem explicar nada antes. Atendimento espiritual sério não tem medo de ser encontrado.',
+        ],
+      },
+      {
+        id: 'o-que-foto-nao-garante',
+        heading: 'O que a foto — e o atendimento — não podem garantir',
+        paragraphs: [
+          'Nem a foto mais nítida muda o limite de qualquer atendimento honesto: ninguém pode garantir que uma pessoa volte, mude o que sente ou tome a decisão que você espera. A vontade de outra pessoa não está à venda, com foto ou sem foto.',
+          'Também não existe prazo certo para acontecimentos da vida amorosa. Quem anuncia data e resultado garantidos está vendendo uma promessa, não conduzindo um atendimento.',
+          'O que a casa oferece é escuta, orientação e condução dentro da sua tradição — um apoio para você entender o seu momento e decidir com mais clareza. Se o sofrimento estiver intenso, esse cuidado pode caminhar junto com apoio profissional de saúde; e, havendo violência ou medo na relação, a prioridade é a sua segurança.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Por que pedem foto na amarração amorosa?',
+        'Na tradição da casa, a foto é uma referência da pessoa dentro da condução do atendimento, ao lado do nome e da história contada na consulta. Ela só é solicitada depois da conversa inicial, com a finalidade explicada — nunca como condição para uma primeira conversa.',
+      ],
+      [
+        'Preciso mandar foto para fazer a primeira consulta?',
+        'Não. A consulta inicial é uma conversa com hora marcada, presencial ou online, em que você conta a sua situação e faz as suas perguntas. Se algum atendimento fizer sentido no seu caso, qualquer pedido é explicado nesse contexto.',
+      ],
+      [
+        'É seguro enviar minha foto pelo WhatsApp?',
+        'Confira antes se o número é o canal oficial da casa. No Espaço Pai Laércio, o WhatsApp é (41) 98467-9910 e o telefone é (41) 3222-8276. Evite perfis sem identificação, números que mudam toda semana e intermediários que dizem representar a casa.',
+      ],
+      [
+        'A foto garante que a pessoa volte?',
+        'Não. Nenhum atendimento pode garantir retorno, prazo ou mudança de sentimento de outra pessoa — com foto ou sem foto. A casa oferece escuta e orientação, sem promessa de resultado.',
+      ],
+      [
+        'Pediram minha foto e um pagamento na primeira mensagem. É normal?',
+        'É sinal de alerta. Em uma casa séria, primeiro há conversa com hora marcada, condições explicadas e tempo para você decidir. Foto e pagamento pedidos juntos, com promessa de prazo, são o roteiro clássico do golpe.',
+      ],
+    ],
+  },
+  {
+    slug: 'limpeza-espiritual-para-o-amor-como-funciona',
+    title: 'Limpeza espiritual para o amor: como funciona e para quem faz sentido',
+    description:
+      'Como funciona a limpeza espiritual voltada à vida amorosa: o que ela é na tradição da casa, a diferença para a limpeza espiritual geral, como é o atendimento no Espaço Pai Laércio, em Curitiba, presencial e online, e o que ela não pode garantir.',
+    datePublished: '2026-12-24',
+    cover: '/assets/blog/capa-limpeza-amor.svg',
+    coverAlt: 'Altar de limpeza espiritual com vela branca acesa, ervas frescas, copo de água e flores brancas — Espaço Pai Laércio, em Curitiba',
+    sections: [
+      {
+        id: 'o-que-e-limpeza-para-o-amor',
+        heading: 'O que é a limpeza espiritual voltada à vida amorosa',
+        paragraphs: [
+          'Depois de um término difícil, de uma relação que deixou mágoa ou de uma sequência de histórias que terminam do mesmo jeito, muita gente procura a limpeza espiritual pensando especificamente na vida amorosa: quer fechar um ciclo antes de tentar de novo.',
+          'Na tradição da casa, a limpeza espiritual é um atendimento de cuidado e reequilíbrio, conduzido a partir da consulta. Quando o foco é o amor, a conversa gira em torno da sua história afetiva: o que você viveu, o que ainda pesa e o que você quer para a próxima etapa da sua vida.',
+          'Neste texto, você entende como funciona esse atendimento, em que ele difere da limpeza espiritual geral — tema de outro artigo do blog — e quais cuidados tomar antes de decidir.',
+        ],
+      },
+      {
+        id: 'diferenca-limpeza-geral-amor',
+        heading: 'Limpeza para o amor x limpeza espiritual geral: qual a diferença',
+        paragraphs: [
+          'A limpeza espiritual geral olha a sua vida como um todo: família, trabalho, decisões e o momento que você atravessa. É o atendimento mais amplo, e costuma ser o ponto de partida quando o peso não tem um endereço certo.',
+          'A limpeza voltada ao amor nasce de uma pergunta mais específica: a sua vida afetiva. A consulta escuta a sua história de relacionamentos, os ciclos que se repetem nas suas escolhas e o momento de recomeço que você busca — sem transformar a outra pessoa em alvo de nada.',
+          'Na prática, quem decide o caminho é a conversa inicial. Muitas vezes, a escuta mostra que o cuidado geral vem primeiro; em outras, o foco afetivo faz sentido desde o início. Chegar com o atendimento já escolhido, sem conversa, costuma gerar frustração.',
+        ],
+      },
+      {
+        id: 'como-funciona-atendimento-limpeza-amor',
+        heading: 'Como funciona o atendimento, na prática',
+        paragraphs: [
+          'Tudo começa com uma consulta com hora marcada, presencial no Jardim Social ou online para quem está longe de Curitiba. Você conta a sua história afetiva com franqueza — sem julgamento — e apresenta as suas perguntas.',
+          'A partir da leitura feita durante a conversa, a orientação indica se a limpeza espiritual faz sentido no seu caso, com qual foco e como ela é conduzida na tradição da casa. As condições são explicadas antes, e nenhuma etapa é obrigatória ou automática.',
+          'O atendimento é sobre você: a sua história, o seu momento e as suas escolhas daqui para a frente. Ele não é feito "sobre" outra pessoa, não mira mudar o sentimento de ninguém e não substitui o diálogo quando ainda há relação.',
+        ],
+        list: [
+          'Consulta inicial com hora marcada, pelos canais oficiais.',
+          'Escuta da sua história afetiva, sem julgamento.',
+          'Orientação sobre o foco do cuidado: geral ou voltado ao amor.',
+          'Condições explicadas antes; nenhuma etapa é obrigatória.',
+        ],
+      },
+      {
+        id: 'para-quem-faz-sentido-limpeza-amor',
+        heading: 'Para quem esse cuidado pode fazer sentido',
+        paragraphs: [
+          'Pode fazer sentido para quem encerrou uma relação e quer fechar o ciclo com calma antes de se envolver de novo, em vez de carregar a história anterior para dentro da próxima.',
+          'Também procura esse atendimento quem percebe que repete as mesmas escolhas e quer entender o próprio padrão com orientação, no seu tempo — sem pressa de "resolver" a vida amorosa em uma semana.',
+          'Não é um atalho para trazer alguém de volta nem um substituto de conversa, terapia ou decisão pessoal. E, quando houve violência, ameaça ou medo na relação, a prioridade é a sua segurança: procure ajuda especializada e os canais de proteção da sua cidade.',
+        ],
+      },
+      {
+        id: 'limpeza-nao-e-amarracao',
+        heading: 'Limpeza espiritual não é amarração amorosa',
+        paragraphs: [
+          'Os dois temas aparecem juntos nas buscas, mas são atendimentos diferentes. A limpeza espiritual cuida de você e do seu momento; a amarração amorosa é outra condução, voltada ao vínculo entre duas pessoas, com conversa inicial própria.',
+          'Confundir os dois leva a expectativas erradas: quem busca limpeza esperando efeito sobre outra pessoa se frustra, e quem busca amarração quando o que precisa é fechar um ciclo também.',
+          'Se você está em dúvida sobre qual caminho combina com o seu momento, o passo certo é o mesmo dos dois lados: agendar a consulta e contar a sua história com franqueza. É a escuta que orienta — não o nome do atendimento.',
+        ],
+      },
+      {
+        id: 'o-que-limpeza-nao-garante-cuidados',
+        heading: 'O que a limpeza não pode garantir — e cuidados antes de agendar',
+        paragraphs: [
+          'Nenhum atendimento honesto pode garantir um novo amor em prazo certo, o retorno de alguém ou uma mudança no que outra pessoa sente. Quem anuncia esse tipo de certeza está vendendo uma promessa, não conduzindo um cuidado.',
+          'Também desconfie de diagnósticos assustadores feitos por mensagem, com cobranças que sobem a cada conversa: afirmar um mal grave sem consulta e cobrar caro para "tirar" é o padrão clássico do golpe do medo.',
+          'Antes de agendar, confira os canais oficiais: no Espaço Pai Laércio, o WhatsApp é (41) 98467-9910, o telefone é (41) 3222-8276 e o endereço é Rua Frei Orlando, 437, no Jardim Social, em Curitiba. Casa séria agenda com hora marcada, explica as condições antes e respeita o seu tempo de pensar.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Como funciona a limpeza espiritual para o amor?',
+        'Começa com uma consulta com hora marcada, em que você conta a sua história afetiva e faz as suas perguntas. A partir da leitura, a orientação indica se a limpeza faz sentido no seu caso e com qual foco. O agendamento é pelos canais oficiais — WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276.',
+      ],
+      [
+        'Qual a diferença entre a limpeza para o amor e a limpeza geral?',
+        'A geral olha a sua vida como um todo; a voltada ao amor foca a sua história afetiva e o recomeço depois de um ciclo difícil. Quem define o foco é a consulta, a partir da sua escuta.',
+      ],
+      [
+        'A limpeza espiritual traz a pessoa de volta?',
+        'Não. A limpeza cuida de você e do seu momento; ela não é feita sobre outra pessoa e não garante retorno, prazo ou mudança de sentimento de ninguém.',
+      ],
+      [
+        'Limpeza espiritual é a mesma coisa que amarração?',
+        'Não. São atendimentos diferentes: a limpeza cuida do seu momento e do fechamento de ciclos; a amarração tem outra condução e outra conversa inicial. A consulta é onde a sua situação é ouvida e a orientação é dada.',
+      ],
+      [
+        'O atendimento pode ser online?',
+        'Sim. Além do presencial no Jardim Social, em Curitiba, a casa atende online quem está longe, com a mesma condução: hora marcada, escuta e orientação, pelos canais oficiais.',
+      ],
+    ],
   },
 ];
 

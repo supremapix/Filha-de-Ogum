@@ -4355,6 +4355,191 @@ export const BLOG_POSTS: BlogPost[] = [
         'Sim. Além do presencial no Jardim Social, em Curitiba, a casa atende online quem está longe, com a mesma condução: hora marcada, escuta e orientação, pelos canais oficiais.',
       ],
     ],
+  },  {
+    slug: 'consulta-com-buzios-presencial-em-curitiba-como-funciona',
+    title: 'Consulta com búzios presencial em Curitiba: como funciona o atendimento',
+    description:
+      'Como funciona a consulta com búzios presencial em Curitiba: o que é o jogo de búzios na tradição da casa, como é a conversa no Espaço Pai Laércio, no Jardim Social, o que perguntar, a diferença para a consulta online e o que a leitura não pode garantir.',
+    datePublished: '2026-12-25',
+    cover: '/assets/blog/capa-buzios-presencial.svg',
+    coverAlt: 'Mesa de jogo de búzios com búzios sobre esteira, velas vermelha e branca acesas e rosas vermelhas — Espaço Pai Laércio, em Curitiba',
+    sections: [
+      {
+        id: 'o-que-e-jogo-de-buzios-presencial',
+        heading: 'O que é a consulta com búzios presencial',
+        paragraphs: [
+          'O jogo de búzios é uma das formas mais tradicionais de consulta nas casas de matriz africana: os búzios são lançados sobre a mesa e a leitura é feita a partir das combinações que se formam, dentro da tradição de cada casa.',
+          'Na consulta presencial, você está na casa, diante de quem conduz a leitura. Muita gente prefere esse formato pela proximidade: ver o espaço, conhecer quem atende e conversar sem a distância da tela.',
+          'Neste texto, você entende como funciona esse atendimento no Espaço Pai Laércio, em Curitiba, o que acontece durante a conversa e em que ele difere da consulta online — que a casa também oferece e que tem um artigo próprio no blog.',
+        ],
+      },
+      {
+        id: 'como-funciona-consulta-presencial',
+        heading: 'Como funciona a consulta presencial, passo a passo',
+        paragraphs: [
+          'Tudo começa com o agendamento com hora marcada, pelos canais oficiais da casa. No dia combinado, você é recebido no Jardim Social, em Curitiba, e a conversa acontece com calma e sigilo.',
+          'Você conta o momento que está vivendo e apresenta as suas perguntas. A partir daí, os búzios são lançados e a leitura é interpretada dentro da tradição da casa, com espaço para você perguntar de novo quando algo não ficar claro.',
+          'Ao final, a orientação indica os caminhos possíveis no seu caso — inclusive se algum outro atendimento faz sentido ou se o melhor é apenas refletir. Nenhuma etapa seguinte é obrigatória ou automática.',
+        ],
+        list: [
+          'Agendamento com hora marcada, pelos canais oficiais da casa.',
+          'Conversa presencial no Jardim Social, com sigilo.',
+          'Lançamento dos búzios e leitura dentro da tradição da casa.',
+          'Orientação final, sem nenhuma etapa obrigatória.',
+        ],
+      },
+      {
+        id: 'o-que-perguntar-buzios-presencial',
+        heading: 'O que perguntar na consulta com búzios',
+        paragraphs: [
+          'Perguntas claras ajudam a leitura a ser útil. Em vez de perguntar apenas "vai dar certo?", vale trazer o contexto: o que aconteceu, há quanto tempo, o que você já tentou e o que você realmente quer decidir.',
+          'Temas comuns são vida amorosa, família, trabalho e decisões importantes. Na vida amorosa, a consulta pode ajudar a entender o momento do vínculo e os seus próximos passos — sem transformar a outra pessoa em alvo de nada.',
+          'Você também pode perguntar sobre a própria casa: como os atendimentos são conduzidos, quais são as condições e o que esperar. Casa séria responde sem pressa e sem se ofender.',
+        ],
+      },
+      {
+        id: 'presencial-ou-online-buzios',
+        heading: 'Consulta presencial ou online: qual escolher',
+        paragraphs: [
+          'A condução é a mesma nos dois formatos: escuta, lançamento dos búzios e orientação. O que muda é a experiência — presencialmente, você conhece o espaço e a equipe; online, você conversa de onde estiver, o que ajuda quem mora longe de Curitiba.',
+          'Quem está na cidade ou na região metropolitana costuma preferir a primeira conversa presencial, justamente para conhecer a casa antes de qualquer decisão. Quem está em outra cidade ou país faz o mesmo caminho online, com hora marcada.',
+          'Não existe formato "mais forte" ou "mais fraco": existe o formato que cabe na sua realidade. Desconfie de quem cobra mais caro prometendo que um dos dois "funciona melhor".',
+        ],
+      },
+      {
+        id: 'cuidados-antes-consulta-buzios',
+        heading: 'Cuidados antes de agendar a sua consulta',
+        paragraphs: [
+          'Confira se você está falando com os canais oficiais: no Espaço Pai Laércio, o WhatsApp é (41) 98467-9910, o telefone é (41) 3222-8276 e o endereço é Rua Frei Orlando, 437, no Jardim Social, em Curitiba.',
+          'Desconfie de diagnósticos assustadores por mensagem, com cobranças que sobem a cada conversa, e de promessas de prazo e resultado garantidos. Afirmar um mal grave sem consulta e cobrar caro para "tirar" é o padrão clássico do golpe do medo.',
+          'Também não é preciso levar valores altos "por garantia" nem decidir nada no impulso. Consulta séria explica as condições antes e respeita o seu tempo de pensar.',
+        ],
+      },
+      {
+        id: 'o-que-buzios-nao-garantem',
+        heading: 'O que a consulta com búzios não pode garantir',
+        paragraphs: [
+          'A leitura orienta; ela não decide por você nem muda o que outra pessoa sente. Nenhum atendimento honesto pode garantir retorno de alguém, prazo para acontecimentos ou mudança de sentimento de terceiros.',
+          'O que a consulta oferece é um olhar organizado sobre o seu momento, dentro da tradição da casa, para você decidir com mais clareza. As decisões continuam sendo suas — inclusive a de não seguir nenhuma orientação.',
+          'Se o sofrimento estiver intenso, esse cuidado pode caminhar junto com apoio profissional de saúde. E, havendo violência ou medo na relação, a prioridade é a sua segurança: procure ajuda especializada e os canais de proteção da sua cidade.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Como funciona a consulta com búzios presencial em Curitiba?',
+        'Você agenda com hora marcada e é recebido no Espaço Pai Laércio, na Rua Frei Orlando, 437, no Jardim Social. Conta a sua situação, apresenta as suas perguntas e acompanha o lançamento dos búzios e a leitura, com orientação ao final. O agendamento é pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276.',
+      ],
+      [
+        'Preciso levar alguma coisa para a consulta com búzios?',
+        'Não é preciso levar objetos ou valores "por garantia". Leve as suas perguntas e, se quiser, anotações sobre o momento que você está vivendo. Qualquer condição do atendimento é explicada antes, no agendamento.',
+      ],
+      [
+        'A consulta presencial é melhor que a online?',
+        'A condução é a mesma: escuta, leitura e orientação. O presencial permite conhecer o espaço e a equipe; o online atende quem está longe de Curitiba. Não existe formato mais forte — existe o que cabe na sua realidade.',
+      ],
+      [
+        'O jogo de búzios garante que a pessoa volte?',
+        'Não. A leitura orienta sobre o seu momento, mas nenhum atendimento pode garantir retorno, prazo ou mudança de sentimento de outra pessoa. A casa trabalha sem promessa de resultado.',
+      ],
+      [
+        'A consulta com búzios é sigilosa?',
+        'Sim. A conversa acontece com hora marcada e sigilo, e a sua história não é compartilhada. Confira sempre se você está falando com os canais oficiais da casa antes de contar qualquer detalhe pessoal.',
+      ],
+    ],
+  },
+  {
+    slug: 'amarracao-amorosa-presencial-em-curitiba-como-funciona',
+    title: 'Amarração amorosa presencial em Curitiba: como funciona o atendimento',
+    description:
+      'Como funciona o atendimento presencial de amarração amorosa em Curitiba: por que a casa começa sempre pela consulta, como é a conversa no Espaço Pai Laércio, no Jardim Social, a diferença para o atendimento online e o que nenhum atendimento pode garantir.',
+    datePublished: '2026-12-25',
+    cover: '/assets/blog/capa-amarracao-presencial.svg',
+    coverAlt: 'Casal sentado de costas em mesa de consulta com vela branca acesa e rosas vermelhas — Espaço Pai Laércio, em Curitiba',
+    sections: [
+      {
+        id: 'por-que-presencial-comeca-consulta',
+        heading: 'Por que o atendimento presencial começa sempre pela consulta',
+        paragraphs: [
+          'Quem procura amarração amorosa presencial em Curitiba costuma chegar com uma pergunta direta: "fazem o atendimento?". Numa casa séria, a resposta honesta é outra: primeiro, a gente conversa.',
+          'É na consulta — com búzios ou cartas, conforme a condução da casa — que a sua história é ouvida e que se entende se algum atendimento faz sentido no seu caso. Pular essa etapa é como aceitar um tratamento sem exame: o risco de frustração é grande.',
+          'Neste texto, você entende como funciona esse caminho presencial no Espaço Pai Laércio, no Jardim Social, e em que ele difere do atendimento online, que a casa também oferece para quem está longe.',
+        ],
+      },
+      {
+        id: 'como-funciona-atendimento-presencial',
+        heading: 'Como funciona o atendimento presencial, na prática',
+        paragraphs: [
+          'O primeiro passo é agendar a consulta com hora marcada, pelos canais oficiais da casa. Na conversa, você conta a sua história com franqueza, apresenta as suas perguntas e ouve a orientação a partir da leitura feita durante o atendimento.',
+          'Se, a partir dessa escuta, fizer sentido falar de amarração amorosa no seu caso, a casa explica como o atendimento é conduzido na sua tradição: o que é feito, em que condições e o que se espera de você. Tudo é explicado antes, sem mistério e sem custo surpresa.',
+          'Você decide com calma, pode pensar por dias e pode não seguir adiante, sem precisar justificar. Nenhuma etapa é obrigatória ou automática.',
+        ],
+        list: [
+          'Consulta inicial com hora marcada, presencial no Jardim Social.',
+          'Escuta da sua história e leitura durante a conversa.',
+          'Se fizer sentido, explicação completa do atendimento antes de qualquer decisão.',
+          'Decisão sua, com tempo para pensar — nada é automático.',
+        ],
+      },
+      {
+        id: 'presencial-ou-online-amarracao',
+        heading: 'Atendimento presencial ou online: o que muda',
+        paragraphs: [
+          'A condução e o cuidado são os mesmos. O presencial permite conhecer o espaço, olhar nos olhos de quem atende e sentir a casa antes de decidir — algo que muita gente valoriza num tema tão delicado.',
+          'O online atende quem está em outra cidade, estado ou país, com a mesma conversa inicial e a mesma explicação de condições. Quem mora em Curitiba ou na região metropolitana costuma começar pelo presencial justamente para conhecer a casa.',
+          'Desconfie de quem diz que um formato "é mais forte" que o outro ou cobra diferença prometendo mais resultado em um deles. Resultado garantido não existe em nenhum dos dois — o que existe é condução séria ou não.',
+        ],
+      },
+      {
+        id: 'o-que-levar-primeira-conversa',
+        heading: 'O que levar (e o que não levar) na primeira conversa',
+        paragraphs: [
+          'Leve a sua história contada com franqueza e as perguntas que você quer fazer. Se ajudar, anote datas e fatos importantes do relacionamento para não esquecer nada durante a conversa.',
+          'Não é preciso levar foto, objetos da outra pessoa ou valores altos logo na primeira conversa. Se algum item fizer sentido em uma etapa posterior, isso será explicado a você, com a finalidade clara — como a casa já detalhou no artigo sobre amarração amorosa com foto.',
+          'Também vale chegar com as suas condições claras: o que você aceita, o que você não aceita e quanto tempo você pode esperar por uma decisão sua. Consulta boa é conversa entre adultos.',
+        ],
+      },
+      {
+        id: 'sinais-casa-seria-presencial',
+        heading: 'Sinais de uma casa séria no atendimento presencial',
+        paragraphs: [
+          'Casa séria tem endereço fixo, telefone fixo, agenda com hora marcada e explica as condições antes de qualquer compromisso. No Espaço Pai Laércio: Rua Frei Orlando, 437, no Jardim Social, em Curitiba; WhatsApp (41) 98467-9910 e telefone (41) 3222-8276.',
+          'Sinais de alerta são o oposto: atendimento só por mensagem em número que muda toda semana, diagnóstico assustador logo de cara, cobranças que sobem a cada conversa e promessa de prazo e resultado garantidos.',
+          'Outro sinal importante: a casa respeita o seu "não" e o seu tempo. Pressão para decidir na hora é técnica de venda, não tradição.',
+        ],
+      },
+      {
+        id: 'o-que-amarracao-nao-garante',
+        heading: 'O que nenhum atendimento presencial pode garantir',
+        paragraphs: [
+          'Nem o atendimento mais tradicional pode garantir que uma pessoa volte, mude o que sente ou aja como você espera. A vontade de outra pessoa não está à venda — nem presencialmente, nem online, nem com foto.',
+          'Também não existe prazo certo para acontecimentos da vida amorosa. Quem anuncia data e resultado garantidos está vendendo uma promessa, não conduzindo um atendimento.',
+          'O que a casa oferece é escuta, orientação e condução dentro da sua tradição, para você atravessar esse momento com mais clareza. Se houver violência, ameaça ou medo na relação, a prioridade é a sua segurança: procure ajuda especializada e os canais de proteção da sua cidade.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Como funciona a amarração amorosa presencial em Curitiba?',
+        'Começa sempre pela consulta com hora marcada no Espaço Pai Laércio, na Rua Frei Orlando, 437, no Jardim Social. Na conversa, a sua história é ouvida e a leitura orienta se algum atendimento faz sentido no seu caso — com todas as condições explicadas antes de qualquer decisão. Agendamento pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276.',
+      ],
+      [
+        'Posso fazer o atendimento sem passar pela consulta?',
+        'Na casa, não. A consulta é a etapa em que a sua situação é ouvida e a orientação é dada. Aceitar um atendimento sem conversa antes costuma gerar expectativas erradas e frustração.',
+      ],
+      [
+        'O atendimento presencial é mais forte que o online?',
+        'Não. A condução é a mesma nos dois formatos; o presencial permite conhecer o espaço e a equipe, e o online atende quem está longe. Nenhum dos dois garante resultado — desconfie de quem promete o contrário.',
+      ],
+      [
+        'Preciso levar foto ou objetos na primeira conversa?',
+        'Não. A primeira conversa é escuta e orientação. Se algum item fizer sentido depois, a finalidade será explicada a você com calma, como detalha o artigo do blog sobre amarração amorosa com foto.',
+      ],
+      [
+        'A amarração amorosa garante que a pessoa volte?',
+        'Não. Nenhum atendimento pode garantir retorno, prazo ou mudança de sentimento de outra pessoa. A casa oferece escuta e orientação dentro da sua tradição, sem promessa de resultado.',
+      ],
+    ],
   },
 ];
 

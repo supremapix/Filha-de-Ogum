@@ -4540,6 +4540,191 @@ export const BLOG_POSTS: BlogPost[] = [
         'Não. Nenhum atendimento pode garantir retorno, prazo ou mudança de sentimento de outra pessoa. A casa oferece escuta e orientação dentro da sua tradição, sem promessa de resultado.',
       ],
     ],
+  },  {
+    slug: 'amarracao-amorosa-a-distancia-como-funciona-o-atendimento',
+    title: 'Amarração amorosa a distância: como funciona o atendimento online',
+    description:
+      'Como funciona a amarração amorosa a distância: a consulta por videochamada ou telefone no Espaço Pai Laércio, em Curitiba, o que é avaliado antes de qualquer orientação, o que muda em relação ao atendimento presencial e o que nenhum trabalho a distância pode garantir.',
+    datePublished: '2026-12-26',
+    cover: '/assets/blog/capa-amarracao-distancia.svg',
+    coverAlt: 'Mesa de consulta com vela vermelha acesa, rosas vermelhas, búzios sobre esteira e celular em videochamada — Espaço Pai Laércio, em Curitiba',
+    sections: [
+      {
+        id: 'o-que-e-amarracao-a-distancia',
+        heading: 'O que é a amarração amorosa a distância',
+        paragraphs: [
+          'A amarração amorosa a distância é o atendimento feito sem que você precise ir até a casa: a conversa acontece por videochamada ou telefone, com hora marcada, e a orientação segue a mesma tradição do atendimento presencial.',
+          'Esse formato existe porque muita gente que procura a casa mora fora de Curitiba — em outras cidades do Paraná, de Santa Catarina, do Rio Grande do Sul, de Goiás, do Distrito Federal e de outros lugares do Brasil e do exterior.',
+          'Neste texto, você entende como funciona esse atendimento no Espaço Pai Laércio, o que é avaliado antes de qualquer passo e o que muda — e o que não muda — em relação a estar pessoalmente na casa.',
+        ],
+      },
+      {
+        id: 'como-funciona-atendimento-a-distancia',
+        heading: 'Como funciona o atendimento a distância, passo a passo',
+        paragraphs: [
+          'Tudo começa com o agendamento pelos canais oficiais da casa. No dia e horário combinados, a conversa acontece por videochamada ou telefone, com o mesmo sigilo do atendimento presencial.',
+          'Você conta o seu momento, o que aconteceu na relação e o que você busca. A partir dessa escuta — e, quando faz sentido, de uma leitura com búzios ou cartas feita durante a própria conversa — a orientação indica os caminhos possíveis no seu caso.',
+          'Se algum atendimento fizer sentido, as condições são explicadas antes, com calma: o que é, como é conduzido e o que esperar. Nenhuma etapa é obrigatória, automática ou cobrada por pressão.',
+        ],
+        list: [
+          'Agendamento com hora marcada, pelos canais oficiais da casa.',
+          'Conversa por videochamada ou telefone, com sigilo.',
+          'Escuta do seu momento e, quando cabível, leitura durante a conversa.',
+          'Orientação com condições explicadas antes — sem etapa obrigatória.',
+        ],
+      },
+      {
+        id: 'distancia-ou-presencial-diferenca',
+        heading: 'A distância ou presencial: o que realmente muda',
+        paragraphs: [
+          'A condução é a mesma nos dois formatos: escuta, leitura quando cabível e orientação dentro da tradição da casa. O que muda é a experiência — presencialmente você conhece o espaço e a equipe; a distância, você conversa de onde estiver.',
+          'Não existe formato "mais forte" ou "mais fraco". Desconfie de quem cobra mais caro prometendo que o presencial "funciona melhor" ou que o atendimento a distância precisa de "reforços" pagos a cada etapa.',
+          'Quem está em Curitiba ou na região metropolitana costuma preferir conhecer a casa pessoalmente na primeira conversa. Quem está longe faz o mesmo caminho a distância, sem prejuízo da escuta e da orientação.',
+        ],
+      },
+      {
+        id: 'o-que-preparar-para-conversa',
+        heading: 'O que preparar para a conversa a distância',
+        paragraphs: [
+          'Escolha um lugar tranquilo e reservado para conversar, com o celular carregado e uma conexão estável. A conversa é sigilosa e merece a sua atenção inteira, como seria na casa.',
+          'Ajuda trazer anotações: o que aconteceu, há quanto tempo, o que você já tentou e o que você realmente quer decidir. Perguntas claras tornam a orientação mais útil para o seu momento.',
+          'Não é preciso enviar valores "por garantia", comprar materiais por conta própria nem decidir nada durante a ligação. As condições de qualquer atendimento são explicadas antes, e você tem tempo de pensar.',
+        ],
+      },
+      {
+        id: 'cuidados-golpes-a-distancia',
+        heading: 'Cuidados com golpes em atendimentos a distância',
+        paragraphs: [
+          'Confira se você está falando com os canais oficiais: no Espaço Pai Laércio, o WhatsApp é (41) 98467-9910, o telefone é (41) 3222-8276 e o endereço é Rua Frei Orlando, 437, no Jardim Social, em Curitiba. Perfis e números parecidos podem ser de terceiros.',
+          'Desconfie de diagnósticos assustadores por mensagem, de cobranças que sobem a cada conversa e de promessas de prazo e resultado garantidos. Afirmar um mal grave sem consulta e cobrar caro para "tirar" é o padrão clássico do golpe do medo.',
+          'Também desconfie de urgência fabricada: "só hoje", "última vaga", "se não fizer agora, perde para sempre". Casa séria agenda, explica e respeita o seu tempo.',
+        ],
+      },
+      {
+        id: 'o-que-distancia-nao-garante',
+        heading: 'O que o atendimento a distância não pode garantir',
+        paragraphs: [
+          'Nenhum atendimento — presencial ou a distância — pode garantir retorno de alguém, prazo para acontecimentos ou mudança do sentimento de outra pessoa. Quem promete isso está vendendo certeza, não orientação.',
+          'O que a conversa oferece é um olhar organizado sobre o seu momento, dentro da tradição da casa, para você decidir com mais clareza. As decisões continuam sendo suas — inclusive a de não seguir nenhuma orientação.',
+          'Se o sofrimento estiver intenso, esse cuidado pode caminhar junto com apoio profissional de saúde. E, havendo violência ou medo na relação, a prioridade é a sua segurança: procure ajuda especializada e os canais de proteção da sua cidade.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Como funciona a amarração amorosa a distância?',
+        'Você agenda com hora marcada pelos canais oficiais e conversa por videochamada ou telefone com o Espaço Pai Laércio. Conta o seu momento, recebe a escuta e a orientação — e, quando faz sentido, uma leitura durante a própria conversa. O agendamento é pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276.',
+      ],
+      [
+        'O atendimento a distância é mais fraco que o presencial?',
+        'Não. A condução é a mesma: escuta, leitura quando cabível e orientação. O que muda é a experiência — presencialmente você conhece o espaço; a distância, conversa de onde estiver. Desconfie de quem cobra mais prometendo que um formato "funciona melhor".',
+      ],
+      [
+        'Preciso enviar foto ou dados da outra pessoa?',
+        'A conversa começa pela sua história e pelas suas perguntas. Qualquer informação ou material que faça sentido no seu caso é explicado durante o atendimento, com as condições apresentadas antes — nunca por pressão ou cobrança surpresa.',
+      ],
+      [
+        'A amarração a distância garante que a pessoa volte?',
+        'Não. Nenhum atendimento pode garantir retorno, prazo ou mudança de sentimento de outra pessoa. A casa trabalha sem promessa de resultado: a orientação ajuda você a entender o seu momento e decidir com clareza.',
+      ],
+      [
+        'A conversa a distância é sigilosa?',
+        'Sim. O atendimento acontece com hora marcada e sigilo, como no presencial. Confira sempre se você está falando com os canais oficiais da casa — WhatsApp (41) 98467-9910 — antes de contar qualquer detalhe pessoal.',
+      ],
+    ],
+  },
+  {
+    slug: 'cartomante-em-curitiba-como-escolher-e-como-funciona',
+    title: 'Cartomante em Curitiba: como escolher e como funciona a consulta com cartas',
+    description:
+      'Como escolher uma cartomante em Curitiba: o que é a consulta com cartas, como funciona a conversa no Espaço Pai Laércio, no Jardim Social, o que perguntar, os sinais de uma casa séria e os cuidados para não cair em promessas de resultado garantido.',
+    datePublished: '2026-12-26',
+    cover: '/assets/blog/capa-cartomante-curitiba.svg',
+    coverAlt: 'Mãos de cartomante abrindo cartas de tarô sobre mesa de madeira, com vela branca acesa, búzios e rosas vermelhas — Espaço Pai Laércio, em Curitiba',
+    sections: [
+      {
+        id: 'o-que-faz-uma-cartomante',
+        heading: 'O que faz uma cartomante',
+        paragraphs: [
+          'Cartomante é quem conduz a consulta com cartas — como o tarô e outros baralhos usados na tradição de cada casa — interpretando as combinações que saem na mesa a partir das perguntas de quem consulta.',
+          'A consulta com cartas não é um espetáculo de adivinhação: é uma conversa orientada. Você traz o seu momento e as suas dúvidas, as cartas são abertas e a leitura organiza esse momento em caminhos possíveis.',
+          'Neste texto, você entende como funciona esse atendimento no Espaço Pai Laércio, em Curitiba, como escolher com segurança e o que esperar — e o que não esperar — de uma leitura séria.',
+        ],
+      },
+      {
+        id: 'como-funciona-consulta-com-cartas',
+        heading: 'Como funciona a consulta com cartas, passo a passo',
+        paragraphs: [
+          'Tudo começa com o agendamento com hora marcada, pelos canais oficiais da casa. A consulta pode ser presencial, no Jardim Social, em Curitiba, ou online, por videochamada — a condução é a mesma.',
+          'Você apresenta as suas perguntas e o contexto do que está vivendo. As cartas são embaralhadas e abertas na mesa, e a leitura é interpretada dentro da tradição da casa, com espaço para você perguntar de novo quando algo não ficar claro.',
+          'Ao final, a orientação resume o que a leitura apontou e os seus próximos passos possíveis. Nenhuma etapa seguinte é obrigatória: a consulta com cartas se encerra nela mesma.',
+        ],
+        list: [
+          'Agendamento com hora marcada, presencial ou online.',
+          'Conversa sobre o seu momento e as suas perguntas.',
+          'Abertura das cartas e leitura dentro da tradição da casa.',
+          'Orientação final, sem nenhuma etapa obrigatória.',
+        ],
+      },
+      {
+        id: 'como-escolher-cartomante-curitiba',
+        heading: 'Como escolher uma cartomante em Curitiba',
+        paragraphs: [
+          'Procure uma casa com endereço e canais oficiais claros, que agenda com hora marcada e explica as condições antes. Em Curitiba, o Espaço Pai Laércio atende na Rua Frei Orlando, 437, no Jardim Social, com WhatsApp (41) 98467-9910 e telefone (41) 3222-8276.',
+          'Uma casa séria responde às suas perguntas sobre o próprio atendimento sem pressa e sem se ofender: como a consulta é conduzida, quanto tempo dura a conversa e o que a leitura pode ou não pode oferecer.',
+          'Vale também observar a coerência: quem hoje promete uma coisa por mensagem e amanhã muda a história para cobrar mais, mostra na prática como conduz o trabalho.',
+        ],
+      },
+      {
+        id: 'o-que-perguntar-na-consulta',
+        heading: 'O que perguntar na consulta com cartas',
+        paragraphs: [
+          'Perguntas claras ajudam a leitura a ser útil. Em vez de perguntar apenas "vai dar certo?", traga o contexto: o que aconteceu, há quanto tempo, o que você já tentou e o que você realmente quer decidir.',
+          'Temas comuns são vida amorosa, família, trabalho e decisões importantes. Na vida amorosa, as cartas podem ajudar a entender o momento do vínculo e os seus próximos passos — sem transformar a outra pessoa em alvo de nada.',
+          'Você também pode perguntar sobre limites: o que a leitura não responde, o que fica para a sua decisão e quando procurar outro tipo de apoio, como um profissional de saúde.',
+        ],
+      },
+      {
+        id: 'sinais-de-alerta-cartomante',
+        heading: 'Sinais de alerta ao procurar uma cartomante',
+        paragraphs: [
+          'Desconfie de promessas de resultado garantido, de prazo certo para acontecimentos e de "certeza" sobre o que outra pessoa sente ou fará. Leitura séria orienta; não vende certeza.',
+          'Outro sinal clássico é o golpe do medo: um diagnóstico assustador logo na primeira conversa, com cobrança alta e urgente para "resolver" algo que você nem sabia que tinha. Consulta séria não trabalha com susto.',
+          'Também desconfie de cobranças que sobem a cada mensagem e de urgência fabricada — "só hoje", "última vaga". Casa séria agenda, explica as condições antes e respeita o seu tempo de pensar.',
+        ],
+      },
+      {
+        id: 'o-que-cartas-nao-garantem',
+        heading: 'O que a consulta com cartas não pode garantir',
+        paragraphs: [
+          'As cartas orientam; elas não decidem por você nem mudam o que outra pessoa sente. Nenhuma cartomante honesta pode garantir retorno de alguém, prazo para acontecimentos ou resultado de decisões que são suas.',
+          'O que a leitura oferece é um olhar organizado sobre o seu momento, dentro da tradição da casa, para você decidir com mais clareza. As decisões continuam sendo suas — inclusive a de não seguir nenhuma orientação.',
+          'Se o sofrimento estiver intenso, esse cuidado pode caminhar junto com apoio profissional de saúde. E, havendo violência ou medo na relação, a prioridade é a sua segurança: procure ajuda especializada e os canais de proteção da sua cidade.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Como funciona a consulta com uma cartomante em Curitiba?',
+        'Você agenda com hora marcada e conversa no Espaço Pai Laércio, na Rua Frei Orlando, 437, no Jardim Social — ou online, por videochamada. Apresenta as suas perguntas, acompanha a abertura das cartas e a leitura, e recebe a orientação ao final. O agendamento é pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276.',
+      ],
+      [
+        'A consulta com cartas prevê o futuro?',
+        'A leitura interpreta o seu momento e os caminhos possíveis a partir das suas perguntas. Ela orienta, mas não determina o futuro nem garante acontecimentos: as decisões continuam sendo suas.',
+      ],
+      [
+        'Preciso levar alguma coisa para a consulta com cartas?',
+        'Não é preciso levar objetos ou valores "por garantia". Leve as suas perguntas e, se quiser, anotações sobre o momento que você está vivendo. Qualquer condição do atendimento é explicada antes, no agendamento.',
+      ],
+      [
+        'Como saber se a cartomante é séria?',
+        'Casa séria tem endereço e canais oficiais claros, agenda com hora marcada, explica as condições antes e não promete resultado garantido nem prazo. Desconfie de diagnósticos assustadores com cobrança urgente — é o padrão do golpe do medo.',
+      ],
+      [
+        'A consulta com cartas é sigilosa?',
+        'Sim. A conversa acontece com hora marcada e sigilo, presencial ou online, e a sua história não é compartilhada. Confira sempre se você está falando com os canais oficiais da casa antes de contar qualquer detalhe pessoal.',
+      ],
+    ],
   },
 ];
 

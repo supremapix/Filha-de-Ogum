@@ -7453,6 +7453,342 @@
       "source": "/blog/cartomante-em-curitiba-como-escolher-e-como-funciona/"
     },
     {
+      "destination": "/local/nova-erechim/index.html",
+      "source": "/local/nova-erechim"
+    },
+    {
+      "destination": "/local/nova-erechim/index.html",
+      "source": "/local/nova-erechim/"
+    },
+    {
+      "destination": "/local/nova-itaberaba/index.html",
+      "source": "/local/nova-itaberaba"
+    },
+    {
+      "destination": "/local/nova-itaberaba/index.html",
+      "source": "/local/nova-itaberaba/"
+    },
+    {
+      "destination": "/local/nova-trento/index.html",
+      "source": "/local/nova-trento"
+    },
+    {
+      "destination": "/local/nova-trento/index.html",
+      "source": "/local/nova-trento/"
+    },
+    {
+      "destination": "/local/nova-veneza/index.html",
+      "source": "/local/nova-veneza"
+    },
+    {
+      "destination": "/local/nova-veneza/index.html",
+      "source": "/local/nova-veneza/"
+    },
+    {
+      "destination": "/local/novo-horizonte/index.html",
+      "source": "/local/novo-horizonte"
+    },
+    {
+      "destination": "/local/novo-horizonte/index.html",
+      "source": "/local/novo-horizonte/"
+    },
+    {
+      "destination": "/local/orleaes/index.html",
+      "source": "/local/orleaes"
+    },
+    {
+      "destination": "/local/orleaes/index.html",
+      "source": "/local/orleaes/"
+    },
+    {
+      "destination": "/local/ouro/index.html",
+      "source": "/local/ouro"
+    },
+    {
+      "destination": "/local/ouro/index.html",
+      "source": "/local/ouro/"
+    },
+    {
+      "destination": "/local/ouro-verde/index.html",
+      "source": "/local/ouro-verde"
+    },
+    {
+      "destination": "/local/ouro-verde/index.html",
+      "source": "/local/ouro-verde/"
+    },
+    {
+      "destination": "/local/paial/index.html",
+      "source": "/local/paial"
+    },
+    {
+      "destination": "/local/paial/index.html",
+      "source": "/local/paial/"
+    },
+    {
+      "destination": "/local/painel/index.html",
+      "source": "/local/painel"
+    },
+    {
+      "destination": "/local/painel/index.html",
+      "source": "/local/painel/"
+    },
+    {
+      "destination": "/local/palmitos/index.html",
+      "source": "/local/palmitos"
+    },
+    {
+      "destination": "/local/palmitos/index.html",
+      "source": "/local/palmitos/"
+    },
+    {
+      "destination": "/local/paraiso/index.html",
+      "source": "/local/paraiso"
+    },
+    {
+      "destination": "/local/paraiso/index.html",
+      "source": "/local/paraiso/"
+    },
+    {
+      "destination": "/local/passo-de-torres/index.html",
+      "source": "/local/passo-de-torres"
+    },
+    {
+      "destination": "/local/passo-de-torres/index.html",
+      "source": "/local/passo-de-torres/"
+    },
+    {
+      "destination": "/local/passos-maia/index.html",
+      "source": "/local/passos-maia"
+    },
+    {
+      "destination": "/local/passos-maia/index.html",
+      "source": "/local/passos-maia/"
+    },
+    {
+      "destination": "/local/paulo-lopes/index.html",
+      "source": "/local/paulo-lopes"
+    },
+    {
+      "destination": "/local/paulo-lopes/index.html",
+      "source": "/local/paulo-lopes/"
+    },
+    {
+      "destination": "/local/pedras-grandes/index.html",
+      "source": "/local/pedras-grandes"
+    },
+    {
+      "destination": "/local/pedras-grandes/index.html",
+      "source": "/local/pedras-grandes/"
+    },
+    {
+      "destination": "/local/peritiba/index.html",
+      "source": "/local/peritiba"
+    },
+    {
+      "destination": "/local/peritiba/index.html",
+      "source": "/local/peritiba/"
+    },
+    {
+      "destination": "/local/petrolandia/index.html",
+      "source": "/local/petrolandia"
+    },
+    {
+      "destination": "/local/petrolandia/index.html",
+      "source": "/local/petrolandia/"
+    },
+    {
+      "destination": "/local/balneario-picarras/index.html",
+      "source": "/local/balneario-picarras"
+    },
+    {
+      "destination": "/local/balneario-picarras/index.html",
+      "source": "/local/balneario-picarras/"
+    },
+    {
+      "destination": "/local/pinheiro-preto/index.html",
+      "source": "/local/pinheiro-preto"
+    },
+    {
+      "destination": "/local/pinheiro-preto/index.html",
+      "source": "/local/pinheiro-preto/"
+    },
+    {
+      "destination": "/local/piratuba/index.html",
+      "source": "/local/piratuba"
+    },
+    {
+      "destination": "/local/piratuba/index.html",
+      "source": "/local/piratuba/"
+    },
+    {
+      "destination": "/local/planalto-alegre/index.html",
+      "source": "/local/planalto-alegre"
+    },
+    {
+      "destination": "/local/planalto-alegre/index.html",
+      "source": "/local/planalto-alegre/"
+    },
+    {
+      "destination": "/local/ponte-alta/index.html",
+      "source": "/local/ponte-alta"
+    },
+    {
+      "destination": "/local/ponte-alta/index.html",
+      "source": "/local/ponte-alta/"
+    },
+    {
+      "destination": "/local/ponte-alta-do-norte/index.html",
+      "source": "/local/ponte-alta-do-norte"
+    },
+    {
+      "destination": "/local/ponte-alta-do-norte/index.html",
+      "source": "/local/ponte-alta-do-norte/"
+    },
+    {
+      "destination": "/local/ponte-serrada/index.html",
+      "source": "/local/ponte-serrada"
+    },
+    {
+      "destination": "/local/ponte-serrada/index.html",
+      "source": "/local/ponte-serrada/"
+    },
+    {
+      "destination": "/local/pouso-redondo/index.html",
+      "source": "/local/pouso-redondo"
+    },
+    {
+      "destination": "/local/pouso-redondo/index.html",
+      "source": "/local/pouso-redondo/"
+    },
+    {
+      "destination": "/local/presidente-castello-branco/index.html",
+      "source": "/local/presidente-castello-branco"
+    },
+    {
+      "destination": "/local/presidente-castello-branco/index.html",
+      "source": "/local/presidente-castello-branco/"
+    },
+    {
+      "destination": "/local/presidente-getulio/index.html",
+      "source": "/local/presidente-getulio"
+    },
+    {
+      "destination": "/local/presidente-getulio/index.html",
+      "source": "/local/presidente-getulio/"
+    },
+    {
+      "destination": "/local/presidente-nereu/index.html",
+      "source": "/local/presidente-nereu"
+    },
+    {
+      "destination": "/local/presidente-nereu/index.html",
+      "source": "/local/presidente-nereu/"
+    },
+    {
+      "destination": "/local/quilombo/index.html",
+      "source": "/local/quilombo"
+    },
+    {
+      "destination": "/local/quilombo/index.html",
+      "source": "/local/quilombo/"
+    },
+    {
+      "destination": "/local/rancho-queimado/index.html",
+      "source": "/local/rancho-queimado"
+    },
+    {
+      "destination": "/local/rancho-queimado/index.html",
+      "source": "/local/rancho-queimado/"
+    },
+    {
+      "destination": "/local/rio-das-antas/index.html",
+      "source": "/local/rio-das-antas"
+    },
+    {
+      "destination": "/local/rio-das-antas/index.html",
+      "source": "/local/rio-das-antas/"
+    },
+    {
+      "destination": "/local/rio-do-campo/index.html",
+      "source": "/local/rio-do-campo"
+    },
+    {
+      "destination": "/local/rio-do-campo/index.html",
+      "source": "/local/rio-do-campo/"
+    },
+    {
+      "destination": "/local/rio-do-oeste/index.html",
+      "source": "/local/rio-do-oeste"
+    },
+    {
+      "destination": "/local/rio-do-oeste/index.html",
+      "source": "/local/rio-do-oeste/"
+    },
+    {
+      "destination": "/local/rio-dos-cedros/index.html",
+      "source": "/local/rio-dos-cedros"
+    },
+    {
+      "destination": "/local/rio-dos-cedros/index.html",
+      "source": "/local/rio-dos-cedros/"
+    },
+    {
+      "destination": "/local/rio-fortuna/index.html",
+      "source": "/local/rio-fortuna"
+    },
+    {
+      "destination": "/local/rio-fortuna/index.html",
+      "source": "/local/rio-fortuna/"
+    },
+    {
+      "destination": "/local/rio-rufino/index.html",
+      "source": "/local/rio-rufino"
+    },
+    {
+      "destination": "/local/rio-rufino/index.html",
+      "source": "/local/rio-rufino/"
+    },
+    {
+      "destination": "/local/riqueza/index.html",
+      "source": "/local/riqueza"
+    },
+    {
+      "destination": "/local/riqueza/index.html",
+      "source": "/local/riqueza/"
+    },
+    {
+      "destination": "/local/rodeio/index.html",
+      "source": "/local/rodeio"
+    },
+    {
+      "destination": "/local/rodeio/index.html",
+      "source": "/local/rodeio/"
+    },
+    {
+      "destination": "/local/romelandia/index.html",
+      "source": "/local/romelandia"
+    },
+    {
+      "destination": "/local/romelandia/index.html",
+      "source": "/local/romelandia/"
+    },
+    {
+      "destination": "/blog/consulta-com-buzios-em-curitiba-perguntas-e-respostas/index.html",
+      "source": "/blog/consulta-com-buzios-em-curitiba-perguntas-e-respostas"
+    },
+    {
+      "destination": "/blog/consulta-com-buzios-em-curitiba-perguntas-e-respostas/index.html",
+      "source": "/blog/consulta-com-buzios-em-curitiba-perguntas-e-respostas/"
+    },
+    {
+      "destination": "/blog/amarracao-amorosa-em-curitiba-como-e-o-primeiro-atendimento/index.html",
+      "source": "/blog/amarracao-amorosa-em-curitiba-como-e-o-primeiro-atendimento"
+    },
+    {
+      "destination": "/blog/amarracao-amorosa-em-curitiba-como-e-o-primeiro-atendimento/index.html",
+      "source": "/blog/amarracao-amorosa-em-curitiba-como-e-o-primeiro-atendimento/"
+    },
+    {
       "destination": "/spa.html",
       "source": "/(.*)"
     }

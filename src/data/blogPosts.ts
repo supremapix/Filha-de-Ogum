@@ -4725,6 +4725,191 @@ export const BLOG_POSTS: BlogPost[] = [
         'Sim. A conversa acontece com hora marcada e sigilo, presencial ou online, e a sua história não é compartilhada. Confira sempre se você está falando com os canais oficiais da casa antes de contar qualquer detalhe pessoal.',
       ],
     ],
+  },  {
+    slug: 'consulta-com-buzios-em-curitiba-perguntas-e-respostas',
+    title: 'Consulta com búzios em Curitiba: perguntas e respostas frequentes',
+    description:
+      'Perguntas e respostas sobre a consulta com búzios em Curitiba: o que se pergunta, como funciona a leitura no Espaço Pai Laércio, no Jardim Social, o que os búzios não respondem, como se preparar e os cuidados para não cair em promessas de resultado garantido.',
+    datePublished: '2026-12-27',
+    cover: '/assets/blog/capa-buzios-perguntas.svg',
+    coverAlt: 'Mesa de consulta com búzios sobre esteira, vela branca acesa, caderno e celular em videochamada — Espaço Pai Laércio, em Curitiba',
+    sections: [
+      {
+        id: 'o-que-e-consulta-com-buzios',
+        heading: 'O que é a consulta com búzios, em poucas palavras',
+        paragraphs: [
+          'A consulta com búzios é a leitura feita com as conchas lançadas sobre a esteira, interpretadas dentro da tradição da casa a partir das perguntas de quem consulta. Em Curitiba, esse atendimento acontece no Espaço Pai Laércio, na Rua Frei Orlando, 437, no Jardim Social — e também online, por videochamada.',
+          'Muita gente chega com as mesmas dúvidas: o que pode perguntar, se precisa levar algo, se a leitura decide pela pessoa e o que acontece depois da consulta. Este texto reúne essas perguntas frequentes e responde cada uma com calma.',
+          'A leitura não é um espetáculo de adivinhação nem uma sentença sobre o futuro. É uma conversa orientada: você traz o seu momento, os búzios são lançados e a interpretação organiza caminhos possíveis para você decidir com mais clareza.',
+        ],
+      },
+      {
+        id: 'que-perguntas-fazer-aos-buzios',
+        heading: 'Que perguntas fazer na consulta com búzios',
+        paragraphs: [
+          'Perguntas claras tornam a leitura mais útil. Em vez de perguntar apenas "vai dar certo?", ajuda trazer o contexto: o que aconteceu, há quanto tempo, o que você já tentou e o que você realmente quer decidir neste momento.',
+          'Os temas mais comuns são vida amorosa, reconciliação, família, trabalho e decisões importantes. Na vida amorosa, a leitura pode ajudar a entender o momento do vínculo e os seus próximos passos — sem transformar a outra pessoa em alvo de nada.',
+          'Você também pode perguntar sobre limites: o que a leitura não responde, o que fica para a sua decisão e quando vale procurar outro tipo de apoio, como um profissional de saúde.',
+        ],
+        list: [
+          'Perguntas sobre o seu momento e as suas decisões, com contexto.',
+          'Vida amorosa, família, trabalho e caminhos possíveis.',
+          'O que a leitura pode — e o que ela não pode — orientar.',
+          'Próximos passos práticos depois da consulta.',
+        ],
+      },
+      {
+        id: 'como-funciona-a-leitura-passo-a-passo',
+        heading: 'Como funciona a leitura, passo a passo',
+        paragraphs: [
+          'Tudo começa com o agendamento com hora marcada, pelos canais oficiais da casa: WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276. A consulta pode ser presencial, no Jardim Social, ou online — a condução é a mesma.',
+          'Na conversa, você apresenta as suas perguntas e o contexto do que está vivendo. Os búzios são lançados sobre a esteira e a leitura é interpretada dentro da tradição da casa, com espaço para você perguntar de novo quando algo não ficar claro.',
+          'Ao final, a orientação resume o que a leitura apontou e os seus próximos passos possíveis. Nenhuma etapa seguinte é obrigatória: a consulta com búzios se encerra nela mesma, e qualquer condição de um atendimento posterior é explicada antes.',
+        ],
+      },
+      {
+        id: 'buzios-online-presencial',
+        heading: 'Consulta com búzios online ou presencial: muda alguma coisa?',
+        paragraphs: [
+          'A condução é a mesma nos dois formatos: escuta, lançamento dos búzios durante a conversa e orientação. No formato online, você acompanha a leitura por videochamada, vê a esteira e pode perguntar normalmente, como se estivesse na casa.',
+          'O que muda é a experiência: presencialmente, você conhece o espaço e a equipe; online, conversa de onde estiver, o que ajuda quem mora fora de Curitiba ou tem a rotina apertada.',
+          'Não existe formato "mais forte" ou "mais fraco". Desconfie de quem cobra mais caro prometendo que um dos formatos "funciona melhor" ou que a leitura online precisa de "reforços" pagos a cada etapa.',
+        ],
+      },
+      {
+        id: 'o-que-buzios-nao-respondem',
+        heading: 'O que os búzios não respondem — e os sinais de alerta',
+        paragraphs: [
+          'A leitura orienta; ela não garante retorno de alguém, não marca prazo para acontecimentos e não decide por você. Quem promete certeza sobre o que outra pessoa sente ou fará está vendendo certeza, não orientação.',
+          'Outro sinal clássico é o golpe do medo: um diagnóstico assustador logo na primeira conversa, com cobrança alta e urgente para "resolver" algo que você nem sabia que tinha. Consulta séria não trabalha com susto nem com urgência fabricada.',
+          'Confira sempre se você está falando com os canais oficiais: no Espaço Pai Laércio, o WhatsApp é (41) 98467-9910, o telefone é (41) 3222-8276 e o endereço é Rua Frei Orlando, 437, no Jardim Social, em Curitiba. Perfis e números parecidos podem ser de terceiros.',
+        ],
+      },
+      {
+        id: 'como-se-preparar-e-depois',
+        heading: 'Como se preparar — e o que fazer depois da consulta',
+        paragraphs: [
+          'Escolha um momento tranquilo, leve as suas perguntas anotadas e, se a consulta for online, um lugar reservado com o celular carregado. Não é preciso levar objetos nem valores "por garantia": qualquer condição do atendimento é explicada antes, no agendamento.',
+          'Depois da leitura, dê um tempo para pensar. Anote o que foi orientado, observe o seu momento com calma e decida sem pressa — inclusive a decisão de não seguir nenhuma orientação é legítima.',
+          'Se o sofrimento estiver intenso, esse cuidado pode caminhar junto com apoio profissional de saúde. E, havendo violência ou medo na relação, a prioridade é a sua segurança: procure ajuda especializada e os canais de proteção da sua cidade.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'O que se pergunta na consulta com búzios?',
+        'Você pergunta sobre o seu momento e as suas decisões: vida amorosa, família, trabalho e caminhos possíveis. Perguntas com contexto — o que aconteceu, há quanto tempo e o que você quer decidir — tornam a leitura mais útil. O agendamento é pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276.',
+      ],
+      [
+        'A consulta com búzios online funciona igual à presencial?',
+        'A condução é a mesma: escuta, lançamento dos búzios durante a conversa por videochamada e orientação ao final. O que muda é a experiência — presencialmente você conhece a casa, no Jardim Social; online, conversa de onde estiver. Não existe formato "mais forte".',
+      ],
+      [
+        'Os búzios dizem se a pessoa vai voltar?',
+        'Não. A leitura interpreta o seu momento e os caminhos possíveis, mas não garante retorno de alguém, prazo para acontecimentos nem o que outra pessoa sente ou fará. Casa séria trabalha sem promessa de resultado.',
+      ],
+      [
+        'Preciso levar alguma coisa para a consulta com búzios?',
+        'Não é preciso levar objetos ou valores "por garantia". Leve as suas perguntas e, se quiser, anotações sobre o momento que você está vivendo. Qualquer condição do atendimento é explicada antes, no agendamento.',
+      ],
+      [
+        'A consulta com búzios é sigilosa?',
+        'Sim. A conversa acontece com hora marcada e sigilo, presencial ou online, no Espaço Pai Laércio, na Rua Frei Orlando, 437, no Jardim Social, em Curitiba. Confira sempre se você está falando com os canais oficiais da casa antes de contar qualquer detalhe pessoal.',
+      ],
+    ],
+  },
+  {
+    slug: 'amarracao-amorosa-em-curitiba-como-e-o-primeiro-atendimento',
+    title: 'Amarração amorosa em Curitiba: como é o primeiro atendimento',
+    description:
+      'Como é o primeiro atendimento de amarração amorosa em Curitiba: o agendamento, a primeira conversa no Espaço Pai Laércio, no Jardim Social, o que é avaliado antes de qualquer orientação, o que você pode perguntar e o que nenhum primeiro atendimento sério promete.',
+    datePublished: '2026-12-27',
+    cover: '/assets/blog/capa-amarracao-primeiro-atendimento.svg',
+    coverAlt: 'Altar com vela vermelha acesa, rosas vermelhas e búzios, com a estufa do Jardim Botânico de Curitiba ao fundo — Espaço Pai Laércio, em Curitiba',
+    sections: [
+      {
+        id: 'primeiro-atendimento-o-que-esperar',
+        heading: 'Primeiro atendimento: o que esperar ao chegar',
+        paragraphs: [
+          'Quem procura amarração amorosa em Curitiba pela primeira vez costuma chegar com ansiedade e muitas dúvidas — e isso é normal. O primeiro atendimento não é o trabalho em si: é a primeira conversa, em que você conta o seu momento e ouve a orientação da casa.',
+          'No Espaço Pai Laércio, na Rua Frei Orlando, 437, no Jardim Social, em Curitiba, essa conversa acontece com hora marcada e sigilo, presencialmente ou online, por videochamada. Nenhuma decisão é tomada por você nessa primeira conversa.',
+          'Neste texto, você entende cada etapa desse primeiro atendimento: o agendamento, a escuta, a avaliação do caso, as perguntas que você pode fazer e os sinais de que a casa conduz o trabalho com seriedade.',
+        ],
+      },
+      {
+        id: 'agendamento-primeira-conversa',
+        heading: 'O agendamento e a primeira conversa, passo a passo',
+        paragraphs: [
+          'Tudo começa pelo agendamento nos canais oficiais da casa: WhatsApp (41) 98467-9910 ou telefone (41) 3222-8276. Você escolhe o formato — presencial, no Jardim Social, ou online — e o horário que funciona para você.',
+          'Na conversa, você conta o que aconteceu na relação, há quanto tempo e o que você busca. Não é preciso contar tudo de uma vez nem ter as palavras certas: a escuta é conduzida com calma e sem julgamento.',
+          'Quando faz sentido, uma leitura com búzios ou cartas pode ser feita durante a própria conversa para organizar o momento. Ao final, a orientação indica os caminhos possíveis no seu caso — inclusive, quando é o caso, o caminho de não fazer nada naquele momento.',
+        ],
+        list: [
+          'Agendamento com hora marcada, pelos canais oficiais da casa.',
+          'Conversa sigilosa, presencial no Jardim Social ou online.',
+          'Escuta do seu momento e, quando cabível, leitura durante a conversa.',
+          'Orientação com caminhos possíveis — sem decisão obrigatória.',
+        ],
+      },
+      {
+        id: 'o-que-e-avaliado-antes',
+        heading: 'O que é avaliado antes de qualquer orientação',
+        paragraphs: [
+          'Antes de qualquer passo, a casa avalia o seu momento: o que aconteceu, o contexto da relação, o que você já tentou e o que você realmente quer decidir. É essa avaliação que separa uma orientação responsável de uma venda apressada.',
+          'Se algum atendimento fizer sentido, as condições são explicadas antes, com calma: o que é, como é conduzido e o que esperar. Nenhuma etapa é obrigatória, automática ou cobrada por pressão durante a primeira conversa.',
+          'Também faz parte da avaliação dizer o que a casa não faz: não se trabalha com promessa de prazo, com controle sobre outra pessoa nem com urgência fabricada para você decidir na hora.',
+        ],
+      },
+      {
+        id: 'perguntas-primeiro-atendimento',
+        heading: 'Perguntas que você pode fazer no primeiro atendimento',
+        paragraphs: [
+          'Você pode — e deve — perguntar tudo sobre o próprio atendimento: como a casa conduz o trabalho, o que a orientação pode e não pode oferecer, quanto tempo dura a conversa e quais são as condições explicadas antes de qualquer passo.',
+          'Perguntas úteis incluem: "o que acontece se eu decidir não seguir?", "preciso decidir hoje?" e "como sei que estou falando com a casa certa?". Uma casa séria responde sem pressa e sem se ofender.',
+          'Anote as respostas e compare com o que foi dito no agendamento. Coerência entre o que se fala antes, durante e depois da conversa é um dos sinais mais claros de seriedade.',
+        ],
+      },
+      {
+        id: 'sinais-casa-seria-primeiro-atendimento',
+        heading: 'Sinais de uma casa séria — e os sinais de alerta',
+        paragraphs: [
+          'Casa séria tem endereço e canais oficiais claros, agenda com hora marcada, explica as condições antes e respeita o seu tempo de pensar. Em Curitiba, o Espaço Pai Laércio atende na Rua Frei Orlando, 437, no Jardim Social, com WhatsApp (41) 98467-9910 e telefone (41) 3222-8276.',
+          'Desconfie de diagnósticos assustadores logo na primeira conversa, com cobrança alta e urgente para "resolver" o problema na hora. Esse é o padrão clássico do golpe do medo — e ele costuma aparecer justamente no primeiro atendimento.',
+          'Também desconfie de promessas de resultado garantido, de prazo certo e de urgência fabricada, como "só hoje" ou "última vaga". Quem conduz com seriedade não precisa assustar para ser procurado de novo.',
+        ],
+      },
+      {
+        id: 'depois-do-primeiro-atendimento',
+        heading: 'Depois do primeiro atendimento: decidir com calma',
+        paragraphs: [
+          'Nenhum atendimento — no primeiro encontro ou depois — pode garantir retorno de alguém, prazo para acontecimentos ou mudança do sentimento de outra pessoa. Quem promete isso está vendendo certeza, não orientação.',
+          'O que a primeira conversa oferece é um olhar organizado sobre o seu momento, dentro da tradição da casa, para você decidir com mais clareza. Vá para casa, pense, converse com quem você confia — as decisões continuam sendo suas.',
+          'Se o sofrimento estiver intenso, esse cuidado pode caminhar junto com apoio profissional de saúde. E, havendo violência ou medo na relação, a prioridade é a sua segurança: procure ajuda especializada e os canais de proteção da sua cidade.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Como é o primeiro atendimento de amarração amorosa em Curitiba?',
+        'É a primeira conversa, com hora marcada e sigilo, no Espaço Pai Laércio, na Rua Frei Orlando, 437, no Jardim Social — ou online, por videochamada. Você conta o seu momento, recebe a escuta e a orientação, e nenhuma decisão é obrigatória. O agendamento é pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276.',
+      ],
+      [
+        'No primeiro atendimento já é feito algum trabalho?',
+        'Não necessariamente. O primeiro atendimento é a conversa de avaliação: escuta, leitura quando cabível e orientação. Se algum passo fizer sentido, as condições são explicadas antes — e você tem tempo de pensar antes de decidir qualquer coisa.',
+      ],
+      [
+        'Preciso levar alguma coisa no primeiro atendimento?',
+        'Não é preciso levar objetos ou valores "por garantia". Leve as suas perguntas e, se quiser, anotações sobre o momento que você está vivendo. Qualquer condição é explicada antes, no agendamento e na conversa.',
+      ],
+      [
+        'O primeiro atendimento garante que a pessoa volte?',
+        'Não. Nenhum atendimento pode garantir retorno, prazo ou mudança de sentimento de outra pessoa. A casa trabalha sem promessa de resultado: a primeira conversa serve para você entender o seu momento e decidir com clareza.',
+      ],
+      [
+        'O primeiro atendimento pode ser online?',
+        'Sim. A conversa pode ser por videochamada, com a mesma condução do presencial: agendamento com hora marcada, escuta sigilosa e orientação. Quem está em Curitiba costuma preferir conhecer a casa no Jardim Social; quem está longe faz o mesmo caminho online.',
+      ],
+    ],
   },
 ];
 

@@ -4910,6 +4910,191 @@ export const BLOG_POSTS: BlogPost[] = [
         'Sim. A conversa pode ser por videochamada, com a mesma condução do presencial: agendamento com hora marcada, escuta sigilosa e orientação. Quem está em Curitiba costuma preferir conhecer a casa no Jardim Social; quem está longe faz o mesmo caminho online.',
       ],
     ],
+  },  {
+    slug: 'uniao-de-casais-presencial-em-curitiba-como-funciona',
+    title: 'União de casais presencial em Curitiba: como funciona o atendimento',
+    description:
+      'Como funciona a união de casais presencial em Curitiba: a primeira conversa no Espaço Pai Laércio, no Jardim Social, o que é avaliado antes de qualquer orientação, a diferença para o atendimento online e o que nenhum trabalho de união pode garantir.',
+    datePublished: '2026-12-28',
+    cover: '/assets/blog/capa-uniao-presencial.svg',
+    coverAlt: 'Casal de mãos dadas em mesa de consulta com vela branca acesa, rosas vermelhas e búzios sobre esteira — Espaço Pai Laércio, em Curitiba',
+    sections: [
+      {
+        id: 'o-que-e-uniao-de-casais-presencial',
+        heading: 'O que é a união de casais no atendimento presencial',
+        paragraphs: [
+          'A união de casais é a orientação espiritual voltada a quem vive um afastamento, uma crise ou o fim de uma relação e busca entender, com calma, quais caminhos existem para o relacionamento. No atendimento presencial, essa conversa acontece na casa, no Jardim Social, em Curitiba, com hora marcada.',
+          'Presencial não significa "mais forte". Significa estar na casa, conhecer o espaço e conversar olhando nos olhos — uma experiência que muita gente de Curitiba e da região metropolitana prefere na primeira conversa.',
+          'Neste texto, você entende como funciona esse atendimento no Espaço Pai Laércio, o que é avaliado antes de qualquer orientação e quais limites uma casa séria respeita.',
+        ],
+      },
+      {
+        id: 'como-funciona-atendimento-presencial',
+        heading: 'Como funciona o atendimento presencial, passo a passo',
+        paragraphs: [
+          'Tudo começa com o agendamento pelos canais oficiais da casa. No dia combinado, você é recebido com sigilo e conta o seu momento: o que aconteceu na relação, há quanto tempo e o que você busca.',
+          'A partir dessa escuta — e, quando faz sentido, de uma leitura com búzios ou cartas — a orientação indica os caminhos possíveis no seu caso. Se algum atendimento fizer sentido, as condições são explicadas antes, com calma, sem etapa obrigatória e sem cobrança por pressão.',
+          'O casal pode vir junto ou a conversa pode ser só com você. Muitas vezes, quem procura a casa vem sozinho primeiro, para entender o próprio momento antes de qualquer decisão a dois.',
+        ],
+        list: [
+          'Agendamento com hora marcada, pelos canais oficiais da casa.',
+          'Conversa presencial e sigilosa, no Jardim Social, em Curitiba.',
+          'Escuta do seu momento e, quando cabível, leitura com búzios ou cartas.',
+          'Orientação com condições explicadas antes — sem etapa obrigatória.',
+        ],
+      },
+      {
+        id: 'o-que-e-avaliado-antes',
+        heading: 'O que é avaliado antes de qualquer orientação de união',
+        paragraphs: [
+          'Antes de falar em união, a conversa avalia o momento real da relação: houve afastamento, desgaste, interferência de terceiros ou simplesmente desencontro? Cada situação pede um olhar diferente — e, em alguns casos, a orientação honesta é não fazer nada naquele momento.',
+          'Também se observa o seu estado: ansiedade e pressa costumam atrapalhar qualquer decisão. Uma casa séria não usa o seu momento de fragilidade para empurrar atendimentos em sequência.',
+          'Se a leitura indicar outro caminho — uma limpeza espiritual, um tempo de espera ou apenas a conversa — é isso que será dito, mesmo que não seja o que você esperava ouvir.',
+        ],
+      },
+      {
+        id: 'presencial-ou-online-diferenca',
+        heading: 'Presencial ou online: o que realmente muda',
+        paragraphs: [
+          'A condução é a mesma nos dois formatos: escuta, leitura quando cabível e orientação dentro da tradição da casa. O que muda é a experiência — presencialmente você conhece o espaço; online, conversa por videochamada de onde estiver.',
+          'Quem mora em Curitiba, no Jardim Social ou em bairros próximos costuma preferir a primeira conversa presencial. Quem está em outras cidades do Paraná, de Santa Catarina ou de outros estados faz o mesmo caminho a distância, sem prejuízo da escuta.',
+          'Desconfie de quem cobra mais caro prometendo que o presencial "funciona melhor" ou que a união precisa de "reforços" pagos a cada etapa. Isso é sinal de alerta, não de seriedade.',
+        ],
+      },
+      {
+        id: 'limites-e-responsabilidade',
+        heading: 'Limites: o que nenhum trabalho de união pode garantir',
+        paragraphs: [
+          'Nenhum trabalho espiritual garante o retorno de alguém, um prazo para acontecimentos ou o que outra pessoa sente ou fará. A união de casais, na tradição da casa, é orientação e caminho — nunca uma promessa de resultado sobre a vontade de outra pessoa.',
+          'Também não existe atendimento sério que peça valores "por garantia", ameaçando que algo pior acontece se você não continuar. Pressão e medo não fazem parte de uma casa de respeito.',
+          'Se houver violência, medo ou risco na relação, a prioridade é a sua segurança: procure ajuda especializada e os canais de proteção da sua cidade antes de qualquer decisão espiritual.',
+        ],
+      },
+      {
+        id: 'como-agendar-atendimento-presencial',
+        heading: 'Como agendar o atendimento presencial em Curitiba',
+        paragraphs: [
+          'O Espaço Pai Laércio fica na Rua Frei Orlando, 437, no Jardim Social, em Curitiba. O agendamento é pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276, sempre com hora marcada.',
+          'Confira se você está falando com os canais oficiais da casa antes de contar detalhes pessoais ou fazer qualquer pagamento. Golpes usando nomes de casas conhecidas são comuns — a confirmação pelos telefones oficiais protege você.',
+          'Venha com as suas perguntas anotadas e sem pressa. A primeira conversa serve para entender o seu momento — a decisão sobre qualquer próximo passo é sempre sua.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'A união de casais presencial é mais forte que a online?',
+        'Não. A condução é a mesma nos dois formatos: escuta, leitura quando cabível e orientação. O que muda é a experiência — presencialmente você conhece a casa, no Jardim Social; online, conversa de onde estiver. Casa séria não cobra mais caro prometendo que um formato "funciona melhor".',
+      ],
+      [
+        'Preciso ir com o meu parceiro ou posso ir sozinho?',
+        'Você pode ir sozinho. Na maioria das vezes, quem procura a casa vem primeiro sozinho, para entender o próprio momento e os caminhos possíveis antes de qualquer conversa a dois. O agendamento é pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276.',
+      ],
+      [
+        'A união de casais garante que a pessoa vai voltar?',
+        'Não. Nenhum trabalho espiritual garante retorno de alguém, prazo para acontecimentos ou o que outra pessoa sente ou fará. A orientação indica caminhos dentro da tradição da casa, sem promessa de resultado.',
+      ],
+      [
+        'Onde fica o atendimento presencial de união de casais em Curitiba?',
+        'No Espaço Pai Laércio, na Rua Frei Orlando, 437, no Jardim Social, em Curitiba, com hora marcada. Quem mora longe pode fazer a mesma conversa online, por videochamada.',
+      ],
+      [
+        'Preciso levar alguma coisa para o atendimento presencial?',
+        'Não é preciso levar objetos ou valores "por garantia". Leve as suas perguntas e, se quiser, anotações sobre o momento que você está vivendo. Qualquer condição do atendimento é explicada antes, no agendamento.',
+      ],
+    ],
+  },
+  {
+    slug: 'consulta-espiritual-para-casais-como-funciona',
+    title: 'Consulta espiritual para casais: como funciona e o que esperar',
+    description:
+      'Como funciona a consulta espiritual para casais: a conversa a dois ou individual no Espaço Pai Laércio, em Curitiba, o papel da leitura com búzios e cartas, o que a consulta pode esclarecer sobre a relação e o que ela nunca promete.',
+    datePublished: '2026-12-28',
+    cover: '/assets/blog/capa-consulta-casais.svg',
+    coverAlt: 'Mesa de consulta espiritual com velas vermelha e branca acesas, cartas, búzios sobre esteira e rosas vermelhas — Espaço Pai Laércio, em Curitiba',
+    sections: [
+      {
+        id: 'o-que-e-consulta-para-casais',
+        heading: 'O que é a consulta espiritual para casais',
+        paragraphs: [
+          'A consulta espiritual para casais é a conversa de orientação voltada à vida a dois: crises, afastamento, dúvidas sobre continuar ou não, interferências e o momento de cada um dentro da relação. Ela pode ser feita pelo casal junto ou por um dos dois, sozinho.',
+          'O objetivo não é "decidir pelo casal", e sim trazer clareza: entender o momento da relação, o que cada um está vivendo e quais caminhos a tradição da casa enxerga para aquela situação.',
+          'Neste texto, você entende como funciona essa consulta no Espaço Pai Laércio, em Curitiba, o que ela pode esclarecer e quais são os limites de uma orientação séria.',
+        ],
+      },
+      {
+        id: 'como-funciona-consulta-casais',
+        heading: 'Como funciona a consulta, passo a passo',
+        paragraphs: [
+          'A consulta começa com o agendamento pelos canais oficiais da casa, com hora marcada, presencial no Jardim Social ou online por videochamada. A conversa é sigilosa nos dois formatos.',
+          'Primeiro vem a escuta: o que aconteceu, há quanto tempo, o que já foi tentado e o que cada um busca. Depois, quando faz sentido, a leitura com búzios ou cartas ajuda a interpretar o momento e os caminhos possíveis.',
+          'Ao final, a orientação é apresentada com calma — inclusive quando ela é esperar, cuidar de si ou não seguir nenhum atendimento naquele momento. Nenhuma etapa é obrigatória.',
+        ],
+        list: [
+          'Agendamento com hora marcada, presencial ou online.',
+          'Conversa sigilosa: a dois ou individual, conforme o seu momento.',
+          'Escuta da história da relação e, quando cabível, leitura com búzios ou cartas.',
+          'Orientação clara sobre os caminhos — sem etapa obrigatória.',
+        ],
+      },
+      {
+        id: 'casal-junto-ou-sozinho',
+        heading: 'Juntos ou sozinho: qual formato escolher',
+        paragraphs: [
+          'Quando os dois estão dispostos a conversar, a consulta a dois ajuda porque cada um escuta o momento do outro com a mediação da orientação. É um formato comum em crises em que ainda existe diálogo.',
+          'Quando um dos dois não quer participar — ou quando a relação já terminou — a consulta individual é o caminho natural. Nela, o foco é o seu momento: o que você sente, o que você decide e como cuidar de si.',
+          'Não existe formato certo para todos. Na dúvida, a primeira conversa pode ser individual, e o formato a dois pode ser avaliado depois, com calma.',
+        ],
+      },
+      {
+        id: 'o-que-consulta-pode-esclarecer',
+        heading: 'O que a consulta pode esclarecer sobre a relação',
+        paragraphs: [
+          'A consulta ajuda a enxergar o momento da relação com mais clareza: padrões que se repetem, desgastes acumulados, interferências externas e o que cada um tem feito — ou deixado de fazer — pela relação.',
+          'Ela também ajuda a separar o que é uma crise passageira do que é um encerramento de ciclo. Nem toda relação pede união; algumas pedem compreensão, tempo e cuidado com quem fica.',
+          'O que a leitura não faz é afirmar o que a outra pessoa sente, pensa ou fará. A consulta interpreta caminhos e tendências do seu momento — decisões e sentimentos de outra pessoa não são objeto de promessa.',
+        ],
+      },
+      {
+        id: 'cuidados-e-sinais-de-alerta',
+        heading: 'Cuidados: sinais de alerta em consultas para casais',
+        paragraphs: [
+          'Desconfie de quem promete reconciliação garantida, prazo fechado para a pessoa voltar ou valores crescentes a cada nova "etapa descoberta" durante a consulta. Casais em crise são alvo frequente de golpes justamente pela fragilidade do momento.',
+          'Outro sinal de alerta é a pressão para decidir na hora, com ameaça de que "depois será tarde". Orientação séria respeita o seu tempo de pensar — inclusive a decisão de não seguir nada.',
+          'Confirme sempre os canais oficiais antes de contar detalhes ou pagar qualquer valor: no Espaço Pai Laércio, o agendamento é pelo WhatsApp (41) 98467-9910 e pelo telefone (41) 3222-8276.',
+        ],
+      },
+      {
+        id: 'como-agendar-consulta-casais',
+        heading: 'Como agendar a consulta espiritual para casais',
+        paragraphs: [
+          'O Espaço Pai Laércio fica na Rua Frei Orlando, 437, no Jardim Social, em Curitiba. A consulta para casais acontece com hora marcada, presencial ou online, pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276.',
+          'Ajuda trazer anotações: o que aconteceu, há quanto tempo, o que já foi tentado e o que vocês — ou você — querem decidir. Perguntas claras tornam a orientação mais útil.',
+          'Depois da consulta, deem um tempo para pensar antes de qualquer decisão. E, se o sofrimento estiver intenso, esse cuidado pode caminhar junto com apoio profissional de saúde; havendo violência ou medo, a prioridade é a segurança de quem está em risco.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'A consulta espiritual para casais precisa ser com os dois juntos?',
+        'Não. Ela pode ser a dois, quando ambos querem conversar, ou individual, quando um dos dois não quer participar ou a relação já terminou. Nos dois casos, a condução é a mesma: escuta, leitura quando cabível e orientação, com sigilo.',
+      ],
+      [
+        'A consulta diz se devemos continuar juntos?',
+        'A consulta não decide pelo casal. Ela esclarece o momento da relação, os padrões que se repetem e os caminhos possíveis, para que a decisão — continuar, esperar ou encerrar — seja de vocês, com mais clareza. Nenhuma leitura garante o que outra pessoa sente ou fará.',
+      ],
+      [
+        'A consulta para casais pode ser online?',
+        'Sim. A mesma conversa acontece por videochamada, com hora marcada e sigilo, para quem está fora de Curitiba ou prefere esse formato. Presencial, ela acontece no Espaço Pai Laércio, na Rua Frei Orlando, 437, no Jardim Social.',
+      ],
+      [
+        'Quanto tempo dura a consulta espiritual para casais?',
+        'A duração varia conforme a conversa e a leitura, e é combinada no agendamento, sem pressa e sem cobrança por etapas. Agende pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276 e tire as suas dúvidas antes de ir.',
+      ],
+      [
+        'A consulta para casais garante a reconciliação?',
+        'Não. Nenhuma consulta séria garante reconciliação, retorno de alguém ou prazo para acontecimentos. A orientação indica caminhos dentro da tradição da casa — quem promete resultado garantido está dando um sinal de alerta, não de seriedade.',
+      ],
+    ],
   },
 ];
 

@@ -7789,6 +7789,342 @@
       "source": "/blog/amarracao-amorosa-em-curitiba-como-e-o-primeiro-atendimento/"
     },
     {
+      "destination": "/local/salete/index.html",
+      "source": "/local/salete"
+    },
+    {
+      "destination": "/local/salete/index.html",
+      "source": "/local/salete/"
+    },
+    {
+      "destination": "/local/saltinho/index.html",
+      "source": "/local/saltinho"
+    },
+    {
+      "destination": "/local/saltinho/index.html",
+      "source": "/local/saltinho/"
+    },
+    {
+      "destination": "/local/salto-veloso/index.html",
+      "source": "/local/salto-veloso"
+    },
+    {
+      "destination": "/local/salto-veloso/index.html",
+      "source": "/local/salto-veloso/"
+    },
+    {
+      "destination": "/local/sangao/index.html",
+      "source": "/local/sangao"
+    },
+    {
+      "destination": "/local/sangao/index.html",
+      "source": "/local/sangao/"
+    },
+    {
+      "destination": "/local/santa-cecilia/index.html",
+      "source": "/local/santa-cecilia"
+    },
+    {
+      "destination": "/local/santa-cecilia/index.html",
+      "source": "/local/santa-cecilia/"
+    },
+    {
+      "destination": "/local/santa-rosa-de-lima/index.html",
+      "source": "/local/santa-rosa-de-lima"
+    },
+    {
+      "destination": "/local/santa-rosa-de-lima/index.html",
+      "source": "/local/santa-rosa-de-lima/"
+    },
+    {
+      "destination": "/local/santa-rosa-do-sul/index.html",
+      "source": "/local/santa-rosa-do-sul"
+    },
+    {
+      "destination": "/local/santa-rosa-do-sul/index.html",
+      "source": "/local/santa-rosa-do-sul/"
+    },
+    {
+      "destination": "/local/santa-terezinha/index.html",
+      "source": "/local/santa-terezinha"
+    },
+    {
+      "destination": "/local/santa-terezinha/index.html",
+      "source": "/local/santa-terezinha/"
+    },
+    {
+      "destination": "/local/santa-terezinha-do-progresso/index.html",
+      "source": "/local/santa-terezinha-do-progresso"
+    },
+    {
+      "destination": "/local/santa-terezinha-do-progresso/index.html",
+      "source": "/local/santa-terezinha-do-progresso/"
+    },
+    {
+      "destination": "/local/santiago-do-sul/index.html",
+      "source": "/local/santiago-do-sul"
+    },
+    {
+      "destination": "/local/santiago-do-sul/index.html",
+      "source": "/local/santiago-do-sul/"
+    },
+    {
+      "destination": "/local/santo-amaro-da-imperatriz/index.html",
+      "source": "/local/santo-amaro-da-imperatriz"
+    },
+    {
+      "destination": "/local/santo-amaro-da-imperatriz/index.html",
+      "source": "/local/santo-amaro-da-imperatriz/"
+    },
+    {
+      "destination": "/local/sao-bernardino/index.html",
+      "source": "/local/sao-bernardino"
+    },
+    {
+      "destination": "/local/sao-bernardino/index.html",
+      "source": "/local/sao-bernardino/"
+    },
+    {
+      "destination": "/local/sao-bonifacio/index.html",
+      "source": "/local/sao-bonifacio"
+    },
+    {
+      "destination": "/local/sao-bonifacio/index.html",
+      "source": "/local/sao-bonifacio/"
+    },
+    {
+      "destination": "/local/sao-carlos/index.html",
+      "source": "/local/sao-carlos"
+    },
+    {
+      "destination": "/local/sao-carlos/index.html",
+      "source": "/local/sao-carlos/"
+    },
+    {
+      "destination": "/local/sao-cristovao-do-sul/index.html",
+      "source": "/local/sao-cristovao-do-sul"
+    },
+    {
+      "destination": "/local/sao-cristovao-do-sul/index.html",
+      "source": "/local/sao-cristovao-do-sul/"
+    },
+    {
+      "destination": "/local/sao-domingos/index.html",
+      "source": "/local/sao-domingos"
+    },
+    {
+      "destination": "/local/sao-domingos/index.html",
+      "source": "/local/sao-domingos/"
+    },
+    {
+      "destination": "/local/sao-joao-batista/index.html",
+      "source": "/local/sao-joao-batista"
+    },
+    {
+      "destination": "/local/sao-joao-batista/index.html",
+      "source": "/local/sao-joao-batista/"
+    },
+    {
+      "destination": "/local/sao-joao-do-itaperiu/index.html",
+      "source": "/local/sao-joao-do-itaperiu"
+    },
+    {
+      "destination": "/local/sao-joao-do-itaperiu/index.html",
+      "source": "/local/sao-joao-do-itaperiu/"
+    },
+    {
+      "destination": "/local/sao-joao-do-oeste/index.html",
+      "source": "/local/sao-joao-do-oeste"
+    },
+    {
+      "destination": "/local/sao-joao-do-oeste/index.html",
+      "source": "/local/sao-joao-do-oeste/"
+    },
+    {
+      "destination": "/local/sao-joao-do-sul/index.html",
+      "source": "/local/sao-joao-do-sul"
+    },
+    {
+      "destination": "/local/sao-joao-do-sul/index.html",
+      "source": "/local/sao-joao-do-sul/"
+    },
+    {
+      "destination": "/local/sao-jose-do-cedro/index.html",
+      "source": "/local/sao-jose-do-cedro"
+    },
+    {
+      "destination": "/local/sao-jose-do-cedro/index.html",
+      "source": "/local/sao-jose-do-cedro/"
+    },
+    {
+      "destination": "/local/sao-jose-do-cerrito/index.html",
+      "source": "/local/sao-jose-do-cerrito"
+    },
+    {
+      "destination": "/local/sao-jose-do-cerrito/index.html",
+      "source": "/local/sao-jose-do-cerrito/"
+    },
+    {
+      "destination": "/local/sao-ludgero/index.html",
+      "source": "/local/sao-ludgero"
+    },
+    {
+      "destination": "/local/sao-ludgero/index.html",
+      "source": "/local/sao-ludgero/"
+    },
+    {
+      "destination": "/local/sao-martinho/index.html",
+      "source": "/local/sao-martinho"
+    },
+    {
+      "destination": "/local/sao-martinho/index.html",
+      "source": "/local/sao-martinho/"
+    },
+    {
+      "destination": "/local/sao-miguel-da-boa-vista/index.html",
+      "source": "/local/sao-miguel-da-boa-vista"
+    },
+    {
+      "destination": "/local/sao-miguel-da-boa-vista/index.html",
+      "source": "/local/sao-miguel-da-boa-vista/"
+    },
+    {
+      "destination": "/local/sao-miguel-do-oeste/index.html",
+      "source": "/local/sao-miguel-do-oeste"
+    },
+    {
+      "destination": "/local/sao-miguel-do-oeste/index.html",
+      "source": "/local/sao-miguel-do-oeste/"
+    },
+    {
+      "destination": "/local/sao-pedro-de-alcantara/index.html",
+      "source": "/local/sao-pedro-de-alcantara"
+    },
+    {
+      "destination": "/local/sao-pedro-de-alcantara/index.html",
+      "source": "/local/sao-pedro-de-alcantara/"
+    },
+    {
+      "destination": "/local/saudades/index.html",
+      "source": "/local/saudades"
+    },
+    {
+      "destination": "/local/saudades/index.html",
+      "source": "/local/saudades/"
+    },
+    {
+      "destination": "/local/schroeder/index.html",
+      "source": "/local/schroeder"
+    },
+    {
+      "destination": "/local/schroeder/index.html",
+      "source": "/local/schroeder/"
+    },
+    {
+      "destination": "/local/seara/index.html",
+      "source": "/local/seara"
+    },
+    {
+      "destination": "/local/seara/index.html",
+      "source": "/local/seara/"
+    },
+    {
+      "destination": "/local/serra-alta/index.html",
+      "source": "/local/serra-alta"
+    },
+    {
+      "destination": "/local/serra-alta/index.html",
+      "source": "/local/serra-alta/"
+    },
+    {
+      "destination": "/local/sideropolis/index.html",
+      "source": "/local/sideropolis"
+    },
+    {
+      "destination": "/local/sideropolis/index.html",
+      "source": "/local/sideropolis/"
+    },
+    {
+      "destination": "/local/sul-brasil/index.html",
+      "source": "/local/sul-brasil"
+    },
+    {
+      "destination": "/local/sul-brasil/index.html",
+      "source": "/local/sul-brasil/"
+    },
+    {
+      "destination": "/local/tigrinhos/index.html",
+      "source": "/local/tigrinhos"
+    },
+    {
+      "destination": "/local/tigrinhos/index.html",
+      "source": "/local/tigrinhos/"
+    },
+    {
+      "destination": "/local/treviso/index.html",
+      "source": "/local/treviso"
+    },
+    {
+      "destination": "/local/treviso/index.html",
+      "source": "/local/treviso/"
+    },
+    {
+      "destination": "/local/treze-de-maio/index.html",
+      "source": "/local/treze-de-maio"
+    },
+    {
+      "destination": "/local/treze-de-maio/index.html",
+      "source": "/local/treze-de-maio/"
+    },
+    {
+      "destination": "/local/treze-tilias/index.html",
+      "source": "/local/treze-tilias"
+    },
+    {
+      "destination": "/local/treze-tilias/index.html",
+      "source": "/local/treze-tilias/"
+    },
+    {
+      "destination": "/local/trombudo-central/index.html",
+      "source": "/local/trombudo-central"
+    },
+    {
+      "destination": "/local/trombudo-central/index.html",
+      "source": "/local/trombudo-central/"
+    },
+    {
+      "destination": "/local/tunapolis/index.html",
+      "source": "/local/tunapolis"
+    },
+    {
+      "destination": "/local/tunapolis/index.html",
+      "source": "/local/tunapolis/"
+    },
+    {
+      "destination": "/local/urubici/index.html",
+      "source": "/local/urubici"
+    },
+    {
+      "destination": "/local/urubici/index.html",
+      "source": "/local/urubici/"
+    },
+    {
+      "destination": "/blog/uniao-de-casais-presencial-em-curitiba-como-funciona/index.html",
+      "source": "/blog/uniao-de-casais-presencial-em-curitiba-como-funciona"
+    },
+    {
+      "destination": "/blog/uniao-de-casais-presencial-em-curitiba-como-funciona/index.html",
+      "source": "/blog/uniao-de-casais-presencial-em-curitiba-como-funciona/"
+    },
+    {
+      "destination": "/blog/consulta-espiritual-para-casais-como-funciona/index.html",
+      "source": "/blog/consulta-espiritual-para-casais-como-funciona"
+    },
+    {
+      "destination": "/blog/consulta-espiritual-para-casais-como-funciona/index.html",
+      "source": "/blog/consulta-espiritual-para-casais-como-funciona/"
+    },
+    {
       "destination": "/spa.html",
       "source": "/(.*)"
     }

@@ -8125,6 +8125,342 @@
       "source": "/blog/consulta-espiritual-para-casais-como-funciona/"
     },
     {
+      "destination": "/local/urupema/index.html",
+      "source": "/local/urupema"
+    },
+    {
+      "destination": "/local/urupema/index.html",
+      "source": "/local/urupema/"
+    },
+    {
+      "destination": "/local/vargeao/index.html",
+      "source": "/local/vargeao"
+    },
+    {
+      "destination": "/local/vargeao/index.html",
+      "source": "/local/vargeao/"
+    },
+    {
+      "destination": "/local/vargem/index.html",
+      "source": "/local/vargem"
+    },
+    {
+      "destination": "/local/vargem/index.html",
+      "source": "/local/vargem/"
+    },
+    {
+      "destination": "/local/vargem-bonita/index.html",
+      "source": "/local/vargem-bonita"
+    },
+    {
+      "destination": "/local/vargem-bonita/index.html",
+      "source": "/local/vargem-bonita/"
+    },
+    {
+      "destination": "/local/vitor-meireles/index.html",
+      "source": "/local/vitor-meireles"
+    },
+    {
+      "destination": "/local/vitor-meireles/index.html",
+      "source": "/local/vitor-meireles/"
+    },
+    {
+      "destination": "/local/witmarsum/index.html",
+      "source": "/local/witmarsum"
+    },
+    {
+      "destination": "/local/witmarsum/index.html",
+      "source": "/local/witmarsum/"
+    },
+    {
+      "destination": "/local/xavantina/index.html",
+      "source": "/local/xavantina"
+    },
+    {
+      "destination": "/local/xavantina/index.html",
+      "source": "/local/xavantina/"
+    },
+    {
+      "destination": "/local/zortea/index.html",
+      "source": "/local/zortea"
+    },
+    {
+      "destination": "/local/zortea/index.html",
+      "source": "/local/zortea/"
+    },
+    {
+      "destination": "/local/barros-cassal/index.html",
+      "source": "/local/barros-cassal"
+    },
+    {
+      "destination": "/local/barros-cassal/index.html",
+      "source": "/local/barros-cassal/"
+    },
+    {
+      "destination": "/local/benjamin-constant-do-sul/index.html",
+      "source": "/local/benjamin-constant-do-sul"
+    },
+    {
+      "destination": "/local/benjamin-constant-do-sul/index.html",
+      "source": "/local/benjamin-constant-do-sul/"
+    },
+    {
+      "destination": "/local/bozano/index.html",
+      "source": "/local/bozano"
+    },
+    {
+      "destination": "/local/bozano/index.html",
+      "source": "/local/bozano/"
+    },
+    {
+      "destination": "/local/bom-principio/index.html",
+      "source": "/local/bom-principio"
+    },
+    {
+      "destination": "/local/bom-principio/index.html",
+      "source": "/local/bom-principio/"
+    },
+    {
+      "destination": "/local/bom-progresso/index.html",
+      "source": "/local/bom-progresso"
+    },
+    {
+      "destination": "/local/bom-progresso/index.html",
+      "source": "/local/bom-progresso/"
+    },
+    {
+      "destination": "/local/bom-retiro-do-sul/index.html",
+      "source": "/local/bom-retiro-do-sul"
+    },
+    {
+      "destination": "/local/bom-retiro-do-sul/index.html",
+      "source": "/local/bom-retiro-do-sul/"
+    },
+    {
+      "destination": "/local/boqueirao-do-leao/index.html",
+      "source": "/local/boqueirao-do-leao"
+    },
+    {
+      "destination": "/local/boqueirao-do-leao/index.html",
+      "source": "/local/boqueirao-do-leao/"
+    },
+    {
+      "destination": "/local/bossoroca/index.html",
+      "source": "/local/bossoroca"
+    },
+    {
+      "destination": "/local/bossoroca/index.html",
+      "source": "/local/bossoroca/"
+    },
+    {
+      "destination": "/local/braga/index.html",
+      "source": "/local/braga"
+    },
+    {
+      "destination": "/local/braga/index.html",
+      "source": "/local/braga/"
+    },
+    {
+      "destination": "/local/cacequi/index.html",
+      "source": "/local/cacequi"
+    },
+    {
+      "destination": "/local/cacequi/index.html",
+      "source": "/local/cacequi/"
+    },
+    {
+      "destination": "/local/cacique-doble/index.html",
+      "source": "/local/cacique-doble"
+    },
+    {
+      "destination": "/local/cacique-doble/index.html",
+      "source": "/local/cacique-doble/"
+    },
+    {
+      "destination": "/local/caibate/index.html",
+      "source": "/local/caibate"
+    },
+    {
+      "destination": "/local/caibate/index.html",
+      "source": "/local/caibate/"
+    },
+    {
+      "destination": "/local/caicara/index.html",
+      "source": "/local/caicara"
+    },
+    {
+      "destination": "/local/caicara/index.html",
+      "source": "/local/caicara/"
+    },
+    {
+      "destination": "/local/camargo/index.html",
+      "source": "/local/camargo"
+    },
+    {
+      "destination": "/local/camargo/index.html",
+      "source": "/local/camargo/"
+    },
+    {
+      "destination": "/local/cambara-do-sul/index.html",
+      "source": "/local/cambara-do-sul"
+    },
+    {
+      "destination": "/local/cambara-do-sul/index.html",
+      "source": "/local/cambara-do-sul/"
+    },
+    {
+      "destination": "/local/campina-das-missoes/index.html",
+      "source": "/local/campina-das-missoes"
+    },
+    {
+      "destination": "/local/campina-das-missoes/index.html",
+      "source": "/local/campina-das-missoes/"
+    },
+    {
+      "destination": "/local/campinas-do-sul/index.html",
+      "source": "/local/campinas-do-sul"
+    },
+    {
+      "destination": "/local/campinas-do-sul/index.html",
+      "source": "/local/campinas-do-sul/"
+    },
+    {
+      "destination": "/local/campo-novo/index.html",
+      "source": "/local/campo-novo"
+    },
+    {
+      "destination": "/local/campo-novo/index.html",
+      "source": "/local/campo-novo/"
+    },
+    {
+      "destination": "/local/campos-borges/index.html",
+      "source": "/local/campos-borges"
+    },
+    {
+      "destination": "/local/campos-borges/index.html",
+      "source": "/local/campos-borges/"
+    },
+    {
+      "destination": "/local/canudos-do-vale/index.html",
+      "source": "/local/canudos-do-vale"
+    },
+    {
+      "destination": "/local/canudos-do-vale/index.html",
+      "source": "/local/canudos-do-vale/"
+    },
+    {
+      "destination": "/local/capao-bonito-do-sul/index.html",
+      "source": "/local/capao-bonito-do-sul"
+    },
+    {
+      "destination": "/local/capao-bonito-do-sul/index.html",
+      "source": "/local/capao-bonito-do-sul/"
+    },
+    {
+      "destination": "/local/capao-do-cipo/index.html",
+      "source": "/local/capao-do-cipo"
+    },
+    {
+      "destination": "/local/capao-do-cipo/index.html",
+      "source": "/local/capao-do-cipo/"
+    },
+    {
+      "destination": "/local/capao-do-leao/index.html",
+      "source": "/local/capao-do-leao"
+    },
+    {
+      "destination": "/local/capao-do-leao/index.html",
+      "source": "/local/capao-do-leao/"
+    },
+    {
+      "destination": "/local/capivari-do-sul/index.html",
+      "source": "/local/capivari-do-sul"
+    },
+    {
+      "destination": "/local/capivari-do-sul/index.html",
+      "source": "/local/capivari-do-sul/"
+    },
+    {
+      "destination": "/local/caraa/index.html",
+      "source": "/local/caraa"
+    },
+    {
+      "destination": "/local/caraa/index.html",
+      "source": "/local/caraa/"
+    },
+    {
+      "destination": "/local/casca/index.html",
+      "source": "/local/casca"
+    },
+    {
+      "destination": "/local/casca/index.html",
+      "source": "/local/casca/"
+    },
+    {
+      "destination": "/local/caseiros/index.html",
+      "source": "/local/caseiros"
+    },
+    {
+      "destination": "/local/caseiros/index.html",
+      "source": "/local/caseiros/"
+    },
+    {
+      "destination": "/local/catuipe/index.html",
+      "source": "/local/catuipe"
+    },
+    {
+      "destination": "/local/catuipe/index.html",
+      "source": "/local/catuipe/"
+    },
+    {
+      "destination": "/local/cerrito/index.html",
+      "source": "/local/cerrito"
+    },
+    {
+      "destination": "/local/cerrito/index.html",
+      "source": "/local/cerrito/"
+    },
+    {
+      "destination": "/local/cerro-branco/index.html",
+      "source": "/local/cerro-branco"
+    },
+    {
+      "destination": "/local/cerro-branco/index.html",
+      "source": "/local/cerro-branco/"
+    },
+    {
+      "destination": "/local/cerro-grande/index.html",
+      "source": "/local/cerro-grande"
+    },
+    {
+      "destination": "/local/cerro-grande/index.html",
+      "source": "/local/cerro-grande/"
+    },
+    {
+      "destination": "/local/cerro-grande-do-sul/index.html",
+      "source": "/local/cerro-grande-do-sul"
+    },
+    {
+      "destination": "/local/cerro-grande-do-sul/index.html",
+      "source": "/local/cerro-grande-do-sul/"
+    },
+    {
+      "destination": "/blog/pai-de-santo-online-como-funciona-a-consulta/index.html",
+      "source": "/blog/pai-de-santo-online-como-funciona-a-consulta"
+    },
+    {
+      "destination": "/blog/pai-de-santo-online-como-funciona-a-consulta/index.html",
+      "source": "/blog/pai-de-santo-online-como-funciona-a-consulta/"
+    },
+    {
+      "destination": "/blog/consulta-amorosa-online-como-funciona/index.html",
+      "source": "/blog/consulta-amorosa-online-como-funciona"
+    },
+    {
+      "destination": "/blog/consulta-amorosa-online-como-funciona/index.html",
+      "source": "/blog/consulta-amorosa-online-como-funciona/"
+    },
+    {
       "destination": "/spa.html",
       "source": "/(.*)"
     }

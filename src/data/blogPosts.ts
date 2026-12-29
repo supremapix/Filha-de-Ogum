@@ -5095,6 +5095,197 @@ export const BLOG_POSTS: BlogPost[] = [
         'Não. Nenhuma consulta séria garante reconciliação, retorno de alguém ou prazo para acontecimentos. A orientação indica caminhos dentro da tradição da casa — quem promete resultado garantido está dando um sinal de alerta, não de seriedade.',
       ],
     ],
+  },  {
+    slug: 'pai-de-santo-online-como-funciona-a-consulta',
+    title: 'Pai de santo online: como funciona a consulta a distância',
+    description:
+      'Como funciona a consulta com pai de santo online: o agendamento, a videochamada, a leitura com búzios e cartas a distância, o sigilo do atendimento no Espaço Pai Laércio e os sinais de alerta para não cair em golpes.',
+    datePublished: '2026-12-29',
+    cover: '/assets/blog/capa-pai-de-santo-online.svg',
+    coverAlt: 'Mesa de consulta online com notebook em videochamada, vela vermelha acesa, rosas vermelhas, búzios sobre esteira e caderno de anotações — Espaço Pai Laércio, em Curitiba',
+    sections: [
+      {
+        id: 'o-que-e-pai-de-santo-online',
+        heading: 'O que é o atendimento com pai de santo online',
+        paragraphs: [
+          'Pai de santo online é o atendimento espiritual feito a distância, por videochamada, com a mesma condução da consulta presencial: escuta, leitura quando cabível e orientação dentro da tradição da casa. A diferença é só o meio — em vez de ir até o espaço, você conversa de onde estiver.',
+          'No Espaço Pai Laércio, a casa fica no Jardim Social, em Curitiba, e o atendimento online atende quem mora em outras cidades do Paraná, de Santa Catarina, do Rio Grande do Sul, de Goiás, do Distrito Federal e de qualquer lugar com internet.',
+          'Neste texto, você entende como funciona a consulta a distância, o que acontece em cada etapa e quais cuidados tomar antes de agendar com qualquer casa.',
+        ],
+      },
+      {
+        id: 'como-funciona-consulta-a-distancia',
+        heading: 'Como funciona a consulta a distância, passo a passo',
+        paragraphs: [
+          'Tudo começa pelo agendamento nos canais oficiais da casa, com hora marcada. No dia e horário combinados, a conversa acontece por videochamada, com sigilo, como se você estivesse na sala da casa.',
+          'Primeiro vem a escuta: você conta o seu momento, o que aconteceu e o que busca. Depois, quando faz sentido para o seu caso, a leitura com búzios ou cartas é feita durante a chamada, e a orientação é apresentada com calma, com espaço para as suas perguntas.',
+          'Se algum caminho for indicado, as condições são explicadas antes, sem etapa obrigatória e sem pressão para decidir na hora.',
+        ],
+        list: [
+          'Agendamento com hora marcada, pelos canais oficiais da casa.',
+          'Videochamada sigilosa, no dia e horário combinados.',
+          'Escuta do seu momento e, quando cabível, leitura com búzios ou cartas ao vivo.',
+          'Orientação com condições explicadas antes — sem etapa obrigatória.',
+        ],
+      },
+      {
+        id: 'o-que-muda-e-o-que-nao-muda',
+        heading: 'Online ou presencial: o que muda e o que não muda',
+        paragraphs: [
+          'A condução é a mesma nos dois formatos: a escuta, a leitura e a orientação seguem a tradição da casa. O que muda é a experiência — presencialmente você conhece o espaço, no Jardim Social; online, conversa do seu canto, com a mesma atenção.',
+          'Casa séria não cobra mais caro pelo online prometendo "reforço a distância", nem diz que o presencial "funciona melhor". Formato não é sinônimo de força: é só o meio da conversa.',
+          'Quem está fora de Curitiba faz o mesmo caminho completo a distância. Quem mora perto e prefere conhecer a casa pode agendar a primeira conversa presencial — a escolha é sua.',
+        ],
+      },
+      {
+        id: 'o-que-preparar-para-consulta-online',
+        heading: 'O que preparar para a consulta online',
+        paragraphs: [
+          'Escolha um lugar tranquilo e privado, onde você possa falar sem ser interrompido. A consulta trata de assuntos pessoais, e o sigilo também depende do seu ambiente.',
+          'Deixe o celular ou o computador carregado, com internet estável, e tenha papel e caneta por perto para anotar a orientação. Anotar as suas perguntas antes ajuda a aproveitar melhor o tempo da conversa.',
+          'Não é preciso comprar objetos, velas ou qualquer item "por garantia" antes da consulta. Se alguém exigir compras prévias como condição, desconfie.',
+        ],
+      },
+      {
+        id: 'sinais-de-alerta-golpes-online',
+        heading: 'Sinais de alerta: golpes com pai de santo online',
+        paragraphs: [
+          'O atendimento a distância também atrai golpistas que usam nomes e fotos de casas conhecidas. Antes de contar detalhes pessoais ou fazer qualquer pagamento, confirme se você está falando com os canais oficiais da casa.',
+          'Desconfie de quem promete resultado garantido, prazo fechado para acontecimentos, ou pede valores crescentes a cada nova "etapa descoberta", com ameaça de que algo pior acontece se você parar. Pressão e medo são sinais de golpe, não de seriedade.',
+          'No Espaço Pai Laércio, os canais oficiais são o WhatsApp (41) 98467-9910 e o telefone (41) 3222-8276. Qualquer outro número usando o nome da casa deve ser conferido antes de qualquer passo.',
+        ],
+      },
+      {
+        id: 'como-agendar-consulta-online',
+        heading: 'Como agendar a consulta online com o Pai Laércio',
+        paragraphs: [
+          'O agendamento é pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276, com hora marcada. A casa fica na Rua Frei Orlando, 437, no Jardim Social, em Curitiba, e a consulta online atende todo o Brasil.',
+          'Na primeira conversa, o objetivo é entender o seu momento e indicar os caminhos possíveis — inclusive quando a orientação é esperar ou não fazer nada naquele momento. A decisão sobre qualquer próximo passo é sempre sua.',
+          'Venha para a chamada com as suas perguntas anotadas e sem pressa. Consulta séria não promete o que outra pessoa sente ou fará: ela orienta, com respeito ao seu tempo e à sua história.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'A consulta com pai de santo online é igual à presencial?',
+        'Na condução, sim: escuta, leitura com búzios ou cartas quando cabível e orientação dentro da tradição da casa. O que muda é o meio — videochamada em vez da conversa na casa, no Jardim Social, em Curitiba. Nenhum formato é "mais forte" que o outro.',
+      ],
+      [
+        'Preciso de algum aplicativo ou equipamento especial para a consulta online?',
+        'Não. Basta um celular ou computador com internet estável e um lugar tranquilo e privado para conversar. O agendamento é pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276, com hora marcada.',
+      ],
+      [
+        'A leitura de búzios pode ser feita a distância?',
+        'Sim. Quando a leitura faz sentido para o seu caso, ela é feita durante a videochamada, ao vivo, e a interpretação é conversada com você na hora, com espaço para perguntas. A orientação nunca promete o que outra pessoa sente ou fará.',
+      ],
+      [
+        'Como sei se estou falando com o pai de santo de verdade e não com um golpe?',
+        'Confirme os canais oficiais antes de contar detalhes ou pagar qualquer valor. No Espaço Pai Laércio, são o WhatsApp (41) 98467-9910 e o telefone (41) 3222-8276. Desconfie de promessa de resultado garantido, prazo fechado e valores crescentes sob ameaça.',
+      ],
+      [
+        'A consulta online garante que meu amor vai voltar?',
+        'Não. Nenhum atendimento sério garante retorno de alguém, prazo para acontecimentos ou o que outra pessoa sente ou fará. A consulta indica caminhos dentro da tradição da casa, sem promessa de resultado.',
+      ],
+    ],
+  },
+  {
+    slug: 'consulta-amorosa-online-como-funciona',
+    title: 'Consulta amorosa online: como funciona e o que perguntar',
+    description:
+      'Como funciona a consulta amorosa online: a conversa sigilosa por videochamada no Espaço Pai Laércio, o que a leitura com búzios e cartas pode esclarecer sobre a relação, perguntas que ajudam na consulta e o que ela nunca promete.',
+    datePublished: '2026-12-29',
+    cover: '/assets/blog/capa-consulta-amorosa-online.svg',
+    coverAlt: 'Mulher em casa em videochamada no celular durante consulta amorosa online, com vela branca acesa, cartas, búzios e rosas vermelhas sobre a mesa — atendimento do Espaço Pai Laércio',
+    sections: [
+      {
+        id: 'o-que-e-consulta-amorosa-online',
+        heading: 'O que é a consulta amorosa online',
+        paragraphs: [
+          'A consulta amorosa online é a conversa de orientação espiritual voltada à vida amorosa — afastamento, crise, dúvidas sobre a relação, saudade de alguém — feita a distância, por videochamada, com hora marcada e sigilo.',
+          'Ela serve para trazer clareza ao seu momento: entender o que está acontecendo na relação, quais padrões se repetem e quais caminhos a tradição da casa enxerga para a sua situação.',
+          'Neste texto, você entende como funciona essa consulta no Espaço Pai Laércio, em Curitiba, o que ela pode esclarecer e como se preparar para aproveitar melhor a conversa.',
+        ],
+      },
+      {
+        id: 'como-funciona-consulta-amorosa-online',
+        heading: 'Como funciona a consulta amorosa online, passo a passo',
+        paragraphs: [
+          'A consulta começa com o agendamento pelos canais oficiais da casa. Na hora combinada, a videochamada acontece em ambiente sigiloso: você conta o seu momento, o que aconteceu na relação e o que você busca entender.',
+          'Quando faz sentido, a leitura com búzios ou cartas ajuda a interpretar o momento e os caminhos possíveis. Ao final, a orientação é apresentada com calma — inclusive quando ela é esperar, cuidar de si ou não seguir nenhum atendimento naquele momento.',
+          'Nenhuma etapa é obrigatória, e qualquer condição é explicada antes, sem pressão para decidir na hora.',
+        ],
+        list: [
+          'Agendamento com hora marcada, pelos canais oficiais da casa.',
+          'Videochamada sigilosa: você conta o seu momento com calma.',
+          'Leitura com búzios ou cartas, quando cabível para o seu caso.',
+          'Orientação clara sobre os caminhos — sem etapa obrigatória.',
+        ],
+      },
+      {
+        id: 'o-que-perguntar-na-consulta',
+        heading: 'O que perguntar na consulta amorosa',
+        paragraphs: [
+          'Perguntas claras tornam a orientação mais útil. Em vez de perguntar apenas "ele vai voltar?", vale perguntar o que está pesando na relação, o que o seu momento pede agora e quais caminhos existem para você — com ou sem a outra pessoa.',
+          'Também ajuda perguntar o que você pode fazer por si: como atravessar esse período, o que evitar por impulso e que sinais observar antes de qualquer decisão maior.',
+          'Anote as perguntas antes da chamada. Na hora da conversa, a emoção costuma fazer a gente esquecer justamente o que mais queria saber.',
+        ],
+        list: [
+          'O que está pesando na minha relação neste momento?',
+          'Quais caminhos a leitura enxerga para o meu caso?',
+          'O que eu posso fazer por mim enquanto isso?',
+          'Que sinais devo observar antes de decidir qualquer passo?',
+        ],
+      },
+      {
+        id: 'o-que-consulta-pode-esclarecer',
+        heading: 'O que a consulta pode — e o que ela não pode — esclarecer',
+        paragraphs: [
+          'A consulta ajuda a enxergar o seu momento com mais clareza: padrões que se repetem, desgastes acumulados, interferências e a diferença entre uma crise passageira e um encerramento de ciclo.',
+          'O que a leitura não faz é afirmar o que a outra pessoa sente, pensa ou fará, nem garantir reconciliação ou retorno de alguém. Consulta séria interpreta caminhos e tendências do seu momento — decisão e sentimento de outra pessoa não são objeto de promessa.',
+          'Se a orientação indicar outro caminho — um tempo de espera, uma limpeza espiritual ou apenas a conversa — é isso que será dito, mesmo que não seja o que você esperava ouvir.',
+        ],
+      },
+      {
+        id: 'cuidados-consulta-amorosa-online',
+        heading: 'Cuidados antes de agendar uma consulta amorosa online',
+        paragraphs: [
+          'Quem está sofrendo por amor é alvo frequente de golpes. Desconfie de promessa de reconciliação garantida, prazo fechado para a pessoa voltar e valores que aumentam a cada nova "etapa descoberta" durante a conversa.',
+          'Outro sinal de alerta é a pressão para decidir na hora, com a ameaça de que "depois será tarde". Orientação séria respeita o seu tempo de pensar — inclusive a decisão de não seguir nada.',
+          'Confirme sempre os canais oficiais antes de contar detalhes ou pagar qualquer valor: no Espaço Pai Laércio, o agendamento é pelo WhatsApp (41) 98467-9910 e pelo telefone (41) 3222-8276.',
+        ],
+      },
+      {
+        id: 'como-agendar-consulta-amorosa-online',
+        heading: 'Como agendar a consulta amorosa online',
+        paragraphs: [
+          'O Espaço Pai Laércio fica na Rua Frei Orlando, 437, no Jardim Social, em Curitiba, e a consulta amorosa online atende todo o Brasil, com hora marcada, pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276.',
+          'Escolha um lugar tranquilo e privado para a videochamada e traga as suas perguntas anotadas: o que aconteceu, há quanto tempo e o que você quer decidir.',
+          'Depois da consulta, dê um tempo para pensar antes de qualquer decisão. E, se o sofrimento estiver intenso, esse cuidado pode caminhar junto com apoio profissional de saúde; havendo violência ou medo na relação, a prioridade é a sua segurança.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'A consulta amorosa online pode ser feita de qualquer cidade?',
+        'Sim. A consulta acontece por videochamada, com hora marcada e sigilo, para qualquer cidade do Brasil. Presencialmente, ela acontece no Espaço Pai Laércio, na Rua Frei Orlando, 437, no Jardim Social, em Curitiba.',
+      ],
+      [
+        'A consulta amorosa diz se a pessoa ainda me ama?',
+        'A leitura não afirma o que outra pessoa sente, pensa ou fará. Ela interpreta o seu momento e os caminhos possíveis da relação, para você decidir com mais clareza. Quem promete revelar sentimentos alheios com certeza está prometendo o que não pode cumprir.',
+      ],
+      [
+        'O que devo perguntar na consulta amorosa online?',
+        'Pergunte o que está pesando na relação, quais caminhos existem para o seu caso, o que você pode fazer por si e que sinais observar antes de decidir. Anote as perguntas antes da videochamada para não esquecer na hora da conversa.',
+      ],
+      [
+        'A consulta amorosa online garante a volta da pessoa amada?',
+        'Não. Nenhuma consulta séria garante retorno de alguém, reconciliação ou prazo para acontecimentos. A orientação indica caminhos dentro da tradição da casa — promessa de resultado garantido é sinal de alerta.',
+      ],
+      [
+        'Preciso pagar algo antes da consulta amorosa online?',
+        'Qualquer condição do atendimento é explicada antes, no agendamento, pelos canais oficiais: WhatsApp (41) 98467-9910 e telefone (41) 3222-8276. Desconfie de pedidos de valores "por garantia" ou compras obrigatórias antes da conversa.',
+      ],
+    ],
   },
 ];
 

@@ -5286,6 +5286,191 @@ export const BLOG_POSTS: BlogPost[] = [
         'Qualquer condição do atendimento é explicada antes, no agendamento, pelos canais oficiais: WhatsApp (41) 98467-9910 e telefone (41) 3222-8276. Desconfie de pedidos de valores "por garantia" ou compras obrigatórias antes da conversa.',
       ],
     ],
+  },  {
+    slug: 'consulta-online-como-funciona-o-atendimento-espiritual',
+    title: 'Consulta online: como funciona o atendimento espiritual a distância',
+    description:
+      'Como funciona a consulta online no Espaço Pai Laércio: agendamento, videochamada sigilosa, leitura com búzios e cartas a distância, o que preparar, o que a consulta pode esclarecer e os cuidados para não cair em golpes.',
+    datePublished: '2026-12-30',
+    cover: '/assets/blog/capa-consulta-online.svg',
+    coverAlt: 'Mulher em casa em videochamada no notebook durante consulta online, com velas vermelha e branca acesas, rosas vermelhas, búzios sobre esteira e caderno de anotações — Espaço Pai Laércio, em Curitiba',
+    sections: [
+      {
+        id: 'o-que-e-consulta-online',
+        heading: 'O que é a consulta online',
+        paragraphs: [
+          'Consulta online é o atendimento espiritual feito a distância, por videochamada, com hora marcada e sigilo. É o mesmo formato de conversa da consulta presencial — escuta, leitura quando cabível e orientação dentro da tradição da casa — mudando apenas o meio: você fala de onde estiver.',
+          'No Espaço Pai Laércio, a casa fica no Jardim Social, em Curitiba, e a consulta online atende quem mora em outras cidades do Paraná, de Santa Catarina, do Rio Grande do Sul, de Goiás, do Distrito Federal e de qualquer lugar com acesso à internet.',
+          'Neste texto, você entende como funciona cada etapa do atendimento a distância, o que preparar antes da chamada e quais cuidados tomar ao escolher uma casa online.',
+        ],
+      },
+      {
+        id: 'como-funciona-consulta-online',
+        heading: 'Como funciona a consulta online, passo a passo',
+        paragraphs: [
+          'Tudo começa pelo agendamento nos canais oficiais da casa. No dia e horário combinados, a conversa acontece por videochamada, em ambiente privado, como se você estivesse na sala da casa.',
+          'Primeiro vem a escuta: você conta o seu momento, o que aconteceu e o que busca entender. Depois, quando faz sentido para o seu caso, a leitura com búzios ou cartas é feita ao vivo, durante a chamada, e a orientação é apresentada com calma, com espaço para as suas perguntas.',
+          'Se algum caminho for indicado, as condições são explicadas antes, sem etapa obrigatória e sem pressão para decidir na hora.',
+        ],
+        list: [
+          'Agendamento com hora marcada, pelos canais oficiais da casa.',
+          'Videochamada sigilosa, no dia e horário combinados.',
+          'Escuta do seu momento e, quando cabível, leitura com búzios ou cartas ao vivo.',
+          'Orientação com condições explicadas antes — sem etapa obrigatória.',
+        ],
+      },
+      {
+        id: 'o-que-a-consulta-online-pode-esclarecer',
+        heading: 'O que a consulta online pode esclarecer',
+        paragraphs: [
+          'A consulta serve para trazer clareza ao seu momento: entender o que está acontecendo na relação, no trabalho ou na vida pessoal, quais padrões se repetem e quais caminhos a tradição da casa enxerga para a sua situação.',
+          'Ela também ajuda a decidir com mais calma: às vezes a orientação é agir, às vezes é esperar, cuidar de si ou não seguir nenhum atendimento naquele momento. Consulta séria também diz quando não fazer nada.',
+          'O que a consulta não faz é prometer o que outra pessoa sente ou fará, nem garantir acontecimentos em prazo fechado. Quem promete isso está vendendo certeza, não orientação.',
+        ],
+      },
+      {
+        id: 'o-que-preparar-para-consulta-online',
+        heading: 'O que preparar para a consulta online',
+        paragraphs: [
+          'Escolha um lugar tranquilo e privado, onde você possa falar sem ser interrompido. A consulta trata de assuntos pessoais, e o sigilo também depende do seu ambiente.',
+          'Deixe o celular ou o computador carregado, com internet estável, e tenha papel e caneta por perto para anotar a orientação. Anotar as suas perguntas antes ajuda a aproveitar melhor o tempo da conversa.',
+          'Não é preciso comprar objetos, velas ou qualquer item "por garantia" antes da consulta. Se alguém exigir compras prévias como condição do atendimento, desconfie.',
+        ],
+      },
+      {
+        id: 'online-ou-presencial',
+        heading: 'Consulta online ou presencial: o que muda e o que não muda',
+        paragraphs: [
+          'A condução é a mesma nos dois formatos: a escuta, a leitura e a orientação seguem a tradição da casa. O que muda é a experiência — presencialmente você conhece o espaço, no Jardim Social; online, conversa do seu canto, com a mesma atenção.',
+          'Casa séria não cobra mais caro pelo online prometendo "reforço a distância", nem diz que o presencial "funciona melhor". Formato não é sinônimo de força: é só o meio da conversa.',
+          'Quem está fora de Curitiba faz o mesmo caminho completo a distância. Quem mora perto e prefere conhecer a casa pode agendar a primeira conversa presencial — a escolha é sua.',
+        ],
+      },
+      {
+        id: 'como-agendar-consulta-online',
+        heading: 'Como agendar a consulta online com o Pai Laércio',
+        paragraphs: [
+          'O agendamento é pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276, com hora marcada. A casa fica na Rua Frei Orlando, 437, no Jardim Social, em Curitiba, e a consulta online atende todo o Brasil.',
+          'Antes de contar detalhes pessoais ou fazer qualquer pagamento, confirme que você está falando com os canais oficiais da casa. Desconfie de promessa de resultado garantido, prazo fechado e valores crescentes sob ameaça — pressão e medo são sinais de golpe, não de seriedade.',
+          'Na primeira conversa, o objetivo é entender o seu momento e indicar os caminhos possíveis. A decisão sobre qualquer próximo passo é sempre sua, sem pressa e sem promessa de resultado.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'A consulta online é igual à presencial?',
+        'Na condução, sim: escuta, leitura com búzios ou cartas quando cabível e orientação dentro da tradição da casa. O que muda é o meio — videochamada em vez da conversa na casa, no Jardim Social, em Curitiba. Nenhum formato é "mais forte" que o outro.',
+      ],
+      [
+        'Preciso de algum aplicativo ou equipamento especial?',
+        'Não. Basta um celular ou computador com internet estável e um lugar tranquilo e privado para conversar. O agendamento é pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276, com hora marcada.',
+      ],
+      [
+        'A leitura de búzios e cartas pode ser feita a distância?',
+        'Sim. Quando a leitura faz sentido para o seu caso, ela é feita durante a videochamada, ao vivo, e a interpretação é conversada com você na hora, com espaço para perguntas.',
+      ],
+      [
+        'A consulta online garante que meu amor vai voltar?',
+        'Não. Nenhum atendimento sério garante retorno de alguém, prazo para acontecimentos ou o que outra pessoa sente ou fará. A consulta indica caminhos dentro da tradição da casa, sem promessa de resultado.',
+      ],
+      [
+        'Como sei se estou falando com a casa de verdade e não com um golpe?',
+        'Confirme os canais oficiais antes de contar detalhes ou pagar qualquer valor. No Espaço Pai Laércio, são o WhatsApp (41) 98467-9910 e o telefone (41) 3222-8276. Desconfie de promessa de resultado garantido, prazo fechado e valores crescentes sob ameaça.',
+      ],
+    ],
+  },
+  {
+    slug: 'amarracao-amorosa-ano-novo-como-funciona',
+    title: 'Amarração amorosa no Ano Novo: como funciona e o que considerar',
+    description:
+      'Por que tanta gente busca amarração amorosa na virada do ano, como funciona o atendimento no Espaço Pai Laércio, o que a consulta pode esclarecer sobre o novo ciclo e os cuidados para começar o ano sem cair em promessas falsas.',
+    datePublished: '2026-12-30',
+    cover: '/assets/blog/capa-amarracao-ano-novo.svg',
+    coverAlt: 'Casal de costas, de mãos dadas, diante de mesa com velas brancas e douradas acesas, rosas brancas, búzios e cartas em clima de Ano Novo — Espaço Pai Laércio, em Curitiba',
+    sections: [
+      {
+        id: 'por-que-ano-novo',
+        heading: 'Por que tanta gente procura atendimento na virada do ano',
+        paragraphs: [
+          'A virada do ano mexe com a vida amorosa: é quando muita gente faz o balanço da relação, sente a falta de quem se afastou ou decide que não quer começar o novo ciclo com a mesma dor do ano que termina.',
+          'É também um período de mais procura — e, infelizmente, de mais golpes. A pressa de "resolver antes do ano acabar" ou "começar o ano com ele de volta" é exatamente o que os golpistas exploram com promessas de resultado garantido e prazo fechado.',
+          'Neste texto, você entende como funciona o atendimento nessa época no Espaço Pai Laércio, o que a consulta pode esclarecer sobre o seu momento e quais cuidados tomar para começar o ano com calma.',
+        ],
+      },
+      {
+        id: 'como-funciona-atendimento-ano-novo',
+        heading: 'Como funciona o atendimento na virada do ano',
+        paragraphs: [
+          'O caminho é o mesmo do resto do ano: tudo começa por uma consulta, com hora marcada, presencial no Jardim Social, em Curitiba, ou online, por videochamada, para quem está fora.',
+          'Na consulta, você conta o seu momento e, quando faz sentido para o seu caso, a leitura com búzios ou cartas ajuda a interpretar a situação e os caminhos possíveis para o novo ciclo. A orientação é apresentada com calma, com espaço para as suas perguntas.',
+          'Se algum caminho for indicado, as condições são explicadas antes, sem etapa obrigatória e sem pressão para decidir na hora — nem na véspera da virada.',
+        ],
+        list: [
+          'Consulta com hora marcada, presencial ou online, pelos canais oficiais.',
+          'Escuta do seu momento e, quando cabível, leitura com búzios ou cartas.',
+          'Orientação para o novo ciclo, com condições explicadas antes.',
+          'Nenhuma decisão por pressão de data: a virada não muda a condução da casa.',
+        ],
+      },
+      {
+        id: 'o-que-consulta-pode-esclarecer-novo-ciclo',
+        heading: 'O que a consulta pode esclarecer sobre o novo ciclo',
+        paragraphs: [
+          'A consulta ajuda a enxergar o seu momento com clareza: o que aconteceu na relação, quais padrões se repetiram ao longo do ano e o que a tradição da casa indica como caminho para a sua situação.',
+          'Às vezes, a orientação é buscar uma reaproximação. Em outras, é cuidar de si, encerrar um ciclo ou simplesmente esperar. Começar o ano bem nem sempre é começar o ano com alguém de volta — e uma casa séria diz isso quando é o caso.',
+          'O que nenhuma consulta séria faz é prometer que a pessoa volta antes de uma data, que o ano novo "garante" reconciliação ou que existe trabalho com efeito assegurado. Virada de ano não muda essa regra.',
+        ],
+      },
+      {
+        id: 'cuidados-golpes-virada',
+        heading: 'Cuidados redobrados: golpes na virada do ano',
+        paragraphs: [
+          'Desconfie de quem usa o calendário como pressão: "só até dia 31", "energia da virada só funciona hoje", "se não fizer agora, perde a pessoa de vez". Medo e urgência fabricada são sinais de golpe, não de seriedade.',
+          'Também desconfie de valores que crescem a cada nova "etapa descoberta" e de quem atende por números que não são os canais oficiais da casa que você procura.',
+          'No Espaço Pai Laércio, os canais oficiais são o WhatsApp (41) 98467-9910 e o telefone (41) 3222-8276. Confirme sempre antes de contar detalhes pessoais ou fazer qualquer pagamento.',
+        ],
+      },
+      {
+        id: 'comecar-o-ano-com-calma',
+        heading: 'Começar o ano com calma: intenções e cuidados pessoais',
+        paragraphs: [
+          'Independentemente de qualquer atendimento, a virada é um bom momento para cuidar de si: descansar, estar perto de quem te faz bem e escrever o que você quer viver no amor no novo ano — e o que não quer repetir.',
+          'Há quem acenda uma vela branca em casa, em silêncio, como gesto pessoal de intenção e fé. É um costume simples, sem custo e sem intermediário — e nenhuma casa séria cobra por "autorizar" um gesto seu.',
+          'Se decidir buscar orientação, faça isso sem pressa, com as suas perguntas anotadas. Decisão tomada com calma, em qualquer época do ano, vale mais do que decisão tomada sob pressão de data.',
+        ],
+      },
+      {
+        id: 'como-agendar-ano-novo',
+        heading: 'Como agendar com o Pai Laércio na virada do ano',
+        paragraphs: [
+          'O agendamento é pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276, com hora marcada. A casa fica na Rua Frei Orlando, 437, no Jardim Social, em Curitiba, e o atendimento online alcança todo o Brasil.',
+          'Na primeira conversa, o objetivo é entender o seu momento e indicar os caminhos possíveis para o novo ciclo — inclusive quando a orientação é esperar ou não fazer nada naquele momento.',
+          'A decisão sobre qualquer próximo passo é sempre sua. Consulta séria não promete o que outra pessoa sente ou fará: ela orienta, com respeito ao seu tempo e à sua história, em dezembro, em janeiro e no ano inteiro.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Fazer amarração amorosa no Ano Novo funciona mais?',
+        'Não existe época "mais forte" que outra. A condução da casa é a mesma o ano inteiro: consulta, leitura quando cabível e orientação. Quem usa a virada como argumento de urgência para vender garantia está usando o calendário como pressão, não como tradição.',
+      ],
+      [
+        'A consulta garante que meu amor volta no ano novo?',
+        'Não. Nenhum atendimento sério garante retorno de alguém, prazo para acontecimentos ou o que outra pessoa sente ou fará. A consulta indica caminhos dentro da tradição da casa, sem promessa de resultado.',
+      ],
+      [
+        'Preciso decidir antes da virada?',
+        'Não. Nenhuma decisão sobre atendimento precisa ser tomada por pressão de data. As condições de qualquer caminho indicado são explicadas antes, e você decide no seu tempo.',
+      ],
+      [
+        'O atendimento na virada pode ser online?',
+        'Sim. A consulta online acontece por videochamada, com hora marcada e sigilo, com a mesma condução da presencial. O agendamento é pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276.',
+      ],
+      [
+        'Como evitar golpes nessa época do ano?',
+        'Confirme os canais oficiais da casa antes de qualquer passo, desconfie de promessa de resultado garantido, de prazo fechado ligado à virada e de valores crescentes sob ameaça. No Espaço Pai Laércio, os canais oficiais são o WhatsApp (41) 98467-9910 e o telefone (41) 3222-8276.',
+      ],
+    ],
   },
 ];
 

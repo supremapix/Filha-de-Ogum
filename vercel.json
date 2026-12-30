@@ -4293,6 +4293,174 @@
       "source": "/blog/consulta-amorosa-online-como-funciona"
     },
     {
+      "destination": "/local/chapada/index.html",
+      "source": "/local/chapada"
+    },
+    {
+      "destination": "/local/chiapetta/index.html",
+      "source": "/local/chiapetta"
+    },
+    {
+      "destination": "/local/chui/index.html",
+      "source": "/local/chui"
+    },
+    {
+      "destination": "/local/chuvisca/index.html",
+      "source": "/local/chuvisca"
+    },
+    {
+      "destination": "/local/ciriaco/index.html",
+      "source": "/local/ciriaco"
+    },
+    {
+      "destination": "/local/colinas/index.html",
+      "source": "/local/colinas"
+    },
+    {
+      "destination": "/local/condor/index.html",
+      "source": "/local/condor"
+    },
+    {
+      "destination": "/local/coqueiro-baixo/index.html",
+      "source": "/local/coqueiro-baixo"
+    },
+    {
+      "destination": "/local/coqueiros-do-sul/index.html",
+      "source": "/local/coqueiros-do-sul"
+    },
+    {
+      "destination": "/local/coronel-barros/index.html",
+      "source": "/local/coronel-barros"
+    },
+    {
+      "destination": "/local/coronel-bicaco/index.html",
+      "source": "/local/coronel-bicaco"
+    },
+    {
+      "destination": "/local/coronel-pilar/index.html",
+      "source": "/local/coronel-pilar"
+    },
+    {
+      "destination": "/local/coxilha/index.html",
+      "source": "/local/coxilha"
+    },
+    {
+      "destination": "/local/crissiumal/index.html",
+      "source": "/local/crissiumal"
+    },
+    {
+      "destination": "/local/cristal/index.html",
+      "source": "/local/cristal"
+    },
+    {
+      "destination": "/local/cristal-do-sul/index.html",
+      "source": "/local/cristal-do-sul"
+    },
+    {
+      "destination": "/local/cruzaltense/index.html",
+      "source": "/local/cruzaltense"
+    },
+    {
+      "destination": "/local/david-canabarro/index.html",
+      "source": "/local/david-canabarro"
+    },
+    {
+      "destination": "/local/derrubadas/index.html",
+      "source": "/local/derrubadas"
+    },
+    {
+      "destination": "/local/dezesseis-de-novembro/index.html",
+      "source": "/local/dezesseis-de-novembro"
+    },
+    {
+      "destination": "/local/dilermando-de-aguiar/index.html",
+      "source": "/local/dilermando-de-aguiar"
+    },
+    {
+      "destination": "/local/dois-irmaos/index.html",
+      "source": "/local/dois-irmaos"
+    },
+    {
+      "destination": "/local/dois-lajeados/index.html",
+      "source": "/local/dois-lajeados"
+    },
+    {
+      "destination": "/local/dom-feliciano/index.html",
+      "source": "/local/dom-feliciano"
+    },
+    {
+      "destination": "/local/dom-pedro-de-alcantara/index.html",
+      "source": "/local/dom-pedro-de-alcantara"
+    },
+    {
+      "destination": "/local/dona-francisca/index.html",
+      "source": "/local/dona-francisca"
+    },
+    {
+      "destination": "/local/doutor-mauricio-cardoso/index.html",
+      "source": "/local/doutor-mauricio-cardoso"
+    },
+    {
+      "destination": "/local/doutor-ricardo/index.html",
+      "source": "/local/doutor-ricardo"
+    },
+    {
+      "destination": "/local/engenho-velho/index.html",
+      "source": "/local/engenho-velho"
+    },
+    {
+      "destination": "/local/entre-rios-do-sul/index.html",
+      "source": "/local/entre-rios-do-sul"
+    },
+    {
+      "destination": "/local/entre-ijuis/index.html",
+      "source": "/local/entre-ijuis"
+    },
+    {
+      "destination": "/local/erebango/index.html",
+      "source": "/local/erebango"
+    },
+    {
+      "destination": "/local/espumoso/index.html",
+      "source": "/local/espumoso"
+    },
+    {
+      "destination": "/local/esperanca-do-sul/index.html",
+      "source": "/local/esperanca-do-sul"
+    },
+    {
+      "destination": "/local/espigao-alto/index.html",
+      "source": "/local/espigao-alto"
+    },
+    {
+      "destination": "/local/estacao/index.html",
+      "source": "/local/estacao"
+    },
+    {
+      "destination": "/local/estancia-velha/index.html",
+      "source": "/local/estancia-velha"
+    },
+    {
+      "destination": "/local/estrela/index.html",
+      "source": "/local/estrela"
+    },
+    {
+      "destination": "/local/estrela-velha/index.html",
+      "source": "/local/estrela-velha"
+    },
+    {
+      "destination": "/local/tenente-portela/index.html",
+      "source": "/local/tenente-portela"
+    },
+    {
+      "destination": "/blog/consulta-online-como-funciona-o-atendimento-espiritual/index.html",
+      "source": "/blog/consulta-online-como-funciona-o-atendimento-espiritual"
+    },
+    {
+      "destination": "/blog/amarracao-amorosa-ano-novo-como-funciona/index.html",
+      "source": "/blog/amarracao-amorosa-ano-novo-como-funciona"
+    },
+    {
       "destination": "/spa.html",
       "source": "/(.*)"
     }

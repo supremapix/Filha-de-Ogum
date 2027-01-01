@@ -5471,6 +5471,191 @@ export const BLOG_POSTS: BlogPost[] = [
         'Confirme os canais oficiais da casa antes de qualquer passo, desconfie de promessa de resultado garantido, de prazo fechado ligado à virada e de valores crescentes sob ameaça. No Espaço Pai Laércio, os canais oficiais são o WhatsApp (41) 98467-9910 e o telefone (41) 3222-8276.',
       ],
     ],
+  },  {
+    slug: 'trabalho-espiritual-online-como-funciona',
+    title: 'Trabalho espiritual online: como funciona o atendimento a distância',
+    description:
+      'Como funciona o trabalho espiritual online no Espaço Pai Laércio: primeiro vem a consulta por videochamada, com leitura de búzios e cartas, depois a orientação sobre os caminhos possíveis, o que preparar, o que o atendimento não promete e os cuidados para não cair em golpes.',
+    datePublished: '2026-12-31',
+    cover: '/assets/blog/capa-trabalho-espiritual-online.svg',
+    coverAlt: 'Mesa de atendimento com notebook em videochamada, búzios sobre esteira, velas vermelha e branca acesas, rosas vermelhas e caderno de anotações durante trabalho espiritual online — Espaço Pai Laércio, em Curitiba',
+    sections: [
+      {
+        id: 'o-que-e-trabalho-espiritual-online',
+        heading: 'O que é o trabalho espiritual online',
+        paragraphs: [
+          'Trabalho espiritual online é o atendimento espiritual conduzido a distância, para quem não pode ir pessoalmente à casa. No Espaço Pai Laércio, ele segue a mesma ordem do atendimento presencial: primeiro a consulta, com escuta e leitura quando cabível, e só depois, se fizer sentido para o seu caso, a orientação sobre os caminhos possíveis.',
+          'A casa fica no Jardim Social, em Curitiba, e o atendimento online alcança quem está em outras cidades do Paraná, de Santa Catarina, do Rio Grande do Sul, de Goiás, do Distrito Federal e de qualquer lugar com acesso à internet.',
+          'Neste texto, você entende como funciona cada etapa a distância, o que preparar antes, o que nenhum atendimento sério promete e quais cuidados tomar ao escolher uma casa online.',
+        ],
+      },
+      {
+        id: 'como-funciona-trabalho-online',
+        heading: 'Como funciona o trabalho espiritual online, passo a passo',
+        paragraphs: [
+          'Tudo começa pelo agendamento nos canais oficiais da casa. A primeira conversa é uma consulta por videochamada, com hora marcada e sigilo: você conta o seu momento, o que aconteceu e o que busca entender.',
+          'Quando faz sentido para o seu caso, a leitura com búzios ou cartas é feita ao vivo, durante a chamada, e a orientação é apresentada com calma. Se algum caminho for indicado, as condições são explicadas antes, sem etapa obrigatória e sem pressão para decidir na hora.',
+          'A distância muda o meio da conversa, não a condução: a escuta, a leitura e a orientação seguem a tradição da casa, como acontece presencialmente no Jardim Social.',
+        ],
+        list: [
+          'Agendamento com hora marcada, pelos canais oficiais da casa.',
+          'Consulta por videochamada, sigilosa, com escuta do seu momento.',
+          'Leitura com búzios ou cartas ao vivo, quando cabível para o seu caso.',
+          'Orientação com condições explicadas antes — sem etapa obrigatória.',
+        ],
+      },
+      {
+        id: 'o-que-consulta-pode-esclarecer',
+        heading: 'O que a consulta pode esclarecer antes de qualquer caminho',
+        paragraphs: [
+          'A consulta serve para trazer clareza: entender o que está acontecendo na relação, no trabalho ou na vida pessoal, quais padrões se repetem e o que a tradição da casa enxerga para a sua situação.',
+          'Às vezes, a orientação é buscar um caminho de atendimento. Em outras, é esperar, cuidar de si ou não fazer nada naquele momento. Consulta séria também diz quando não seguir nenhum trabalho.',
+          'O que a consulta não faz é prometer o que outra pessoa sente ou fará, nem garantir acontecimentos em prazo fechado. Quem vende certeza sobre a vontade de outra pessoa está vendendo promessa, não orientação.',
+        ],
+      },
+      {
+        id: 'o-que-preparar-atendimento-online',
+        heading: 'O que preparar para o atendimento online',
+        paragraphs: [
+          'Escolha um lugar tranquilo e privado, onde você possa falar sem ser interrompido. Deixe o celular ou o computador carregado, com internet estável, e tenha papel e caneta por perto para anotar a orientação e as suas perguntas.',
+          'Não é preciso comprar objetos, velas ou qualquer item "por garantia" antes da consulta, nem enviar fotos ou dados de outras pessoas por conta própria. Se algo for necessário, isso é explicado dentro da conversa, com calma.',
+          'Desconfie de quem exige compras prévias, pagamentos em etapas que crescem a cada mensagem ou envio de dados sensíveis antes mesmo da primeira conversa.',
+        ],
+      },
+      {
+        id: 'online-ou-presencial-trabalho',
+        heading: 'Online ou presencial: o que muda e o que não muda',
+        paragraphs: [
+          'A condução é a mesma nos dois formatos. O que muda é a experiência: presencialmente, você conhece o espaço da casa, no Jardim Social, em Curitiba; online, conversa do seu canto, com a mesma atenção e o mesmo sigilo.',
+          'Casa séria não diz que o online "funciona menos", nem cobra mais caro pelo presencial prometendo "força maior". Formato é o meio do atendimento, não uma escala de força.',
+          'Quem mora longe faz o caminho completo a distância. Quem está em Curitiba e prefere conhecer a casa pode agendar a primeira conversa presencial — a escolha é sua.',
+        ],
+      },
+      {
+        id: 'como-agendar-trabalho-online',
+        heading: 'Como agendar o atendimento online com o Pai Laércio',
+        paragraphs: [
+          'O agendamento é pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276, com hora marcada. A casa fica na Rua Frei Orlando, 437, no Jardim Social, em Curitiba, e o atendimento online alcança todo o Brasil.',
+          'Antes de contar detalhes pessoais ou fazer qualquer pagamento, confirme que você está falando com os canais oficiais da casa. Desconfie de promessa de resultado garantido, prazo fechado e valores crescentes sob ameaça — pressão e medo são sinais de golpe, não de seriedade.',
+          'Na primeira conversa, o objetivo é entender o seu momento e indicar os caminhos possíveis. A decisão sobre qualquer próximo passo é sempre sua, sem pressa e sem promessa de resultado.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Trabalho espiritual online funciona do mesmo jeito que o presencial?',
+        'A condução é a mesma: consulta primeiro, com escuta e leitura com búzios ou cartas quando cabível, e orientação dentro da tradição da casa. O que muda é o meio — videochamada em vez da conversa na casa, no Jardim Social, em Curitiba. Nenhum formato é vendido como "mais forte" que o outro.',
+      ],
+      [
+        'Preciso fazer a consulta antes de qualquer trabalho?',
+        'Sim. Nenhum caminho é indicado sem antes entender o seu momento em consulta. É nela que se avalia se algum atendimento faz sentido para o seu caso — inclusive quando a orientação é esperar ou não fazer nada.',
+      ],
+      [
+        'O que preciso preparar para o atendimento a distância?',
+        'Um lugar tranquilo e privado, celular ou computador com internet estável e papel e caneta para anotar. Não é preciso comprar objetos ou velas antes da consulta; qualquer necessidade é explicada dentro da conversa.',
+      ],
+      [
+        'O trabalho espiritual online garante que meu amor vai voltar?',
+        'Não. Nenhum atendimento sério garante retorno de alguém, prazo para acontecimentos ou o que outra pessoa sente ou fará. A consulta indica caminhos dentro da tradição da casa, sem promessa de resultado.',
+      ],
+      [
+        'Como agendo e como sei que é a casa de verdade?',
+        'O agendamento é pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276, com hora marcada. Confirme sempre os canais oficiais antes de contar detalhes ou pagar qualquer valor, e desconfie de promessa de resultado garantido e de valores crescentes sob ameaça.',
+      ],
+    ],
+  },
+  {
+    slug: 'protecao-espiritual-como-funciona',
+    title: 'Proteção espiritual: como funciona e o que considerar',
+    description:
+      'O que é proteção espiritual dentro da tradição de uma casa, como funciona o atendimento no Espaço Pai Laércio, o papel da consulta com búzios e cartas, os cuidados pessoais do dia a dia e o que nenhum atendimento sério promete.',
+    datePublished: '2026-12-31',
+    cover: '/assets/blog/capa-protecao-espiritual.svg',
+    coverAlt: 'Mãos junto a vela branca acesa sobre prato dourado, copo de água, ervas verdes, flores brancas e búzios sobre mesa de madeira, em clima de proteção espiritual — Espaço Pai Laércio, em Curitiba',
+    sections: [
+      {
+        id: 'o-que-e-protecao-espiritual',
+        heading: 'O que é proteção espiritual',
+        paragraphs: [
+          'Proteção espiritual é o cuidado com a própria energia e com o ambiente em que se vive, dentro da tradição de cada casa. Para muita gente, é a busca por mais equilíbrio, firmeza e tranquilidade diante de fases difíceis, conflitos ou sensação de peso no dia a dia.',
+          'No Espaço Pai Laércio, no Jardim Social, em Curitiba, esse tema é tratado a partir de uma consulta: primeiro se entende o seu momento, e só então se conversa sobre os caminhos que a tradição da casa indica para o seu caso.',
+          'Neste texto, você entende como funciona esse atendimento, o que a consulta pode esclarecer, quais cuidados pessoais fazem parte do processo e o que nenhuma casa séria promete.',
+        ],
+      },
+      {
+        id: 'como-funciona-atendimento-protecao',
+        heading: 'Como funciona o atendimento de proteção espiritual',
+        paragraphs: [
+          'O caminho começa por uma consulta, com hora marcada, presencial no Jardim Social, em Curitiba, ou online, por videochamada, para quem está fora. Você conta o seu momento, o que tem sentido e o que busca.',
+          'Quando faz sentido para o seu caso, a leitura com búzios ou cartas ajuda a interpretar a situação, e a orientação é apresentada com calma, com espaço para as suas perguntas. Se algum cuidado for indicado, as condições são explicadas antes, sem etapa obrigatória.',
+          'Proteção, na tradição da casa, não é um objeto comprado nem uma fórmula pronta: é um processo que envolve orientação, constância e a sua participação nos cuidados do dia a dia.',
+        ],
+        list: [
+          'Consulta com hora marcada, presencial ou online, pelos canais oficiais.',
+          'Escuta do seu momento e, quando cabível, leitura com búzios ou cartas.',
+          'Orientação de cuidados dentro da tradição da casa, com condições explicadas antes.',
+          'Acompanhamento com calma — sem decisão por pressão ou medo.',
+        ],
+      },
+      {
+        id: 'o-que-consulta-pode-esclarecer-protecao',
+        heading: 'O que a consulta pode esclarecer sobre o seu momento',
+        paragraphs: [
+          'A consulta ajuda a enxergar com clareza o que está acontecendo: de onde pode vir a sensação de peso, quais situações se repetem e o que merece atenção primeiro — a relação, o trabalho, a casa ou você mesma.',
+          'Às vezes, a orientação envolve cuidados espirituais conduzidos pela casa. Em outras, o caminho é mais simples: organizar a rotina, cuidar do descanso e do ambiente, ou simplesmente esperar uma fase passar. Casa séria não transforma toda procura em atendimento pago.',
+          'O que a consulta não faz é diagnosticar doenças, substituir acompanhamento médico ou psicológico, nem prometer que nada de ruim vai acontecer. Proteção espiritual é cuidado dentro de uma tradição de fé, não garantia contra a vida.',
+        ],
+      },
+      {
+        id: 'cuidados-pessoais-dia-a-dia',
+        heading: 'Cuidados pessoais que acompanham a proteção',
+        paragraphs: [
+          'Independentemente de qualquer atendimento, alguns cuidados simples fazem parte da tradição de muitas casas: manter o ambiente limpo e arejado, acender uma vela branca em silêncio como gesto pessoal de intenção, e reservar momentos de recolhimento e oração conforme a sua fé.',
+          'Também faz diferença cuidar do básico: dormir bem, se afastar de conflitos que se repetem e não alimentar brigas e exposições desnecessárias. Proteção também é comportamento, não só ritual.',
+          'Nenhuma casa séria cobra para "autorizar" um gesto pessoal seu, nem vende objetos comuns por valores abusivos como condição de proteção. Gestos simples, feitos com constância, têm o seu lugar — sem intermediário obrigatório.',
+        ],
+      },
+      {
+        id: 'sinais-de-golpe-protecao',
+        heading: 'Cuidados: medo e urgência são sinais de golpe',
+        paragraphs: [
+          'Desconfie de quem usa o medo como argumento de venda: "você está com um trabalho feito", "se não pagar hoje, algo ruim acontece", "sua família está em perigo". Ameaça com prazo e valor que cresce a cada etapa é sinal de golpe, não de seriedade.',
+          'Também desconfie de diagnósticos fechados feitos por mensagem, sem consulta, e de quem atende por números que não são os canais oficiais da casa que você procura.',
+          'No Espaço Pai Laércio, os canais oficiais são o WhatsApp (41) 98467-9910 e o telefone (41) 3222-8276. Confirme sempre antes de contar detalhes pessoais ou fazer qualquer pagamento.',
+        ],
+      },
+      {
+        id: 'como-agendar-protecao',
+        heading: 'Como agendar uma consulta com o Pai Laércio',
+        paragraphs: [
+          'O agendamento é pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276, com hora marcada. A casa fica na Rua Frei Orlando, 437, no Jardim Social, em Curitiba, e o atendimento online alcança todo o Brasil.',
+          'Na primeira conversa, o objetivo é entender o seu momento e indicar os caminhos possíveis — inclusive quando a orientação é cuidar de si, esperar ou não fazer nada naquele momento.',
+          'A decisão sobre qualquer próximo passo é sempre sua. Consulta séria não promete blindagem contra acontecimentos nem o que outra pessoa sente ou fará: ela orienta, com respeito ao seu tempo e à sua história.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Proteção espiritual garante que nada de ruim vai acontecer comigo?',
+        'Não. Nenhum atendimento sério promete blindagem contra acontecimentos da vida. A proteção, dentro da tradição da casa, é um cuidado com a sua energia e o seu equilíbrio, conduzido com orientação — sem garantia de resultado.',
+      ],
+      [
+        'Preciso de consulta antes de qualquer cuidado de proteção?',
+        'Sim. É na consulta, com escuta e leitura com búzios ou cartas quando cabível, que se entende o seu momento e se avalia o que faz sentido para o seu caso — inclusive quando a orientação é só cuidar de si e esperar.',
+      ],
+      [
+        'Posso fazer algum cuidado de proteção em casa, por conta própria?',
+        'Gestos simples da sua fé, como acender uma vela branca em silêncio, cuidar do ambiente e reservar um momento de oração, são pessoais e não dependem de intermediário. Nenhuma casa séria cobra para "autorizar" um gesto seu.',
+      ],
+      [
+        'Proteção espiritual substitui médico ou psicólogo?',
+        'Não. Proteção espiritual é um cuidado dentro de uma tradição de fé e não substitui acompanhamento médico, psicológico ou qualquer tratamento de saúde. Cada cuidado tem o seu lugar.',
+      ],
+      [
+        'Como agendo e como evito golpes?',
+        'O agendamento é pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276, com hora marcada. Desconfie de quem usa medo e urgência para vender, de diagnóstico fechado por mensagem e de valores crescentes sob ameaça — e confirme sempre os canais oficiais da casa.',
+      ],
+    ],
   },
 ];
 

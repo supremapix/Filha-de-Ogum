@@ -4461,6 +4461,174 @@
       "source": "/blog/amarracao-amorosa-ano-novo-como-funciona"
     },
     {
+      "destination": "/local/terra-de-areia/index.html",
+      "source": "/local/terra-de-areia"
+    },
+    {
+      "destination": "/local/teutonia/index.html",
+      "source": "/local/teutonia"
+    },
+    {
+      "destination": "/local/tio-hugo/index.html",
+      "source": "/local/tio-hugo"
+    },
+    {
+      "destination": "/local/tiradentes-do-sul/index.html",
+      "source": "/local/tiradentes-do-sul"
+    },
+    {
+      "destination": "/local/travesseiro/index.html",
+      "source": "/local/travesseiro"
+    },
+    {
+      "destination": "/local/tres-arroios/index.html",
+      "source": "/local/tres-arroios"
+    },
+    {
+      "destination": "/local/tres-cachoeiras/index.html",
+      "source": "/local/tres-cachoeiras"
+    },
+    {
+      "destination": "/local/tres-coroas/index.html",
+      "source": "/local/tres-coroas"
+    },
+    {
+      "destination": "/local/tres-de-maio/index.html",
+      "source": "/local/tres-de-maio"
+    },
+    {
+      "destination": "/local/tres-forquilhas/index.html",
+      "source": "/local/tres-forquilhas"
+    },
+    {
+      "destination": "/local/tres-palmeiras/index.html",
+      "source": "/local/tres-palmeiras"
+    },
+    {
+      "destination": "/local/tres-passos/index.html",
+      "source": "/local/tres-passos"
+    },
+    {
+      "destination": "/local/triunfo/index.html",
+      "source": "/local/triunfo"
+    },
+    {
+      "destination": "/local/tunas/index.html",
+      "source": "/local/tunas"
+    },
+    {
+      "destination": "/local/tupancireta/index.html",
+      "source": "/local/tupancireta"
+    },
+    {
+      "destination": "/local/tupandi/index.html",
+      "source": "/local/tupandi"
+    },
+    {
+      "destination": "/local/tuparendi/index.html",
+      "source": "/local/tuparendi"
+    },
+    {
+      "destination": "/local/turucu/index.html",
+      "source": "/local/turucu"
+    },
+    {
+      "destination": "/local/ubiretama/index.html",
+      "source": "/local/ubiretama"
+    },
+    {
+      "destination": "/local/unistalda/index.html",
+      "source": "/local/unistalda"
+    },
+    {
+      "destination": "/local/vale-do-sol/index.html",
+      "source": "/local/vale-do-sol"
+    },
+    {
+      "destination": "/local/vale-real/index.html",
+      "source": "/local/vale-real"
+    },
+    {
+      "destination": "/local/vale-verde/index.html",
+      "source": "/local/vale-verde"
+    },
+    {
+      "destination": "/local/vanini/index.html",
+      "source": "/local/vanini"
+    },
+    {
+      "destination": "/local/vera-cruz/index.html",
+      "source": "/local/vera-cruz"
+    },
+    {
+      "destination": "/local/veranopolis/index.html",
+      "source": "/local/veranopolis"
+    },
+    {
+      "destination": "/local/vicente-dutra/index.html",
+      "source": "/local/vicente-dutra"
+    },
+    {
+      "destination": "/local/victor-graeff/index.html",
+      "source": "/local/victor-graeff"
+    },
+    {
+      "destination": "/local/vila-flores/index.html",
+      "source": "/local/vila-flores"
+    },
+    {
+      "destination": "/local/vila-langaro/index.html",
+      "source": "/local/vila-langaro"
+    },
+    {
+      "destination": "/local/vila-maria/index.html",
+      "source": "/local/vila-maria"
+    },
+    {
+      "destination": "/local/vila-nova-do-sul/index.html",
+      "source": "/local/vila-nova-do-sul"
+    },
+    {
+      "destination": "/local/vista-alegre-do-prata/index.html",
+      "source": "/local/vista-alegre-do-prata"
+    },
+    {
+      "destination": "/local/vista-gaucha/index.html",
+      "source": "/local/vista-gaucha"
+    },
+    {
+      "destination": "/local/vitoria-das-missoes/index.html",
+      "source": "/local/vitoria-das-missoes"
+    },
+    {
+      "destination": "/local/westfalia/index.html",
+      "source": "/local/westfalia"
+    },
+    {
+      "destination": "/local/xangri-la/index.html",
+      "source": "/local/xangri-la"
+    },
+    {
+      "destination": "/local/tangara/index.html",
+      "source": "/local/tangara"
+    },
+    {
+      "destination": "/local/uniao-do-oeste/index.html",
+      "source": "/local/uniao-do-oeste"
+    },
+    {
+      "destination": "/local/caldazinha/index.html",
+      "source": "/local/caldazinha"
+    },
+    {
+      "destination": "/blog/trabalho-espiritual-online-como-funciona/index.html",
+      "source": "/blog/trabalho-espiritual-online-como-funciona"
+    },
+    {
+      "destination": "/blog/protecao-espiritual-como-funciona/index.html",
+      "source": "/blog/protecao-espiritual-como-funciona"
+    },
+    {
       "destination": "/spa.html",
       "source": "/(.*)"
     }

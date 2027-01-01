@@ -4629,6 +4629,174 @@
       "source": "/blog/protecao-espiritual-como-funciona"
     },
     {
+      "destination": "/local/campinacu/index.html",
+      "source": "/local/campinacu"
+    },
+    {
+      "destination": "/local/campinorte/index.html",
+      "source": "/local/campinorte"
+    },
+    {
+      "destination": "/local/campo-alegre-de-goias/index.html",
+      "source": "/local/campo-alegre-de-goias"
+    },
+    {
+      "destination": "/local/campo-limpo-de-goias/index.html",
+      "source": "/local/campo-limpo-de-goias"
+    },
+    {
+      "destination": "/local/campos-verdes/index.html",
+      "source": "/local/campos-verdes"
+    },
+    {
+      "destination": "/local/carmo-do-rio-verde/index.html",
+      "source": "/local/carmo-do-rio-verde"
+    },
+    {
+      "destination": "/local/castelandia/index.html",
+      "source": "/local/castelandia"
+    },
+    {
+      "destination": "/local/caturai/index.html",
+      "source": "/local/caturai"
+    },
+    {
+      "destination": "/local/cezarina/index.html",
+      "source": "/local/cezarina"
+    },
+    {
+      "destination": "/local/chapadao-do-ceu/index.html",
+      "source": "/local/chapadao-do-ceu"
+    },
+    {
+      "destination": "/local/cocalzinho-de-goias/index.html",
+      "source": "/local/cocalzinho-de-goias"
+    },
+    {
+      "destination": "/local/colinas-do-sul/index.html",
+      "source": "/local/colinas-do-sul"
+    },
+    {
+      "destination": "/local/corrego-do-ouro/index.html",
+      "source": "/local/corrego-do-ouro"
+    },
+    {
+      "destination": "/local/corumba-de-goias/index.html",
+      "source": "/local/corumba-de-goias"
+    },
+    {
+      "destination": "/local/corumbaiba/index.html",
+      "source": "/local/corumbaiba"
+    },
+    {
+      "destination": "/local/cristianopolis/index.html",
+      "source": "/local/cristianopolis"
+    },
+    {
+      "destination": "/local/crixas/index.html",
+      "source": "/local/crixas"
+    },
+    {
+      "destination": "/local/crominia/index.html",
+      "source": "/local/crominia"
+    },
+    {
+      "destination": "/local/cumari/index.html",
+      "source": "/local/cumari"
+    },
+    {
+      "destination": "/local/damianopolis/index.html",
+      "source": "/local/damianopolis"
+    },
+    {
+      "destination": "/local/damolandia/index.html",
+      "source": "/local/damolandia"
+    },
+    {
+      "destination": "/local/davinopolis/index.html",
+      "source": "/local/davinopolis"
+    },
+    {
+      "destination": "/local/diorama/index.html",
+      "source": "/local/diorama"
+    },
+    {
+      "destination": "/local/divinopolis-de-goias/index.html",
+      "source": "/local/divinopolis-de-goias"
+    },
+    {
+      "destination": "/local/doverlandia/index.html",
+      "source": "/local/doverlandia"
+    },
+    {
+      "destination": "/local/edealina/index.html",
+      "source": "/local/edealina"
+    },
+    {
+      "destination": "/local/edeia/index.html",
+      "source": "/local/edeia"
+    },
+    {
+      "destination": "/local/estrela-do-norte/index.html",
+      "source": "/local/estrela-do-norte"
+    },
+    {
+      "destination": "/local/faina/index.html",
+      "source": "/local/faina"
+    },
+    {
+      "destination": "/local/fazenda-nova/index.html",
+      "source": "/local/fazenda-nova"
+    },
+    {
+      "destination": "/local/firminopolis/index.html",
+      "source": "/local/firminopolis"
+    },
+    {
+      "destination": "/local/flores-de-goias/index.html",
+      "source": "/local/flores-de-goias"
+    },
+    {
+      "destination": "/local/formoso/index.html",
+      "source": "/local/formoso"
+    },
+    {
+      "destination": "/local/goiandira/index.html",
+      "source": "/local/goiandira"
+    },
+    {
+      "destination": "/local/goias/index.html",
+      "source": "/local/goias"
+    },
+    {
+      "destination": "/local/goianapolis/index.html",
+      "source": "/local/goianapolis"
+    },
+    {
+      "destination": "/local/gouvelandia/index.html",
+      "source": "/local/gouvelandia"
+    },
+    {
+      "destination": "/local/guapo/index.html",
+      "source": "/local/guapo"
+    },
+    {
+      "destination": "/local/guarani-de-goias/index.html",
+      "source": "/local/guarani-de-goias"
+    },
+    {
+      "destination": "/local/guarinos/index.html",
+      "source": "/local/guarinos"
+    },
+    {
+      "destination": "/blog/oracao-para-o-amor-como-funciona-a-orientacao/index.html",
+      "source": "/blog/oracao-para-o-amor-como-funciona-a-orientacao"
+    },
+    {
+      "destination": "/blog/afastar-rivais-orientacao-espiritual-como-funciona/index.html",
+      "source": "/blog/afastar-rivais-orientacao-espiritual-como-funciona"
+    },
+    {
       "destination": "/spa.html",
       "source": "/(.*)"
     }

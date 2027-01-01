@@ -5656,6 +5656,191 @@ export const BLOG_POSTS: BlogPost[] = [
         'O agendamento é pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276, com hora marcada. Desconfie de quem usa medo e urgência para vender, de diagnóstico fechado por mensagem e de valores crescentes sob ameaça — e confirme sempre os canais oficiais da casa.',
       ],
     ],
+  },  {
+    slug: 'oracao-para-o-amor-como-funciona-a-orientacao',
+    title: 'Oração para o amor: como funciona a orientação espiritual',
+    description:
+      'O que é a oração para o amor dentro da tradição de uma casa, por que ela é um gesto pessoal e gratuito, como a consulta com búzios e cartas orienta esse caminho no Espaço Pai Laércio, em Curitiba, e o que nenhum atendimento sério promete.',
+    datePublished: '2027-01-01',
+    cover: '/assets/blog/capa-oracao-para-o-amor.svg',
+    coverAlt: 'Mesa de atendimento com livro de orações aberto, vela branca acesa, búzios sobre esteira, rosas vermelhas e caderno de anotações — Espaço Pai Laércio, em Curitiba',
+    sections: [
+      {
+        id: 'o-que-e-oracao-para-o-amor',
+        heading: 'O que é a oração para o amor',
+        paragraphs: [
+          'A oração para o amor é um gesto pessoal de fé: um momento de recolhimento em que a pessoa pede clareza, equilíbrio e caminhos melhores para a própria vida afetiva. Cada tradição tem as suas formas, e cada pessoa reza a partir da fé que carrega.',
+          'No Espaço Pai Laércio, no Jardim Social, em Curitiba, a oração é tratada como parte da vida espiritual de cada um — não como um produto, não como uma fórmula e não como uma promessa sobre o que outra pessoa vai sentir ou fazer.',
+          'Neste texto, você entende o lugar da oração dentro da orientação da casa, como a consulta ajuda a direcionar esse caminho e quais cuidados tomar com quem vende oração como garantia de resultado.',
+        ],
+      },
+      {
+        id: 'oracao-e-gesto-pessoal',
+        heading: 'Oração é gesto pessoal: ninguém cobra para você rezar',
+        paragraphs: [
+          'Rezar é um ato seu, da sua fé, e não depende de intermediário nem de pagamento. Casa séria não cobra para "autorizar" a sua oração, não vende texto de oração como segredo poderoso e não condiciona a sua fé a compras de objetos ou etapas pagas.',
+          'O que a casa pode fazer é orientar: ajudar você a entender o seu momento, indicar — dentro da tradição — gestos de recolhimento, momentos de silêncio e cuidados que acompanham esse caminho, sempre sem transformar a sua devoção em mercadoria.',
+          'Desconfie de quem cobra por oração "forte", "especial" ou "garantida": oração não é serviço com tabela, e fé não se vende por etapa.',
+        ],
+        list: [
+          'A oração é pessoal e gratuita — é da sua fé, não um produto.',
+          'A casa orienta o caminho; não vende oração nem "autoriza" o seu gesto.',
+          'Gestos simples, com constância, têm o seu lugar na tradição.',
+          'Quem cobra por oração com garantia está vendendo promessa, não orientação.',
+        ],
+      },
+      {
+        id: 'papel-da-consulta-oracao',
+        heading: 'O papel da consulta antes de qualquer orientação',
+        paragraphs: [
+          'Quando alguém procura a casa por causa da vida afetiva, o primeiro passo é a consulta, com hora marcada, presencial no Jardim Social ou online por videochamada. Nela, você conta o seu momento e, quando cabível, a leitura com búzios ou cartas ajuda a interpretar a situação.',
+          'É a partir dessa escuta que a orientação faz sentido: às vezes o caminho indicado envolve recolhimento e oração; em outras, envolve um atendimento específico da tradição; em outras ainda, a orientação é esperar, cuidar de si e não fazer nada naquele momento.',
+          'Consulta séria também diz quando nenhum trabalho é indicado. Nem toda procura precisa virar atendimento — e a oração, sozinha, já é um caminho legítimo de cuidado consigo.',
+        ],
+      },
+      {
+        id: 'o-que-oracao-nao-promete',
+        heading: 'O que a oração não promete',
+        paragraphs: [
+          'Nenhuma oração — e nenhum atendimento espiritual sério — garante que uma pessoa específica volte, mude de ideia ou passe a sentir algo em prazo fechado. A vontade de outra pessoa não é objeto de promessa.',
+          'A oração, dentro da tradição, cuida de você: da sua clareza, do seu equilíbrio e da sua firmeza para atravessar o momento e decidir melhor. É esse o lugar dela — cuidado consigo, não controle sobre o outro.',
+          'Quem anuncia "oração que traz seu amor em 24 horas" está usando a sua dor como argumento de venda. Prazo fechado e resultado garantido são sinais de golpe, não de fé.',
+        ],
+      },
+      {
+        id: 'cuidados-golpes-oracao',
+        heading: 'Cuidados: oração vendida com medo e urgência é golpe',
+        paragraphs: [
+          'Desconfie de mensagens que usam medo e pressa: "sua oração só funciona se pagar hoje", "há um bloqueio que só sai com um valor maior", "se parar agora, tudo se perde". Ameaça e valor crescente a cada etapa são o roteiro clássico do golpe espiritual.',
+          'Também desconfie de quem atende por números que não são os canais oficiais da casa que você procura, e de diagnósticos fechados enviados por mensagem, sem consulta.',
+          'No Espaço Pai Laércio, os canais oficiais são o WhatsApp (41) 98467-9910 e o telefone (41) 3222-8276. Confirme sempre antes de contar detalhes pessoais ou fazer qualquer pagamento.',
+        ],
+      },
+      {
+        id: 'como-agendar-oracao',
+        heading: 'Como buscar orientação com o Pai Laércio',
+        paragraphs: [
+          'O agendamento da consulta é pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276, com hora marcada. A casa fica na Rua Frei Orlando, 437, no Jardim Social, em Curitiba, e o atendimento online alcança todo o Brasil.',
+          'Na primeira conversa, o objetivo é entender o seu momento e indicar os caminhos possíveis dentro da tradição da casa — inclusive quando a orientação é recolhimento, oração e cuidado consigo, sem nenhum atendimento pago.',
+          'A decisão sobre qualquer próximo passo é sempre sua, sem pressa e sem promessa de resultado. A sua fé é sua: a casa orienta, não vende.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'Oração para o amor funciona para trazer a pessoa de volta?',
+        'Nenhum atendimento sério promete isso. A oração, dentro da tradição, é um gesto pessoal de fé que cuida da sua clareza e do seu equilíbrio — não é garantia de que outra pessoa volte, mude ou sinta algo em prazo fechado.',
+      ],
+      [
+        'Preciso pagar para alguém rezar por mim?',
+        'Não. Rezar é um gesto pessoal e gratuito, da sua própria fé. Casa séria não cobra por oração, não vende texto de oração como segredo e não condiciona a sua devoção a compras ou etapas pagas.',
+      ],
+      [
+        'Qual é o papel da consulta, então?',
+        'A consulta é o momento de escuta e, quando cabível, de leitura com búzios ou cartas, para entender o seu momento e orientar os caminhos possíveis — que podem incluir recolhimento e oração, um atendimento da tradição, ou simplesmente esperar e cuidar de si.',
+      ],
+      [
+        'Posso rezar por conta própria, sem ir a uma casa?',
+        'Sim. A sua oração é sua e não depende de intermediário. A casa pode orientar quem procura esse acompanhamento, mas nenhum gesto pessoal de fé precisa de autorização ou pagamento.',
+      ],
+      [
+        'Como agendo e como evito golpes?',
+        'O agendamento é pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276, com hora marcada. Desconfie de oração vendida com prazo e garantia, de medo e urgência como argumento e de valores crescentes sob ameaça — e confirme sempre os canais oficiais da casa.',
+      ],
+    ],
+  },
+  {
+    slug: 'afastar-rivais-orientacao-espiritual-como-funciona',
+    title: 'Afastar rivais: como funciona a orientação espiritual',
+    description:
+      'O que significa buscar orientação espiritual sobre interferências na relação, por que uma casa séria não faz mal a terceiros, como a consulta com búzios e cartas avalia o seu caso no Espaço Pai Laércio, em Curitiba, e o que nenhum atendimento promete.',
+    datePublished: '2027-01-01',
+    cover: '/assets/blog/capa-afastar-rivais.svg',
+    coverAlt: 'Mesa de atendimento com duas velas vermelhas acesas, rosas vermelhas, búzios e cartas de tarô sobre mesa de madeira, com araucárias ao fundo — Espaço Pai Laércio, em Curitiba',
+    sections: [
+      {
+        id: 'o-que-significa-afastar-rivais',
+        heading: 'O que significa buscar orientação sobre rivais',
+        paragraphs: [
+          'Muita gente procura uma casa espiritual quando sente que há interferência de terceiros na relação: uma pessoa que se aproxima demais, fofocas que alimentam brigas ou a sensação de que o relacionamento está sendo desgastado por fora.',
+          'No Espaço Pai Laércio, no Jardim Social, em Curitiba, esse tema é tratado a partir da sua história e da sua relação — não a partir de ataques a quem quer que seja. A orientação olha para o seu momento, para o casal e para o que pode ser cuidado dentro da tradição da casa.',
+          'Neste texto, você entende como esse atendimento funciona, o que uma casa séria não faz, o papel da consulta e os cuidados para não cair em promessas de vingança vendidas como espiritualidade.',
+        ],
+      },
+      {
+        id: 'casa-seria-nao-faz-mal',
+        heading: 'Casa séria não faz mal a terceiros',
+        paragraphs: [
+          'Um ponto precisa ficar claro desde o início: o Espaço Pai Laércio não faz trabalhos para prejudicar, adoecer, separar à força ou fazer mal a qualquer pessoa. Quem procura a casa pedindo dano a um rival recebe orientação — não um serviço de vingança.',
+          'A tradição da casa trabalha sobre a sua vida e a sua relação: fortalecer o seu equilíbrio, cuidar do vínculo do casal e, quando a consulta indica, orientar caminhos de proteção e de harmonia para você.',
+          'Desconfie de quem vende "afastamento" como maldade encomendada, com nome e foto de terceiros e promessa de sofrimento. Isso não é orientação espiritual séria — é exploração da sua dor e do seu conflito.',
+        ],
+        list: [
+          'A casa não faz trabalhos para prejudicar terceiros — em nenhuma hipótese.',
+          'A orientação olha para você e para a sua relação, não para atacar ninguém.',
+          'Proteção e harmonia do casal são temas da tradição; vingança, não.',
+          'Quem vende maldade com prazo e garantia está vendendo golpe.',
+        ],
+      },
+      {
+        id: 'papel-da-consulta-rivais',
+        heading: 'O papel da consulta: entender antes de orientar',
+        paragraphs: [
+          'Nenhum caminho é indicado sem consulta. Com hora marcada, presencial no Jardim Social ou online por videochamada, você conta o que está acontecendo e, quando cabível, a leitura com búzios ou cartas ajuda a interpretar a situação.',
+          'Nem sempre o que parece interferência externa é o centro do problema: às vezes a consulta mostra desgaste do próprio vínculo, falta de conversa ou um momento difícil de um dos dois. É essa clareza que a consulta busca — antes de qualquer orientação.',
+          'Se algum caminho fizer sentido para o seu caso, as condições são explicadas antes, sem etapa obrigatória e sem pressão. E, quando nada é indicado, a orientação pode ser cuidar da relação e de si, com calma.',
+        ],
+      },
+      {
+        id: 'o-que-orientacao-nao-promete',
+        heading: 'O que a orientação não promete',
+        paragraphs: [
+          'Nenhum atendimento sério garante que uma terceira pessoa saia da vida do casal, que alguém mude de comportamento ou que a relação se resolva em prazo fechado. Pessoas têm vontade própria, e isso não é objeto de promessa.',
+          'A orientação espiritual cuida do que está ao alcance dentro da tradição: o seu equilíbrio, a sua firmeza e, quando indicado, caminhos de harmonia e proteção para a sua relação. Decisões de terceiros não entram em nenhuma garantia.',
+          'Também não existe "afastamento definitivo garantido": quem anuncia esse tipo de certeza está vendendo promessa sobre a vida de outras pessoas — e isso é sinal de golpe.',
+        ],
+      },
+      {
+        id: 'cuidados-golpes-rivais',
+        heading: 'Cuidados: conflito e ciúme viram argumento de golpe',
+        paragraphs: [
+          'Quem está em conflito na relação está vulnerável — e golpistas sabem disso. Desconfie de quem pede nome e foto de terceiros para "trabalhar contra", de valores que crescem a cada suposta etapa e de ameaças do tipo "se não continuar, o rival vence".',
+          'Também desconfie de diagnósticos fechados por mensagem, sem consulta, e de atendimentos por números que não são os canais oficiais da casa que você procura.',
+          'No Espaço Pai Laércio, os canais oficiais são o WhatsApp (41) 98467-9910 e o telefone (41) 3222-8276. Confirme sempre antes de contar detalhes pessoais ou fazer qualquer pagamento.',
+        ],
+      },
+      {
+        id: 'como-agendar-rivais',
+        heading: 'Como buscar orientação com o Pai Laércio',
+        paragraphs: [
+          'O agendamento da consulta é pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276, com hora marcada. A casa fica na Rua Frei Orlando, 437, no Jardim Social, em Curitiba, e o atendimento online alcança todo o Brasil.',
+          'Na primeira conversa, o objetivo é entender o seu momento e a sua relação, e indicar os caminhos possíveis dentro da tradição da casa — com respeito a você e sem maldade contra ninguém.',
+          'A decisão sobre qualquer próximo passo é sempre sua, sem pressa e sem promessa de resultado. Orientação séria não se constrói sobre o mal de outra pessoa.',
+        ],
+      },
+    ],
+    faqs: [
+      [
+        'A casa faz trabalho para prejudicar um rival?',
+        'Não. O Espaço Pai Laércio não faz trabalhos para prejudicar, adoecer ou fazer mal a qualquer pessoa. A orientação olha para você e para a sua relação, com caminhos de equilíbrio, harmonia e proteção dentro da tradição da casa.',
+      ],
+      [
+        'A orientação garante que a outra pessoa saia da nossa vida?',
+        'Não. Nenhum atendimento sério garante decisões ou comportamentos de terceiros, nem resultado em prazo fechado. A consulta indica caminhos para o seu caso, sem promessa sobre a vontade de outras pessoas.',
+      ],
+      [
+        'Preciso de consulta antes de qualquer orientação?',
+        'Sim. É na consulta, com escuta e leitura com búzios ou cartas quando cabível, que se entende o que está acontecendo de verdade — às vezes o centro do problema é o próprio vínculo, não uma interferência externa.',
+      ],
+      [
+        'Devo levar nome e foto da outra pessoa?',
+        'Não por conta própria — e desconfie de quem pede isso para "trabalhar contra" alguém. A consulta trata da sua história e da sua relação; qualquer necessidade é explicada dentro da conversa, com calma.',
+      ],
+      [
+        'Como agendo e como evito golpes?',
+        'O agendamento é pelo WhatsApp (41) 98467-9910 ou pelo telefone (41) 3222-8276, com hora marcada. Desconfie de maldade vendida com prazo e garantia, de valores crescentes sob ameaça e de diagnósticos por mensagem — e confirme sempre os canais oficiais da casa.',
+      ],
+    ],
   },
 ];
 
